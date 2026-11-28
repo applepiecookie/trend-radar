@@ -2017,7 +2017,7 @@
   "source_name": "Flavorchem",
   "url": "https://www.flavorchem.com/trends/2026-27-fragrance-forecast/",
   "strength": "Medium",
-  "status": "New",
+  "status": "Ongoing",
   "stage": "Upstream",
   "local_fit": 2,
   "keywords": [
@@ -2097,6 +2097,38 @@
     "Quinta da Regaleira"
    ],
    "note": "SAFF has room and ambience scents but no device, refill or car format."
+  }
+ },
+ {
+  "id": "t068",
+  "found": "2026-11-29",
+  "published": "2026-11",
+  "segment": "Fragrance",
+  "category": "Scent & notes",
+  "trend": "Dark fruits: plum, cherry, pomegranate",
+  "summary": "Winter 2026 launches move fruit from bright berries to plum, black cherry and pomegranate, often over amber or leather. Picks range from $30 to $330.",
+  "angle": "Fruity scents sell well locally; a darker, evening take keeps fruit relevant as sweet candy notes fade.",
+  "idea": "Tell Ostara and Eulalie as 'dark berry' evening picks now; later brief a plum-and-black-cherry night version of Ostara.",
+  "source_type": "News & industry",
+  "source_name": "Who What Wear",
+  "url": "https://www.whowhatwear.com/beauty/fragrance/dark-fruit-fragrance-winter",
+  "strength": "Early",
+  "status": "New",
+  "stage": "Lead market",
+  "local_fit": 2,
+  "keywords": [
+   "plum",
+   "black cherry",
+   "pomegranate",
+   "dark fruit"
+  ],
+  "saff": {
+   "status": "Partial",
+   "products": [
+    "Ostara",
+    "Eulalie"
+   ],
+   "note": "Ostara (raspberry, cassis buds, amber) and Eulalie (crème de framboise) are close, but none is built on plum or cherry."
   }
  }
 ]
