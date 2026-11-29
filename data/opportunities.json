@@ -536,7 +536,8 @@
   "trend_ids": [
    "t060",
    "t001",
-   "t056"
+   "t056",
+   "t070"
   ],
   "builds_on": [
    "Morfosia",

@@ -1,6 +1,6 @@
 {
- "date": "2026-11-29",
- "one_line": "Harbolnas starts in 11 days and BTS plays GBK after it: lock the 8 ml concert kit and scent-world sets this week, since both use products SAFF already sells.",
+ "date": "2026-11-30",
+ "one_line": "Harbolnas opens in 10 days: get the 8 ml discovery set and concert kit listed this week, both built only from products SAFF already sells.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -426,7 +426,7 @@
   {
    "id": "a15",
    "action": "Refillable 8 ml travel case",
-   "detail": "Brief a refillable travel case that takes SAFF's 8 ml refills, turning the travel size into an entry product; screw-neck stock bottles now start at 1,000 units.",
+   "detail": "Brief a refillable travel case that takes SAFF's 8 ml refills, turning the travel size into an entry product; refill pumps for purse-size 13 mm necks now exist off the shelf.",
    "type": "NPD",
    "horizon": "Later",
    "effort": "L",
@@ -683,7 +683,8 @@
   "Salty Mediterranean notes (sea salt, olive, fig) moving into fresh launches.",
   "Osmanthus body washes and scrubs reaching Indonesian drugstores after Korea.",
   "Whether shoppers stay value-driven (Jakpat 2026 outlook) as Harbolnas discounts land.",
-  "Dark fruit (plum, black cherry, pomegranate) moving into local evening launches."
+  "Dark fruit (plum, black cherry, pomegranate) moving into local evening launches.",
+  "Botanical waters (yuzu peel, birch sap) replacing plain water in Asian perfumes."
  ],
  "coverage": "Open web only: news, retail listings, review sites and published data. X, TikTok, Instagram and Shopee are not read directly, so social buzz is under-represented. Product facts come from SAFF's own product list (names and notes only).",
  "sources": [
@@ -1112,6 +1113,24 @@
    "source": "Industry.co.id / Compas (20 Feb 2026)",
    "url": "https://www.industry.co.id/read/148117/industri-fmcg-e-commerce-indonesia-tumbuh-fantastis-dipicu-kecantikan-dan-tren-produk-multifungsi",
    "confidence": "Published data"
+  },
+  {
+   "item": "Kylie Velvet Brew: hazelnut, coffee, patchouli",
+   "source": "GirlStyle Singapore (25 Nov 2026)",
+   "url": "https://girlstyle.com/sg/article/161109/17-beauty-launches-on-our-november-2026-radar-ft-glow-recipe-panpuri-hysses-and-more",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "Luxe Pack 2026: 13 mm refill pump, refill bottle ranges",
+   "source": "BW Confidential (22 Oct 2026)",
+   "url": "https://www.bwconfidential.com/innovations-trends-from-luxe-pack-monaco/",
+   "confidence": "Trade press"
+  },
+  {
+   "item": "SHIRO holiday EdPs use botanical waters",
+   "source": "Have a Good Holiday (18 Nov 2026)",
+   "url": "https://www.haveagood-holiday.com/en/articles/shiro-holiday-perfume-2026",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
@@ -1193,7 +1212,7 @@
  "segments": [
   {
    "name": "Fragrance",
-   "message": "Drink notes still lead: osmanthus milk tea is a Jakarta habit and nutty hazelnut gourmands fill November launches. SAFF's tea mists and CHNO already sit in both lanes.",
+   "message": "Drinks lead the notes: osmanthus milk tea is a Jakarta habit, and coffee-hazelnut gourmands fill November launches. SAFF's tea mists and CHNO's coffee already sit in both lanes.",
    "happening": [
     {
      "text": "Chagee's floral milk teas (osmanthus oolong, jasmine, gardenia) became a Jakarta habit after its 2025 opening at PIK Avenue.",
@@ -1211,9 +1230,9 @@
      "url": "https://www.premiumbeautynews.com/en/creative-shift-and-local,27814"
     },
     {
-     "text": "Winter launches push fruit darker: plum, black cherry and pomegranate over amber, from $30 to $330.",
-     "source": "Who What Wear",
-     "url": "https://www.whowhatwear.com/beauty/fragrance/dark-fruit-fragrance-winter"
+     "text": "Kylie Cosmetics' new Velvet Brew pairs hazelnut, coffee and patchouli (Nov 2026, $95 for 50 ml).",
+     "source": "GirlStyle Singapore",
+     "url": "https://girlstyle.com/sg/article/161109/17-beauty-launches-on-our-november-2026-radar-ft-glow-recipe-panpuri-hysses-and-more"
     }
    ],
    "saff_has": [
@@ -1332,9 +1351,9 @@
      "url": "https://www.glossy.co/beauty/can-solid-perfume-be-the-next-body-mist/"
     },
     {
-     "text": "Silgan and Pochet launched a removable pump so portable glass perfume bottles can be refilled (Sep 2026).",
-     "source": "Packaging Insights",
-     "url": "https://www.packaginginsights.com/news/silgan-pochet-refillable-glass-fragrance.html"
+     "text": "At Luxe Pack 2026, Silgan showed a refill pump for purse-size 13 mm necks; Coverpla now offers 19 refill bottles.",
+     "source": "BW Confidential",
+     "url": "https://www.bwconfidential.com/innovations-trends-from-luxe-pack-monaco/"
     }
    ],
    "saff_has": [

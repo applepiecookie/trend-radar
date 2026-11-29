@@ -2162,5 +2162,36 @@
    ],
    "note": "SAFF has matching formats for a set but no fixed hamper listing in the public range."
   }
+ },
+ {
+  "id": "t070",
+  "found": "2026-11-30",
+  "published": "2026-11",
+  "segment": "Fragrance",
+  "category": "Scent & notes",
+  "trend": "Botanical waters replace plain water",
+  "summary": "SHIRO's three limited holiday EdPs (from 26 Nov 2026, ¥11,220 for 50 ml) swap plain water for local plant waters: yuzu peel, white birch sap and mugwort leaf.",
+  "angle": "It turns an invisible ingredient into a regional story, the same move SAFF could make with Indonesian materials.",
+  "idea": "Test a Cloud Mist line extension whose water phase is a local botanical water (e.g. pandan or calamansi), told alongside the Nusantara story for Morfosia and Kie Raha.",
+  "source_type": "News & industry",
+  "source_name": "Have a Good Holiday (SHIRO)",
+  "url": "https://www.haveagood-holiday.com/en/articles/shiro-holiday-perfume-2026",
+  "strength": "Early",
+  "status": "New",
+  "stage": "Lead market",
+  "local_fit": 2,
+  "keywords": [
+   "botanical water",
+   "yuzu",
+   "local ingredients"
+  ],
+  "saff": {
+   "status": "Watch",
+   "products": [
+    "Morfosia",
+    "Kie Raha"
+   ],
+   "note": "SAFF uses yuzu in Morfosia and Kie Raha but tells no botanical-water story."
+  }
  }
 ]
