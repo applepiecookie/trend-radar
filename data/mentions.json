@@ -2182,5 +2182,45 @@
   "date_approx": false,
   "source_name": "Metro TV News",
   "url": "https://www.metrotvnews.com/read/NleC9J3l-teknologi-edible-fragrances-diprediksi-dongkrak-pertumbuhan-industri-parfum-lokal"
+ },
+ {
+  "id": "t069-kontan-gifthampers-20261002",
+  "trend_id": "t069",
+  "date": "2026-10-02",
+  "date_approx": false,
+  "source_name": "Kontan / Compas",
+  "url": "https://momsmoney.kontan.co.id/news/belanja-kebutuhan-pokok-makin-ramai-di-marketplace-ngalahin-produk-kecantikan"
+ },
+ {
+  "id": "t069-goodstats-beautybundles-20260921",
+  "trend_id": "t069",
+  "date": "2026-09-21",
+  "date_approx": false,
+  "source_name": "GoodStats / Compas",
+  "url": "https://data.goodstats.id/statistic/10-brand-paket-kecantikan-terlaris-di-shopee-pada-q2-2026-glad2glow-makin-perkasa-H2n8K"
+ },
+ {
+  "id": "t054-industry-shoptokopedia59-20260220",
+  "trend_id": "t054",
+  "date": "2026-02-20",
+  "date_approx": false,
+  "source_name": "Industry.co.id / Compas",
+  "url": "https://www.industry.co.id/read/148117/industri-fmcg-e-commerce-indonesia-tumbuh-fantastis-dipicu-kecantikan-dan-tren-produk-multifungsi"
+ },
+ {
+  "id": "t050-industry-perfume307-20260220",
+  "trend_id": "t050",
+  "date": "2026-02-20",
+  "date_approx": false,
+  "source_name": "Industry.co.id / Compas",
+  "url": "https://www.industry.co.id/read/148117/industri-fmcg-e-commerce-indonesia-tumbuh-fantastis-dipicu-kecantikan-dan-tren-produk-multifungsi#perfume"
+ },
+ {
+  "id": "t015-jawapos-harbolnaslocal45-20260827",
+  "trend_id": "t015",
+  "date": "2026-08-27",
+  "date_approx": false,
+  "source_name": "Jawa Pos",
+  "url": "https://www.jawapos.com/bisnis/2608270195/sektor-jasa-dan-tiket-jadi-potensi-pertumbuhan-ekonomi-di-harbolnas-2026"
  }
 ]

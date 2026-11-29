@@ -1100,6 +1100,18 @@
    "source": "Who What Wear (7 Nov 2026)",
    "url": "https://www.whowhatwear.com/beauty/fragrance/dark-fruit-fragrance-winter",
    "confidence": "Editorial"
+  },
+  {
+   "item": "Online gift sets and hampers +133% QoQ (Q1 2026)",
+   "source": "Kontan / Compas (2 Oct 2026)",
+   "url": "https://momsmoney.kontan.co.id/news/belanja-kebutuhan-pokok-makin-ramai-di-marketplace-ngalahin-produk-kecantikan",
+   "confidence": "Published data"
+  },
+  {
+   "item": "ShopTokopedia +59% in 2025; perfume +307% since 2022",
+   "source": "Industry.co.id / Compas (20 Feb 2026)",
+   "url": "https://www.industry.co.id/read/148117/industri-fmcg-e-commerce-indonesia-tumbuh-fantastis-dipicu-kecantikan-dan-tren-produk-multifungsi",
+   "confidence": "Published data"
   }
  ],
  "scent_worlds": [
@@ -1343,7 +1355,7 @@
   },
   {
    "name": "Market & consumer",
-   "message": "Online perfume grew 53% last year and men grew fastest. SAFF is #4 on Shopee but only #7 on ShopTokopedia, so the second channel is the easiest share to win.",
+   "message": "Online perfume grew 53% last year, men fastest, and gift sets are surging. SAFF is #4 on Shopee but #7 on ShopTokopedia, which grew 59%, so that channel is the easiest share to win.",
    "happening": [
     {
      "text": "Perfume e-commerce reached Rp6.1 trillion in 2025 (+53%); men's perfume grew +70%; average price rose to Rp53k.",
@@ -1356,9 +1368,9 @@
      "url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6ac47c7815fd8/10-merek-parfum-lokal-terlaris-di-shoptokopedia-pada-kuartal-ii-2026"
     },
     {
-     "text": "Among local brands on Shopee (Q2 2026): Mykonos 6.75%, Scarlett 5.43%, HMNS 5.06%, SAFF 3.52%.",
-     "source": "Databoks / Compas",
-     "url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6af55e3e43df0/10-merek-parfum-lokal-terlaris-di-shopee-kuartal-ii-2026"
+     "text": "Gift sets and hampers sold online rose 133% quarter on quarter in Q1 2026.",
+     "source": "Kontan / Compas",
+     "url": "https://momsmoney.kontan.co.id/news/belanja-kebutuhan-pokok-makin-ramai-di-marketplace-ngalahin-produk-kecantikan"
     },
     {
      "text": "Urban beauty spend rose 14% in 2026 from existing buyers; Gen Z now buys 5.8 beauty categories (5.2 in 2025).",
@@ -1374,7 +1386,8 @@
    "gaps": [
     "No men's edit",
     "Nusantara story untold",
-    "ShopTokopedia under-built"
+    "ShopTokopedia under-built",
+    "No hamper listing"
    ],
    "action_ids": [
     "a13",

@@ -2130,5 +2130,37 @@
    ],
    "note": "Ostara (raspberry, cassis buds, amber) and Eulalie (crème de framboise) are close, but none is built on plum or cherry."
   }
+ },
+ {
+  "id": "t069",
+  "found": "2026-11-29",
+  "published": "2026-10",
+  "segment": "Market & consumer",
+  "category": "Consumer behavior",
+  "trend": "Online gift sets and hampers surge",
+  "summary": "Gift set and hamper sales on Indonesian marketplaces rose 133% quarter on quarter in Q1 2026 (Compas). Beauty bundles are a ranked Shopee category, and a perfume brand (Jestham) sits in its top 3.",
+  "angle": "Buyers search for ready-made gift sets before holidays, so a set listed as a hamper can catch demand that single bottles miss.",
+  "idea": "List one ready-to-gift Ostara hamper (Ostara Extrait, Ode to Ostara Deo, Ode to Ostara Hand Potion) under 'hampers' keywords for Christmas and Ramadan.",
+  "source_type": "E-commerce",
+  "source_name": "Kontan / Compas",
+  "url": "https://momsmoney.kontan.co.id/news/belanja-kebutuhan-pokok-makin-ramai-di-marketplace-ngalahin-produk-kecantikan",
+  "strength": "Medium",
+  "status": "New",
+  "stage": "Mainstream",
+  "local_fit": 3,
+  "keywords": [
+   "gift sets",
+   "hampers",
+   "bundles"
+  ],
+  "saff": {
+   "status": "Partial",
+   "products": [
+    "Ostara",
+    "Ode to Ostara Deo",
+    "Ode to Ostara Hand Potion"
+   ],
+   "note": "SAFF has matching formats for a set but no fixed hamper listing in the public range."
+  }
  }
 ]
