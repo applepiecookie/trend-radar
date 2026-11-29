@@ -4559,5 +4559,98 @@
    "Price & value"
   ],
   "summary": "mybest ranks 10 Mykonos perfumes (Aphrodite first), with prices from about Rp78k to Rp759k; no user ratings shown."
+ },
+ {
+  "id": "m304",
+  "date": "2025-11-29",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Tokopedia (official store)",
+  "url": "https://www.tokopedia.com/saffnco/saff-co-extrait-de-parfum-chno/review",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Ratings & reviews",
+   "Scent character",
+   "Longevity"
+  ],
+  "summary": "CHNO holds 4.9 from 4,057 Tokopedia ratings with about 0.3% at 1–2 stars; buyers praise a soft vanilla that lasts all day."
+ },
+ {
+  "id": "m305",
+  "date": "2026-10-29",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Tokopedia (official store)",
+  "url": "https://www.tokopedia.com/saffnco/saff-co-extrait-de-parfum-travel-size-1729386998763652451/review",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Ratings & reviews",
+   "Range & sizes",
+   "Price & value"
+  ],
+  "summary": "Travel-size listing has 4.9 from 20,026 ratings (about 0.4% at 1–2 stars); buyers like the small bottle, one finds S.O.T.B too common."
+ },
+ {
+  "id": "m306",
+  "date": "2026-08-29",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Tokopedia (official store)",
+  "url": "https://www.tokopedia.com/saffnco/saff-co-extrait-de-parfum-loui-1733462846295278947/review",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Ratings & reviews",
+   "Packaging & bottle",
+   "Delivery & service"
+  ],
+  "summary": "New Loui listing scores 4.9 from 7,041 ratings (about 0.5% at 1–2 stars), with praise for the sturdier new box and fast delivery."
+ },
+ {
+  "id": "m307",
+  "date": "2026-06-29",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Tokopedia (reseller)",
+  "url": "https://www.tokopedia.com/hellowglow/saff-co-extrait-de-parfum-30ml-35ml-all-variant-sotb-sofr-irai-leima-minouet-xocolatl-kirithra-loui-chno-1733225664680855412/review",
+  "type": "Retail content",
+  "sentiment": "Neutral",
+  "themes": [
+   "Authenticity & fakes",
+   "Price & value"
+  ],
+  "summary": "A third-party reseller sells SAFF 30–35ml at about Rp189k vs Rp349k list; 41 ratings, all positive, but deep discounts raise authenticity questions."
+ },
+ {
+  "id": "m308",
+  "date": "2026-11-29",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Watsons",
+  "url": "https://www.watsons.co.id/id/saff-co-travel-size-morfosia-8-ml/p/BP_62350",
+  "type": "Retail content",
+  "sentiment": "Neutral",
+  "themes": [
+   "Range & sizes",
+   "Availability"
+  ],
+  "summary": "Watsons lists Morfosia in an 8ml travel size at Rp89k (citrus, floral, woody), with no customer reviews yet."
+ },
+ {
+  "id": "m309",
+  "date": "2026-10-18",
+  "date_approx": false,
+  "brand": "HMNS",
+  "source_name": "mybest Indonesia",
+  "url": "https://id.my-best.com/139294",
+  "type": "Review site",
+  "sentiment": "Neutral",
+  "themes": [
+   "Range & sizes",
+   "Brand reputation"
+  ],
+  "summary": "mybest ranks 10 HMNS perfumes from marketplace bestseller data, with ORGSM first; no user ratings shown."
  }
 ]

@@ -1,23 +1,23 @@
 {
- "date": "2026-11-28",
- "headline": "SAFF's Female Daily page could not be read today (last 4.32); official Tokopedia proof is strong, with S.O.T.B at 4.9 from 18,246 ratings and the mini line at 4.9 from 18,550.",
+ "date": "2026-11-29",
+ "headline": "SAFF's Tokopedia proof keeps widening: the travel size holds 4.9 from 20,026 ratings and CHNO 4.9 from 4,057, each under 0.5% at 1–2 stars; Female Daily was readable only for Alchemist today (4.43).",
  "kpis_note": "Awareness and NPS need a consumer survey; they are not measured from public web data.",
  "insights": [
   {
-   "text": "Female Daily today: Alchemist 4.43, Mykonos 4.27 and Onix 4.17 are flat vs the last reads. HMNS shows 4.15 vs 4.20 on 23 Nov, but its product pages still show Drops of Sunshine 4.7 and Philea 4.6, so the dip looks like a listing glitch. SAFF was not readable (last 4.32 on 27 Nov).",
+   "text": "Female Daily today: only Alchemist was readable (4.43, flat). SAFF (last 4.32 on 27 Nov), HMNS 4.15, Mykonos 4.27 and Onix 4.17 (28 Nov) were not refreshed. No brand moved ±0.03 vs 7 days ago.",
    "evidence": "ratings"
   },
   {
-   "text": "S.O.T.B makes up a third of SAFF's Female Daily reviews (4.1 from 586) but scores 4.9 from 18,246 Tokopedia ratings with about 0.5% at 1–2 stars.",
+   "text": "The SAFF travel-size listing has 4.9 from 20,026 Tokopedia ratings (about 0.4% at 1–2 stars), the biggest single proof point logged so far.",
+   "evidence": "m305"
+  },
+  {
+   "text": "S.O.T.B makes up a third of SAFF's Female Daily reviews (4.1 from 586) but scores 4.9 from 18,246 Tokopedia ratings; one travel-size buyer says it now smells too common.",
    "evidence": "m297"
   },
   {
-   "text": "Official-store proof keeps growing: the 5ml mini line has 4.9 from 18,550 ratings (0.3% at 1–2 stars), and Las Pozas and Coco each hold 4.9 from over 4,100.",
-   "evidence": "m299"
-  },
-  {
-   "text": "Kirithra (4.9 from 439) gets a few blind-buy notes that it smells sharper or spicier than expected, plus one dented outer box.",
-   "evidence": "m298"
+   "text": "A third-party Tokopedia reseller sells SAFF 30–35ml at about Rp189k vs Rp349k list, a gap that can feed fake and decant doubts.",
+   "evidence": "m307"
   },
   {
    "text": "Oily texture is a repeat caveat in long-form Lemon8 reviews (fabric marks), even when wear time (6–8+ hours) is praised.",
@@ -26,11 +26,11 @@
  ],
  "recommendations": [
   {
-   "text": "Confirm whether the 'saffnco.batam' Instagram account is an official partner; if not, report it and pin a list of official accounts and stores (Tokopedia, Blibli, Zalora) on the main profile.",
+   "text": "Use product-level proof such as travel size 4.9 from 20,026 and S.O.T.B 4.9 from 18,246 Tokopedia ratings in ads and product pages, not store-wide scores.",
    "horizon": "Now"
   },
   {
-   "text": "Use product-level proof such as S.O.T.B 4.9 from 18,246 and minis 4.9 from 18,550 Tokopedia ratings in ads and product pages, not store-wide scores.",
+   "text": "Confirm whether 'saffnco.batam' and deep-discount resellers are official partners; if not, report them and pin a list of official accounts and stores on the main profile.",
    "horizon": "Now"
   },
   {
@@ -38,7 +38,7 @@
    "horizon": "Next"
   },
   {
-   "text": "For bold scents (S.O.T.B, Kirithra), add clear scent-strength notes and 'how much to spray' tips, and point blind buyers to the Rp79k mini first.",
+   "text": "For bold or very popular scents (S.O.T.B, Kirithra), add scent-strength notes and point blind buyers to the travel or mini size first; suggest less common scents as 'signature' picks.",
    "horizon": "Next"
   },
   {
@@ -47,10 +47,10 @@
   }
  ],
  "watch": [
-  "SAFF Female Daily score (not readable today; last 4.32) vs Mykonos 4.27",
-  "HMNS Female Daily listing: brand-page scores for Drops of Sunshine, Elea and Philea differ from product pages",
-  "'saffnco.batam' and other unofficial SAFF accounts, resellers and decant sellers",
-  "Oily texture and 'sharper than expected' scent notes in new SAFF reviews",
-  "New scents POSTOJNA, Kie Raha and Rae Nira: first ratings on Female Daily and retailer listings"
+  "SAFF Female Daily score (not readable since 27 Nov; last 4.32) vs Mykonos 4.27",
+  "Resellers selling SAFF far below list price, and unofficial accounts such as 'saffnco.batam'",
+  "Oily texture and 'too common / sharper than expected' scent notes in new SAFF reviews",
+  "New scents Morfosia, POSTOJNA, Kie Raha and Rae Nira: first ratings on Female Daily and retailer listings",
+  "HMNS Female Daily listing: brand-page scores differ from product pages"
  ]
 }
