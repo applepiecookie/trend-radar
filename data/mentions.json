@@ -2302,5 +2302,21 @@
   "date_approx": false,
   "source_name": "T3",
   "url": "https://www.t3.com/home-living/beauty/mens-fragrance-launches-november-2026"
+ },
+ {
+  "id": "t028-marasa-sulawesi-20261107",
+  "trend_id": "t028",
+  "date": "2026-11-07",
+  "date_approx": false,
+  "source_name": "Harian Fajar",
+  "url": "https://harian.fajar.co.id/2026/11/07/marasa-parfum-resmi-meluncur-angkat-warisan-budaya-sulawesi-lewat-tiga-varian-aroma/"
+ },
+ {
+  "id": "t020-harbolnas-local-brand-peak-20261101",
+  "trend_id": "t020",
+  "date": "2026-11-01",
+  "date_approx": true,
+  "source_name": "Indotelko",
+  "url": "https://www.indotelko.com/read/1793065828/brand-dituntut-jaga-margin-saat-harbolnas"
  }
 ]
