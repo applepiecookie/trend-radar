@@ -4652,5 +4652,81 @@
    "Brand reputation"
   ],
   "summary": "mybest ranks 10 HMNS perfumes from marketplace bestseller data, with ORGSM first; no user ratings shown."
+ },
+ {
+  "id": "m310",
+  "date": "2026-11-30",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Tokopedia (Watsons Official Store)",
+  "url": "https://www.tokopedia.com/watsons-indonesia-official-store/saff-co-extrait-de-parfum-ostara-black-30ml",
+  "type": "Retail content",
+  "sentiment": "Positive",
+  "themes": [
+   "Ratings & reviews",
+   "Price & value",
+   "Longevity"
+  ],
+  "summary": "Watsons' Tokopedia listing of Ostara Black 30ml shows 4.8 from 109 ratings (3 one-star), priced about Rp185k after a 19% discount."
+ },
+ {
+  "id": "m311",
+  "date": "2026-11-27",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "SAFF & Co. Journal",
+  "url": "https://saffnco.com/blogs/news",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Brand reputation"
+  ],
+  "summary": "SAFF's official journal posted an NTT earthquake relief update on 27 Nov, alongside recent ALENCINE and MECHLINE launch posts."
+ },
+ {
+  "id": "m312",
+  "date": "2026-07-17",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Headtopics (via Suara.com)",
+  "url": "https://id.headtopics.com/news/4-rekomendasi-parfum-saff-amp-co-paling-wangi-dan-tahan-85659028",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Scent character",
+   "Repurchase"
+  ],
+  "summary": "A news roundup recommends four SAFF extraits incl. S.O.T.B and Loui for strong scent and long wear, citing a buyer who repurchased."
+ },
+ {
+  "id": "m313",
+  "date": "2026-11-30",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Beautyhaul",
+  "url": "https://www.beautyhaul.com/brand/saff-co",
+  "type": "Retail content",
+  "sentiment": "Neutral",
+  "themes": [
+   "Availability",
+   "Price & value"
+  ],
+  "summary": "Beautyhaul's SAFF brand page runs flash sales with discounts up to 50%, and several extraits show as sold out; no reviews shown."
+ },
+ {
+  "id": "m314",
+  "date": "2026-09-17",
+  "date_approx": true,
+  "brand": "Onix",
+  "source_name": "Parfumo",
+  "url": "https://www.parfumo.com/Perfumes/onix/mexicola",
+  "type": "Review site",
+  "sentiment": "Neutral",
+  "themes": [
+   "Scent character",
+   "Ratings & reviews"
+  ],
+  "summary": "Parfumo lists Onix Mexicola as a fruity-gourmand scent with no community ratings or reviews yet."
  }
 ]
