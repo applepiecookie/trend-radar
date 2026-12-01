@@ -4728,5 +4728,66 @@
    "Ratings & reviews"
   ],
   "summary": "Parfumo lists Onix Mexicola as a fruity-gourmand scent with no community ratings or reviews yet."
+ },
+ {
+  "id": "m315",
+  "date": "2026-05-01",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Tokopedia (reseller)",
+  "url": "https://www.tokopedia.com/wabisabicosmetic/saff-and-co-extrait-de-parfum-1732129458852628135/review?spd=102050708584",
+  "type": "Retail content",
+  "sentiment": "Positive",
+  "themes": [
+   "Packaging & bottle",
+   "Delivery & service",
+   "Authenticity & fakes"
+  ],
+  "summary": "A reseller's 8ml Cascavel listing (about Rp97k) shows 5.0 from 28 ratings, with buyers praising neat boxes, fast shipping and genuine stock."
+ },
+ {
+  "id": "m316",
+  "date": "2025-06-11",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Popbela",
+  "url": "https://www.popbela.com/beauty/make-up/nafi-khoiriyah/parfum-lokal-yang-tercium-dari-jarak-jauh",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Scent character"
+  ],
+  "summary": "A list of 10 local perfumes with strong projection includes SAFF Omnia (about Rp189k) next to HMNS Orgsm and Alchemist Pink Laundry."
+ },
+ {
+  "id": "m317",
+  "date": "2024-06-17",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Instagram via TikTok",
+  "url": "https://www.tiktok.com/@jebiclass/video/7381284163103542533",
+  "type": "Forum & social",
+  "sentiment": "Neutral",
+  "themes": [
+   "Scent character",
+   "Brand reputation"
+  ],
+  "summary": "A TikTok repost of a celebrity's Instagram story reviews the Cloud Mist Remedia Amoris and Annabel Lee body mists."
+ },
+ {
+  "id": "m318",
+  "date": "2026-09-11",
+  "date_approx": false,
+  "brand": "HMNS",
+  "source_name": "Popbela",
+  "url": "https://www.popbela.com/beauty/make-up/rekomendasi-parfum-hmns-untuk-wanita-n3v01-00-m9g5t-g37qn5",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Price & value"
+  ],
+  "summary": "A listicle of five HMNS scents for women puts 100ml prices at roughly Rp290k–358k and cites about 6 hours of wear for Feminine O."
  }
 ]
