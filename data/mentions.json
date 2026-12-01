@@ -2358,5 +2358,29 @@
   "date_approx": false,
   "source_name": "Kontan MomsMoney",
   "url": "https://momsmoney.kontan.co.id/news/parfum-lokal-kian-dilirik-ini-peluang-usaha-yang-mewangi"
+ },
+ {
+  "id": "t048-malaymail-kayali-yum-body-20260912",
+  "trend_id": "t048",
+  "date": "2026-09-12",
+  "date_approx": false,
+  "source_name": "Malay Mail",
+  "url": "https://www.malaymail.com/news/life/2026/09/12/cant-get-enough-of-kayali-malaysian-fans-can-soon-layer-yum-marshmallow-and-pistachio-gelato-from-lips-to-body/234891"
+ },
+ {
+  "id": "t052-pci-home-fragrance-personalization-20250930",
+  "trend_id": "t052",
+  "date": "2025-09-30",
+  "date_approx": false,
+  "source_name": "Personal Care Insights",
+  "url": "https://www.personalcareinsights.com/news/global-home-fragrance-trends.html"
+ },
+ {
+  "id": "t012-pci-air-care-launches-20250310",
+  "trend_id": "t012",
+  "date": "2025-03-10",
+  "date_approx": false,
+  "source_name": "Personal Care Insights",
+  "url": "https://www.personalcareinsights.com/news/global-air-care-trends.html"
  }
 ]
