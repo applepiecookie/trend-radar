@@ -1953,7 +1953,7 @@
   "url": "https://nstperfume.com/2026/09/27/regime-des-fleurs-dark-subtle-teas-new-fragrance/",
   "strength": "Medium",
   "status": "Ongoing",
-  "stage": "Lead market",
+  "stage": "Local early adopters",
   "local_fit": 2,
   "keywords": [
    "black tea",
@@ -2112,8 +2112,8 @@
   "source_type": "News & industry",
   "source_name": "Who What Wear",
   "url": "https://www.whowhatwear.com/beauty/fragrance/dark-fruit-fragrance-winter",
-  "strength": "Early",
-  "status": "New",
+  "strength": "Medium",
+  "status": "Ongoing",
   "stage": "Lead market",
   "local_fit": 2,
   "keywords": [
@@ -2192,6 +2192,37 @@
     "Kie Raha"
    ],
    "note": "SAFF uses yuzu in Morfosia and Kie Raha but tells no botanical-water story."
+  }
+ },
+ {
+  "id": "t071",
+  "found": "2026-12-02",
+  "published": "2026-12",
+  "segment": "Fragrance",
+  "category": "Scent & notes",
+  "trend": "Cold aldehydes return as winter freshness",
+  "summary": "Perfumers name icy aldehydes (C-10 to C-12) a winter 2026 trend, citing Le Labo Thé Noir 29 (£176) and Byredo Blanche (£155).",
+  "angle": "A clean, airy freshness that is not citrus or aquatic suits Indonesia's heat, and SAFF already has an aldehydic scent.",
+  "idea": "Present Loui and Loui's Lullaby Deo as the 'cool, clean' pick for hot and rainy days in content and on listings.",
+  "source_type": "News & industry",
+  "source_name": "Who What Wear",
+  "url": "https://www.whowhatwear.com/beauty/fragrance/winter-fragrance-trends-2026",
+  "strength": "Early",
+  "status": "New",
+  "stage": "Lead market",
+  "local_fit": 2,
+  "keywords": [
+   "aldehyde",
+   "clean",
+   "fresh"
+  ],
+  "saff": {
+   "status": "Partial",
+   "products": [
+    "Loui",
+    "Loui's Lullaby Deo"
+   ],
+   "note": "Loui has aldehyde but is not told as a cool, clean scent."
   }
  }
 ]

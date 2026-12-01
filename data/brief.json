@@ -1,6 +1,6 @@
 {
- "date": "2026-11-30",
- "one_line": "Harbolnas opens in 10 days: get the 8 ml discovery set and concert kit listed this week, both built only from products SAFF already sells.",
+ "date": "2026-12-02",
+ "one_line": "Harbolnas starts in 8 days and gift sets drive Q4: lock the 8 ml discovery set and concert kit listings now, using only products SAFF already sells.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -164,6 +164,14 @@
      "products": [
       "Ostara",
       "Eulalie"
+     ]
+    },
+    {
+     "title": "Cold, clean aldehydes are back",
+     "text": "Perfumers name icy aldehydes a winter 2026 trend. Loui already has aldehyde and a matching Deo Potion, so it can be told as SAFF's cool, clean pick.",
+     "products": [
+      "Loui",
+      "Loui's Lullaby Deo"
      ]
     }
    ]
@@ -684,7 +692,8 @@
   "Osmanthus body washes and scrubs reaching Indonesian drugstores after Korea.",
   "Whether shoppers stay value-driven (Jakpat 2026 outlook) as Harbolnas discounts land.",
   "Dark fruit (plum, black cherry, pomegranate) moving into local evening launches.",
-  "Botanical waters (yuzu peel, birch sap) replacing plain water in Asian perfumes."
+  "Botanical waters (yuzu peel, birch sap) replacing plain water in Asian perfumes.",
+  "Cold aldehydes and 'icy clean' scents moving into mass and local launches."
  ],
  "coverage": "Open web only: news, retail listings, review sites and published data. X, TikTok, Instagram and Shopee are not read directly, so social buzz is under-represented. Product facts come from SAFF's own product list (names and notes only).",
  "sources": [
@@ -1131,6 +1140,30 @@
    "source": "Have a Good Holiday (18 Nov 2026)",
    "url": "https://www.haveagood-holiday.com/en/articles/shiro-holiday-perfume-2026",
    "confidence": "Editorial"
+  },
+  {
+   "item": "Winter 2026 perfumer trends: milky gourmands, cold aldehydes, citrus peel",
+   "source": "Who What Wear (1 Dec 2026)",
+   "url": "https://www.whowhatwear.com/beauty/fragrance/winter-fragrance-trends-2026",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "Burberry Her Wisteria in 10/30/50/100 ml",
+   "source": "Now Smell This (1 Dec 2026)",
+   "url": "https://nstperfume.com/2026/12/01/burberry-her-wisteria-new-fragrance/",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "November 2026 launches: Phlur body butter, Orebella candle",
+   "source": "Bustle (1 Dec 2026)",
+   "url": "https://www.bustle.com/beauty/november-2026-best-beauty-launches",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "Mykonos Inception with black tea",
+   "source": "IDN Times (2 Feb 2026)",
+   "url": "https://www.idntimes.com/life/women/rekomendasi-parfum-terbaru-2026-q9t04-00-6sxgf-828jyb",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
@@ -1212,7 +1245,7 @@
  "segments": [
   {
    "name": "Fragrance",
-   "message": "Drinks lead the notes: osmanthus milk tea is a Jakarta habit, and coffee-hazelnut gourmands fill November launches. SAFF's tea mists and CHNO's coffee already sit in both lanes.",
+   "message": "Drinks lead the notes: osmanthus milk tea is a Jakarta habit, and milky, coffee-like gourmands top winter picks. SAFF's tea mists and CHNO's coffee already sit in both lanes.",
    "happening": [
     {
      "text": "Chagee's floral milk teas (osmanthus oolong, jasmine, gardenia) became a Jakarta habit after its 2025 opening at PIK Avenue.",
@@ -1230,9 +1263,9 @@
      "url": "https://www.premiumbeautynews.com/en/creative-shift-and-local,27814"
     },
     {
-     "text": "Kylie Cosmetics' new Velvet Brew pairs hazelnut, coffee and patchouli (Nov 2026, $95 for 50 ml).",
-     "source": "GirlStyle Singapore",
-     "url": "https://girlstyle.com/sg/article/161109/17-beauty-launches-on-our-november-2026-radar-ft-glow-recipe-panpuri-hysses-and-more"
+     "text": "Perfumers' winter 2026 picks: milky gourmands (Borntostandout Dirty Milk) and cold aldehydes (Le Labo Thé Noir 29).",
+     "source": "Who What Wear",
+     "url": "https://www.whowhatwear.com/beauty/fragrance/winter-fragrance-trends-2026"
     }
    ],
    "saff_has": [
@@ -1333,7 +1366,7 @@
   },
   {
    "name": "Packaging & format",
-   "message": "Small, refillable and solid formats are where perfume is growing, and holiday buyers want ready-made sets. Recruit with SAFF's 8 ml sizes now, then test a refill case and a solid stick in small runs.",
+   "message": "Small and refillable formats are where perfume grows: big launches now ship a 10 ml from day one, and holiday buyers want ready sets. Recruit with SAFF's 8 ml sizes now, then test a refill case and a solid stick.",
    "happening": [
     {
      "text": "Mini and discovery sets rose 41% in US prestige fragrance (Jan–Sep 2025); gift sets are over a quarter of Q4 sales.",
@@ -1351,9 +1384,9 @@
      "url": "https://www.glossy.co/beauty/can-solid-perfume-be-the-next-body-mist/"
     },
     {
-     "text": "At Luxe Pack 2026, Silgan showed a refill pump for purse-size 13 mm necks; Coverpla now offers 19 refill bottles.",
-     "source": "BW Confidential",
-     "url": "https://www.bwconfidential.com/innovations-trends-from-luxe-pack-monaco/"
+     "text": "Burberry's new Her Wisteria (Dec 2026) comes in 10, 30, 50 and 100 ml; 10 ml is now a standard launch size.",
+     "source": "Now Smell This",
+     "url": "https://nstperfume.com/2026/12/01/burberry-her-wisteria-new-fragrance/"
     }
    ],
    "saff_has": [
