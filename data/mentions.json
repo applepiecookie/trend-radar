@@ -2334,5 +2334,29 @@
   "date_approx": true,
   "source_name": "Kontan MomsMoney",
   "url": "https://momsmoney.kontan.co.id/news/lilin-aroma-reed-diffuser-smart-diffuser-mana-yang-paling-bagus"
+ },
+ {
+  "id": "t028-kumparan-velixir-beautyworld-me-20261014",
+  "trend_id": "t028",
+  "date": "2026-10-14",
+  "date_approx": false,
+  "source_name": "Kumparan",
+  "url": "https://kumparan.com/kumparanwoman/brand-lokal-mendunia-velixir-parfums-hadir-di-beautyworld-middle-east-2026-28N9nliMSko"
+ },
+ {
+  "id": "t020-indotelko-fmcg-ecommerce-perfume-20260219",
+  "trend_id": "t020",
+  "date": "2026-02-19",
+  "date_approx": false,
+  "source_name": "IndoTelko / Compas",
+  "url": "https://www.indotelko.com/read/1771456708/kecantikan-dongkrak-fmcg-e-commerce-1900-brand-tersingkir"
+ },
+ {
+  "id": "t010-momsmoney-parfum-lokal-peluang-20250909",
+  "trend_id": "t010",
+  "date": "2025-09-09",
+  "date_approx": false,
+  "source_name": "Kontan MomsMoney",
+  "url": "https://momsmoney.kontan.co.id/news/parfum-lokal-kian-dilirik-ini-peluang-usaha-yang-mewangi"
  }
 ]
