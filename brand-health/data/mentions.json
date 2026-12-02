@@ -4789,5 +4789,66 @@
    "Price & value"
   ],
   "summary": "A listicle of five HMNS scents for women puts 100ml prices at roughly Rp290k–358k and cites about 6 hours of wear for Feminine O."
+ },
+ {
+  "id": "m319",
+  "date": "2026-12-02",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Zalora",
+  "url": "https://www.zalora.co.id/p/saff-co-saff-co-extrait-de-parfum-kirithra-5001170",
+  "type": "Retail content",
+  "sentiment": "Neutral",
+  "themes": [
+   "Price & value",
+   "Availability"
+  ],
+  "summary": "Zalora lists Kirithra Extrait de Parfum at Rp259k against a Rp349k list price, a markdown of about 26%."
+ },
+ {
+  "id": "m320",
+  "date": "2025-01-01",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "SAFF & Co. (FAQ)",
+  "url": "https://saffnco.com/pages/faq-id",
+  "type": "Retail content",
+  "sentiment": "Neutral",
+  "themes": [
+   "Delivery & service",
+   "Skin reaction"
+  ],
+  "summary": "The official FAQ asks for an unboxing video within 14 days for damaged items and suggests spraying on clothes for sensitive skin."
+ },
+ {
+  "id": "m321",
+  "date": "2025-07-23",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "YouTube",
+  "url": "https://www.youtube.com/watch?v=Vv3_wcjt-0g",
+  "type": "Forum & social",
+  "sentiment": "Neutral",
+  "themes": [
+   "Scent character",
+   "Ratings & reviews"
+  ],
+  "summary": "An Indonesian fragrance channel posted an S.O.F.R review video that links to the official marketplace stores."
+ },
+ {
+  "id": "m322",
+  "date": "2026-07-26",
+  "date_approx": false,
+  "brand": "Onix",
+  "source_name": "Female Daily",
+  "url": "https://reviews.femaledaily.com/products/fragrance/edp/onix/chillin-baby",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Scent character",
+   "Price & value"
+  ],
+  "summary": "Onix Chillin' Baby scores 4.4 from 5 reviews at about Rp90k, praised for all-day wear but with a sharp alcoholic opening."
  }
 ]

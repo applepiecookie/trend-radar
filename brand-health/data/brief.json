@@ -1,10 +1,10 @@
 {
- "date": "2026-12-01",
- "headline": "SAFF holds 4.32 on Female Daily (last read 30 Nov), ahead of Mykonos 4.27 and behind Alchemist 4.43 (unchanged today); retailer discounts and resellers remain the main brand-health watch point.",
+ "date": "2026-12-02",
+ "headline": "SAFF holds 4.32 on Female Daily (last read 30 Nov), ahead of Mykonos 4.27 and behind Alchemist 4.43 (unchanged); retailer markdowns of 26–50% remain the main brand-health watch point.",
  "kpis_note": "Awareness and NPS need a consumer survey; they are not measured from public web data.",
  "insights": [
   {
-   "text": "Female Daily today: only Alchemist was readable (4.43 from 569 reviews, unchanged vs 30 Nov and 7 days ago). Last reads: SAFF 4.32 (30 Nov), Mykonos 4.27 (30 Nov), HMNS 4.15 and Onix 4.17 (28 Nov); no brand moved ±0.03 this week.",
+   "text": "Female Daily today: only Alchemist was readable again (4.43 from 569 reviews, unchanged vs 1 Dec and 7 days ago). Last reads: SAFF 4.32 and Mykonos 4.27 (30 Nov), HMNS 4.15 and Onix 4.17 (28 Nov); no brand moved ±0.03 this week.",
    "evidence": "ratings"
   },
   {
@@ -20,8 +20,8 @@
    "evidence": "m310"
   },
   {
-   "text": "Price gaps keep widening: Beautyhaul runs SAFF flash sales up to 50% off, and resellers sell 8ml sizes at about Rp97k with 5.0 from 28 ratings, so buyers trust these shops on authenticity.",
-   "evidence": "m313"
+   "text": "Price gaps keep widening: Zalora sells Kirithra at Rp259k vs Rp349k list (about 26% off), Beautyhaul runs flash sales up to 50% off, and resellers sell 8ml sizes at about Rp97k.",
+   "evidence": "m319"
   },
   {
    "text": "Oily texture is a repeat caveat in long-form Lemon8 reviews (fabric marks), even when wear time (6–8+ hours) is praised.",
@@ -52,9 +52,9 @@
  ],
  "watch": [
   "SAFF Female Daily score 4.32 vs Mykonos 4.27 and Alchemist 4.43",
-  "Retailer discounts up to 50% and stockouts (Beautyhaul), plus unofficial accounts such as 'saffnco.batam'",
+  "Retailer markdowns (Zalora ~26%, Beautyhaul up to 50%) and unofficial accounts such as 'saffnco.batam'",
   "Oily texture and 'too common / sharper than expected' scent notes in new SAFF reviews",
   "New scents ALENCINE, MECHLINE, Morfosia and POSTOJNA: first ratings on Female Daily and retailer listings",
-  "Female Daily pages for SAFF, HMNS, Mykonos and Onix: not readable on 1 Dec"
+  "Female Daily pages for SAFF, HMNS, Mykonos and Onix: not readable on 1–2 Dec"
  ]
 }
