@@ -2224,5 +2224,38 @@
    ],
    "note": "Loui has aldehyde but is not told as a cool, clean scent."
   }
+ },
+ {
+  "id": "t072",
+  "found": "2026-12-03",
+  "published": "2026-12",
+  "segment": "Fragrance",
+  "category": "Scent & notes",
+  "trend": "Jasmine sambac as a local hero note",
+  "summary": "Local press now lists jasmine sambac (melati) Extraits as a category of their own: five local picks in one Dec 2026 roundup, from Mykonos, HINT, ONIX and SAFF.",
+  "angle": "Melati is a familiar Indonesian flower, so it gives local brands a heritage story that imports lack, and SAFF already has two of the five named scents.",
+  "idea": "Group Rae Nira, Alencine, S.O.F.R and Eulalie as a 'melati edit' on listings and in content, led by the two scents the press already named.",
+  "source_type": "News & industry",
+  "source_name": "IDN Times",
+  "url": "https://www.idntimes.com/men/grooming/rekomendasi-parfum-lokal-aroma-jasmine-sambac-c1c2-01-491ts-ds75gk",
+  "strength": "Early",
+  "status": "New",
+  "stage": "Local early adopters",
+  "local_fit": 3,
+  "keywords": [
+   "jasmine sambac",
+   "local ingredients",
+   "floral"
+  ],
+  "saff": {
+   "status": "Covered",
+   "products": [
+    "Rae Nira",
+    "Alencine",
+    "S.O.F.R",
+    "Eulalie"
+   ],
+   "note": "Four SAFF Extraits carry jasmine sambac or sampaguita, but they are not sold together as a melati story."
+  }
  }
 ]

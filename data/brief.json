@@ -1,6 +1,6 @@
 {
- "date": "2026-12-02",
- "one_line": "Harbolnas starts in 8 days and gift sets drive Q4: lock the 8 ml discovery set and concert kit listings now, using only products SAFF already sells.",
+ "date": "2026-12-03",
+ "one_line": "Harbolnas opens in a week, and local press just named Rae Nira and Alencine among top jasmine sambac Extraits: make melati SAFF's lead story in sale listings.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -108,6 +108,16 @@
       "Remedia Amoris",
       "Xocolatl",
       "S.O.T.B"
+     ]
+    },
+    {
+     "title": "Melati becomes a local category",
+     "text": "Local press now lists jasmine sambac Extraits as their own group, and two of the five picks are SAFF's. Rae Nira and Alencine lead; S.O.F.R and Eulalie add sampaguita.",
+     "products": [
+      "Rae Nira",
+      "Alencine",
+      "S.O.F.R",
+      "Eulalie"
      ]
     },
     {
@@ -561,6 +571,26 @@
     "t003"
    ],
    "metric": "Brief approved; panel liking score"
+  },
+  {
+   "id": "a20",
+   "action": "Melati edit for Harbolnas",
+   "detail": "Group the jasmine sambac Extraits on one listing banner and in a short video, opening with the two scents local press just named.",
+   "type": "Merchandising + Content",
+   "horizon": "Now",
+   "effort": "S",
+   "team": "Marketing · Copywriting",
+   "products": [
+    "Rae Nira",
+    "Alencine",
+    "S.O.F.R",
+    "Eulalie"
+   ],
+   "trend_ids": [
+    "t072",
+    "t028"
+   ],
+   "metric": "Listing views and add-to-cart for the four scents, 10–16 Dec vs the week before"
   }
  ],
  "moments": [
@@ -695,7 +725,8 @@
   "Botanical waters (yuzu peel, birch sap) replacing plain water in Asian perfumes.",
   "Cold aldehydes and 'icy clean' scents moving into mass and local launches.",
   "Banda Aceh's 'perfume city' plan (patchouli lab, target 2028) and whether local brands start naming Aceh patchouli.",
-  "TXT 'Steal the Wind' Jakarta show in March 2027: confirm the date, then add it to moments."
+  "TXT 'Steal the Wind' Jakarta show in March 2027: confirm the date, then add it to moments.",
+  "More local jasmine sambac (melati) launches and roundups, and whether rivals start telling melati as a heritage note."
  ],
  "coverage": "Open web only: news, retail listings, review sites and published data. X, TikTok, Instagram and Shopee are not read directly, so social buzz is under-represented. Product facts come from SAFF's own product list (names and notes only).",
  "sources": [
@@ -1166,6 +1197,12 @@
    "source": "IDN Times (2 Feb 2026)",
    "url": "https://www.idntimes.com/life/women/rekomendasi-parfum-terbaru-2026-q9t04-00-6sxgf-828jyb",
    "confidence": "Editorial"
+  },
+  {
+   "item": "Local jasmine sambac Extraits incl. Rae Nira, Alencine",
+   "source": "IDN Times (2 Dec 2026)",
+   "url": "https://www.idntimes.com/men/grooming/rekomendasi-parfum-lokal-aroma-jasmine-sambac-c1c2-01-491ts-ds75gk",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
@@ -1247,7 +1284,7 @@
  "segments": [
   {
    "name": "Fragrance",
-   "message": "Drinks lead the notes: osmanthus milk tea is a Jakarta habit, and milky, coffee-like gourmands top winter picks. SAFF's tea mists and CHNO's coffee already sit in both lanes.",
+   "message": "Tea-shop drinks still lead the notes: osmanthus milk tea is a Jakarta habit, and milky gourmands top winter picks. Melati is now a local Extrait category too, where SAFF already has named scents.",
    "happening": [
     {
      "text": "Chagee's floral milk teas (osmanthus oolong, jasmine, gardenia) became a Jakarta habit after its 2025 opening at PIK Avenue.",
@@ -1260,9 +1297,9 @@
      "url": "https://www.koreaherald.com/article/10929746"
     },
     {
-     "text": "Asian brands now sell drink and dessert scents: Mykonos pandan sticky rice, Kiro peach milk tea.",
-     "source": "Premium Beauty News",
-     "url": "https://www.premiumbeautynews.com/en/creative-shift-and-local,27814"
+     "text": "A Dec 2026 roundup of five local jasmine sambac Extraits names Mykonos, HINT, ONIX and two SAFF scents.",
+     "source": "IDN Times",
+     "url": "https://www.idntimes.com/men/grooming/rekomendasi-parfum-lokal-aroma-jasmine-sambac-c1c2-01-491ts-ds75gk"
     },
     {
      "text": "Perfumers' winter 2026 picks: milky gourmands (Borntostandout Dirty Milk) and cold aldehydes (Le Labo Thé Noir 29).",
@@ -1271,8 +1308,8 @@
     }
    ],
    "saff_has": [
-    "All 24 perfumes are Extrait; night-wear picks S.O.T.B, CHNO, Las Pozas, SAFF.",
     "Tea already: Sonnet 116 (fukamushicha + rice powder + milk mousse), Annabel Lee (iced lychee tea), Remedia Amoris (kyobancha).",
+    "Jasmine sambac or sampaguita in Rae Nira, Alencine, S.O.F.R and Eulalie; coffee in CHNO.",
     "Honey in Kirithra, yuzu in Morfosia and Kie Raha, pine and cypress in Alencine."
    ],
    "gaps": [
@@ -1281,7 +1318,7 @@
     "No salty sea or dark-tea scent"
    ],
    "action_ids": [
-    "a1",
+    "a20",
     "a17",
     "a7",
     "a8"
@@ -1444,6 +1481,7 @@
     "No hamper listing"
    ],
    "action_ids": [
+    "a1",
     "a13",
     "a6"
    ]
