@@ -2590,5 +2590,61 @@
   "date_approx": false,
   "source_name": "Female Daily",
   "url": "https://editorial.femaledaily.com/blog/2026/09/15/ada-hmns-x-amanda-zahra-intip-6-parfum-lokal-baru-yang-layak-dikoleksi"
+ },
+ {
+  "id": "t015-databoks-shopeeq3-20261202",
+  "trend_id": "t015",
+  "date": "2026-12-02",
+  "date_approx": false,
+  "source_name": "Databoks / Compas",
+  "url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6b0fc0e23494b/10-merek-parfum-terlaris-di-shopee-indonesia-kuartal-iii-2026"
+ },
+ {
+  "id": "t016-databoks-shopeeq3-20261202",
+  "trend_id": "t016",
+  "date": "2026-12-02",
+  "date_approx": false,
+  "source_name": "Databoks / Compas",
+  "url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6b0fc0e23494b/10-merek-parfum-terlaris-di-shopee-indonesia-kuartal-iii-2026"
+ },
+ {
+  "id": "t010-industry-extraitshare-20261020",
+  "trend_id": "t010",
+  "date": "2026-10-20",
+  "date_approx": false,
+  "source_name": "Industry.co.id / Compas",
+  "url": "https://www.industry.co.id/read/157679/transaksi-fmcg-e-commerce-tembus-rp884-triliun-konsumen-berburu-produk-kecantikan-premium-harga-terjangkau"
+ },
+ {
+  "id": "t073-industry-resellers-20261020",
+  "trend_id": "t073",
+  "date": "2026-10-20",
+  "date_approx": false,
+  "source_name": "Industry.co.id / Compas",
+  "url": "https://www.industry.co.id/read/157679/transaksi-fmcg-e-commerce-tembus-rp884-triliun-konsumen-berburu-produk-kecantikan-premium-harga-terjangkau"
+ },
+ {
+  "id": "t039-investor-kconnect-20261202",
+  "trend_id": "t039",
+  "date": "2026-12-02",
+  "date_approx": false,
+  "source_name": "Investor Daily",
+  "url": "https://investor.id/lifestyle/464240/upaya-brand-lokal-jangkau-gen-z-bergeser"
+ },
+ {
+  "id": "t030-femaledaily-gourmandlokal-20261201",
+  "trend_id": "t030",
+  "date": "2026-12-01",
+  "date_approx": false,
+  "source_name": "Female Daily",
+  "url": "https://editorial.femaledaily.com/blog/2026/12/01/rekomendasi-parfum-gourmand-lokal-dengan-aroma-unik-ada-wangi-french-toast"
+ },
+ {
+  "id": "t004-femaledaily-gourmandlokal-20261201",
+  "trend_id": "t004",
+  "date": "2026-12-01",
+  "date_approx": false,
+  "source_name": "Female Daily",
+  "url": "https://editorial.femaledaily.com/blog/2026/12/01/rekomendasi-parfum-gourmand-lokal-dengan-aroma-unik-ada-wangi-french-toast"
  }
 ]

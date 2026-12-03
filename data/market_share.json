@@ -88,5 +88,65 @@
   "note": "Rank 4",
   "source": "Databoks / Compas",
   "url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6aa8d5a9330b1/mykonos-merek-parfum-terlaris-di-shopee-indonesia-pada-kuartal-ii-2026"
+ },
+ {
+  "id": "m10",
+  "period": "Q3 2026",
+  "order": 5,
+  "brand": "Mykonos",
+  "share": 5.47,
+  "note": "Rank 1",
+  "source": "Databoks / Compas",
+  "url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6b0fc0e23494b/10-merek-parfum-terlaris-di-shopee-indonesia-kuartal-iii-2026"
+ },
+ {
+  "id": "m11",
+  "period": "Q3 2026",
+  "order": 5,
+  "brand": "Scarlett",
+  "share": 4.85,
+  "note": "Rank 2",
+  "source": "Databoks / Compas",
+  "url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6b0fc0e23494b/10-merek-parfum-terlaris-di-shopee-indonesia-kuartal-iii-2026"
+ },
+ {
+  "id": "m12",
+  "period": "Q3 2026",
+  "order": 5,
+  "brand": "HMNS",
+  "share": 3.71,
+  "note": "Rank 3",
+  "source": "Databoks / Compas",
+  "url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6b0fc0e23494b/10-merek-parfum-terlaris-di-shopee-indonesia-kuartal-iii-2026"
+ },
+ {
+  "id": "m13",
+  "period": "Q3 2026",
+  "order": 5,
+  "brand": "Octarine",
+  "share": 3.02,
+  "note": "Rank 4, new in top 5",
+  "source": "Databoks / Compas",
+  "url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6b0fc0e23494b/10-merek-parfum-terlaris-di-shopee-indonesia-kuartal-iii-2026"
+ },
+ {
+  "id": "m14",
+  "period": "Q3 2026",
+  "order": 5,
+  "brand": "Saff & Co.",
+  "share": 2.44,
+  "note": "Rank 5 (Q2: #4)",
+  "source": "Databoks / Compas",
+  "url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6b0fc0e23494b/10-merek-parfum-terlaris-di-shopee-indonesia-kuartal-iii-2026"
+ },
+ {
+  "id": "m15",
+  "period": "Q3 2026",
+  "order": 5,
+  "brand": "Ahmed Al Maghribi",
+  "share": 1.29,
+  "note": "Rank 10",
+  "source": "Databoks / Compas",
+  "url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6b0fc0e23494b/10-merek-parfum-terlaris-di-shopee-indonesia-kuartal-iii-2026"
  }
 ]

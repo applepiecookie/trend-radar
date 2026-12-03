@@ -456,7 +456,7 @@
   "published": "2026-09",
   "category": "Market & competitors",
   "trend": "Local brands hold Shopee's top 5",
-  "summary": "Q2 2026: Mykonos 6.78%, Scarlett 5.46%, HMNS 5.09%; the top-5 order did not change from the previous quarter.",
+  "summary": "Q3 2026: Mykonos 5.47%, Scarlett 4.85%, HMNS 3.71% stay top 3; newcomer Octarine (3.02%) entered at #4.",
   "angle": "Benchmark for SAFF's share.",
   "source_type": "E-commerce",
   "source_name": "GoodStats / Compas",
@@ -467,7 +467,8 @@
   "local_fit": 3,
   "keywords": [
    "local brands",
-   "Shopee"
+   "Shopee",
+   "octarine"
   ],
   "idea": "Benchmark SAFF's price, concentration and bottle size against the top 3 on Shopee.",
   "saff": {
@@ -2256,6 +2257,36 @@
     "Eulalie"
    ],
    "note": "Four SAFF Extraits carry jasmine sambac or sampaguita, but they are not sold together as a melati story."
+  }
+ },
+ {
+  "id": "t073",
+  "found": "2026-12-03",
+  "published": "2026-10",
+  "segment": "Market & consumer",
+  "category": "Market & competitors",
+  "trend": "Reseller networks outgrow official stores",
+  "summary": "Compas H1 2026: beauty brands selling mostly through resellers grew 17.7%, vs 10.1% for official-store brands; official stores still hold 54% of beauty sales.",
+  "angle": "Reach now comes from many reseller shops, not just the brand's own store; SAFF needs control of price and authenticity there.",
+  "idea": "Build a small authorised-reseller program on Shopee and ShopTokopedia with fixed bundles (e.g. Loui scent-world set) and a 'genuine SAFF' check on the box.",
+  "source_type": "E-commerce",
+  "source_name": "Industry.co.id / Compas",
+  "url": "https://www.industry.co.id/read/157679/transaksi-fmcg-e-commerce-tembus-rp884-triliun-konsumen-berburu-produk-kecantikan-premium-harga-terjangkau",
+  "strength": "Early",
+  "status": "New",
+  "stage": "Mainstream",
+  "local_fit": 3,
+  "keywords": [
+   "resellers",
+   "official store",
+   "Shopee"
+  ],
+  "saff": {
+   "status": "Watch",
+   "products": [
+    "Loui"
+   ],
+   "note": "SAFF sells via official stores; reseller reach is untested in public data."
   }
  }
 ]

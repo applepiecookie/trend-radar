@@ -654,13 +654,13 @@
  "competitors": [
   {
    "brand": "Mykonos",
-   "move": "Leads Shopee perfume share (6.78% in Q2 2026); grows through TikTok/Reels creator reviews; reseller prices rising; already sells a pandan sticky rice scent.",
+   "move": "Leads Shopee perfume share (5.47% in Q3 2026, down from 6.78%); grows through TikTok/Reels creator reviews; reseller prices rising; already sells a pandan sticky rice scent.",
    "response": "Compete on proof (longevity tests) and multi-format scent worlds; answer pandan with a milkier tea-shop take, not a copy.",
    "url": "https://fragranceforte.co.uk/blogs/news/mykonos-perfumes-indonesia-viral-fragrance-brand"
   },
   {
    "brand": "Scarlett",
-   "move": "Leads ShopTokopedia local perfume (12.72%, Q2 2026); sells Extrait under Rp60k; added two Gulf-inspired 30 ml Extraits in Nov 2026, now 21 scents.",
+   "move": "Leads ShopTokopedia local perfume (12.72%, Q2 2026); #2 on Shopee (4.85%, Q3); sells Extrait under Rp60k; added two Gulf-inspired 30 ml Extraits in Nov 2026, now 21 scents.",
    "response": "Defend price with materials, story and the body-care range, not discounts.",
    "url": "https://www.fortuneidn.com/luxury/scarlett-perluas-bisnis-parfum-kini-punya-21-varian-aroma-00-4vfn9-3vfx95"
   },
@@ -706,6 +706,7 @@
   }
  ],
  "watch": [
+  "Octarine's rise into Shopee's top 5 (3.02% in Q3) and what drives it.",
   "New concert announcements for early 2027 and whether rivals start positioning products for concerts.",
   "Osmanthus and tea launches by local brands.",
   "Coffee perfumes moving from Korea into Southeast Asia.",
@@ -1203,6 +1204,12 @@
    "source": "IDN Times (2 Dec 2026)",
    "url": "https://www.idntimes.com/men/grooming/rekomendasi-parfum-lokal-aroma-jasmine-sambac-c1c2-01-491ts-ds75gk",
    "confidence": "Editorial"
+  },
+  {
+   "item": "Shopee perfume top 10, Q3 2026",
+   "source": "Databoks / Compas (2 Dec 2026)",
+   "url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6b0fc0e23494b/10-merek-parfum-terlaris-di-shopee-indonesia-kuartal-iii-2026",
+   "confidence": "Published data"
   }
  ],
  "scent_worlds": [
@@ -1446,12 +1453,12 @@
   },
   {
    "name": "Market & consumer",
-   "message": "Online perfume grew 53% last year, men fastest, and gift sets are surging. SAFF is #4 on Shopee but #7 on ShopTokopedia, which grew 59%, so that channel is the easiest share to win.",
+   "message": "SAFF slipped to #5 on Shopee in Q3 (2.44%) as newcomer Octarine took #4. Men's perfume is the fastest-growing online pocket and gift sets are surging, so a men's edit and ShopTokopedia push are the quickest ways back.",
    "happening": [
     {
-     "text": "Perfume e-commerce reached Rp6.1 trillion in 2025 (+53%); men's perfume grew +70%; average price rose to Rp53k.",
-     "source": "Industry.co.id / Compas",
-     "url": "https://www.industry.co.id/read/147440/kategori-parfum-catat-lonjakan-penjualan-signifikan-di-e-commerce-indonesia-sepanjang-tahun-2025"
+     "text": "Shopee Q3 2026: Mykonos 5.47%, Scarlett 4.85%, HMNS 3.71%, Octarine 3.02%, SAFF 2.44% (#5, from #4).",
+     "source": "Databoks / Compas",
+     "url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6b0fc0e23494b/10-merek-parfum-terlaris-di-shopee-indonesia-kuartal-iii-2026"
     },
     {
      "text": "On ShopTokopedia, Scarlett leads local perfume with 12.72% (Q2 2026); SAFF is #7 at 1.96%.",
@@ -1475,10 +1482,10 @@
     "Launched in Japan in May 2026."
    ],
    "gaps": [
+    "Losing Shopee share",
     "No men's edit",
     "Nusantara story untold",
-    "ShopTokopedia under-built",
-    "No hamper listing"
+    "ShopTokopedia under-built"
    ],
    "action_ids": [
     "a1",
