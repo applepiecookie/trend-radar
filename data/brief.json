@@ -1,6 +1,6 @@
 {
- "date": "2026-12-03",
- "one_line": "Harbolnas opens in a week, and local press just named Rae Nira and Alencine among top jasmine sambac Extraits: make melati SAFF's lead story in sale listings.",
+ "date": "2026-12-04",
+ "one_line": "Harbolnas starts in six days: put SAFF's ready-made sets (8 ml discovery, concert kit, melati edit) at the top of every listing before 12.12.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -137,7 +137,7 @@
     },
     {
      "title": "Asian flavours are next",
-     "text": "2027 food forecasts name pandan, hojicha, calamansi and burnt honey, and Mykonos already sells a pandan scent. SAFF has rice and milk in Sonnet 116, honey in Kirithra and yuzu in Morfosia, but no pandan or calamansi yet.",
+     "text": "2027 food and drink forecasts name pandan, ube, hojicha, calamansi and burnt honey, and Mykonos already sells a pandan scent. SAFF has rice and milk in Sonnet 116, honey in Kirithra and yuzu in Morfosia, but no pandan or calamansi yet.",
      "products": [
       "Sonnet 116",
       "Kirithra",
@@ -351,7 +351,7 @@
   {
    "id": "a3",
    "action": "Sell Cloud Mist for hair and body",
-   "detail": "Add 'hair & body' to Cloud Mist names and PDPs, and show hair use in content; position the three tea mists as one collection. Local rivals now sell hair & body mists.",
+   "detail": "Add 'hair & body' to Cloud Mist names and PDPs, and show hair use in content; sell each tea mist with its matching Hand Dew, as Japan's MOTON now does with tea mists and hand cream.",
    "type": "Content",
    "horizon": "Now",
    "effort": "S",
@@ -359,7 +359,10 @@
    "products": [
     "Annabel Lee",
     "Remedia Amoris",
-    "Sonnet 116"
+    "Sonnet 116",
+    "My Annabel Lee Hand Dew",
+    "Remedia the Nostalgia Hand Dew",
+    "Solace of Sonnet Hand Dew"
    ],
    "trend_ids": [
     "t045",
@@ -520,7 +523,7 @@
   {
    "id": "a17",
    "action": "'Drinks you can wear' content",
-   "detail": "Show Sonnet 116 as green milk tea and Annabel Lee as iced lychee tea next to the drinks people already buy; a quick hook that avoids the crowded matcha lane. Add matcha and rice cues (Japanese-style quiet gifts) for December.",
+   "detail": "Show Sonnet 116 as green milk tea and Annabel Lee as iced lychee tea next to the drinks people already buy. Tea perfumes are now a niche line in Japan (P.Seven: matcha, oolong, hojicha), so SAFF can own the affordable version.",
    "type": "Content",
    "horizon": "Now",
    "effort": "S",
@@ -531,7 +534,8 @@
    ],
    "trend_ids": [
     "t053",
-    "t005"
+    "t005",
+    "t045"
    ],
    "metric": "Saves and shares vs other Cloud Mist posts"
   },
@@ -727,7 +731,8 @@
   "Cold aldehydes and 'icy clean' scents moving into mass and local launches.",
   "Banda Aceh's 'perfume city' plan (patchouli lab, target 2028) and whether local brands start naming Aceh patchouli.",
   "TXT 'Steal the Wind' Jakarta show in March 2027: confirm the date, then add it to moments.",
-  "More local jasmine sambac (melati) launches and roundups, and whether rivals start telling melati as a heritage note."
+  "More local jasmine sambac (melati) launches and roundups, and whether rivals start telling melati as a heritage note.",
+  "Tea perfume lines from Taiwan and Japan (P.Seven, MOTON) reaching Southeast Asian retail."
  ],
  "coverage": "Open web only: news, retail listings, review sites and published data. X, TikTok, Instagram and Shopee are not read directly, so social buzz is under-represented. Product facts come from SAFF's own product list (names and notes only).",
  "sources": [
@@ -1210,6 +1215,36 @@
    "source": "Databoks / Compas (2 Dec 2026)",
    "url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6b0fc0e23494b/10-merek-parfum-terlaris-di-shopee-indonesia-kuartal-iii-2026",
    "confidence": "Published data"
+  },
+  {
+   "item": "Tea perfume line in Japan (P.Seven Hecha)",
+   "source": "Have a Good Holiday (2 Oct 2026)",
+   "url": "https://www.haveagood-holiday.com/en/articles/p-seven-hecha-series-salon-de-parfum-2026",
+   "confidence": "Retail news"
+  },
+  {
+   "item": "10 ml refill purse spray (Aptar Nomad Refill)",
+   "source": "GCI Magazine (28 Apr 2026)",
+   "url": "https://www.gcimagazine.com/packaging/dispensing/news/22965689/refill-in-5-seconds-recycle-everything-aptars-packaging-lineup-targets-circular-luxury-at-luxe-pack-nyc",
+   "confidence": "Trade press"
+  },
+  {
+   "item": "Tea hair & body mists with hand cream (MOTON)",
+   "source": "Have a Good Holiday (18 Nov 2026)",
+   "url": "https://www.haveagood-holiday.com/en/articles/moton-afternoon-tea-collection-sweet-berry-peach-tea-2026",
+   "confidence": "Retail news"
+  },
+  {
+   "item": "US beverage flavour territories 2027 (Imbibe)",
+   "source": "FoodNavigator (6 Jul 2026)",
+   "url": "https://www.foodnavigator.com/Article/2026/07/06/what-are-the-7-flavour-trends-set-to-impact-us-beverages-in-2027/",
+   "confidence": "Trade press"
+  },
+  {
+   "item": "Best new fragrances Nov 2026",
+   "source": "NewBeauty (30 Nov 2026)",
+   "url": "https://www.newbeauty.com/view/best-new-fragrances-november-2026",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
@@ -1291,7 +1326,7 @@
  "segments": [
   {
    "name": "Fragrance",
-   "message": "Tea-shop drinks still lead the notes: osmanthus milk tea is a Jakarta habit, and milky gourmands top winter picks. Melati is now a local Extrait category too, where SAFF already has named scents.",
+   "message": "Tea is moving from drinks into perfume: Jakarta drinks osmanthus milk tea, and Japan now has a dedicated tea perfume line. Melati is also a local Extrait category where SAFF already has named scents.",
    "happening": [
     {
      "text": "Chagee's floral milk teas (osmanthus oolong, jasmine, gardenia) became a Jakarta habit after its 2025 opening at PIK Avenue.",
@@ -1299,9 +1334,9 @@
      "url": "https://www.popbela.com/lifestyle/food/menu-unggulan-chagee-00-9z5cw-49g0x5/amp"
     },
     {
-     "text": "Osmanthus became a Korean seasonal scent in 2026; Dove launched an osmanthus body scrub there in October.",
-     "source": "The Korea Herald",
-     "url": "https://www.koreaherald.com/article/10929746"
+     "text": "Taiwan's P.Seven launched matcha-oolong and hojicha-oolong perfumes in Japan (Nov 2026), with a 3 × 3 ml set.",
+     "source": "Have a Good Holiday",
+     "url": "https://www.haveagood-holiday.com/en/articles/p-seven-hecha-series-salon-de-parfum-2026"
     },
     {
      "text": "A Dec 2026 roundup of five local jasmine sambac Extraits names Mykonos, HINT, ONIX and two SAFF scents.",
@@ -1412,7 +1447,7 @@
   },
   {
    "name": "Packaging & format",
-   "message": "Small and refillable formats are where perfume grows: big launches now ship a 10 ml from day one, and holiday buyers want ready sets. Recruit with SAFF's 8 ml sizes now, then test a refill case and a solid stick.",
+   "message": "Small and refillable formats are where perfume grows: launches now ship a 10 ml from day one, and holiday buyers want ready sets. Recruit with SAFF's 8 ml sizes now, then test a refill case and a solid stick.",
    "happening": [
     {
      "text": "Mini and discovery sets rose 41% in US prestige fragrance (Jan–Sep 2025); gift sets are over a quarter of Q4 sales.",
@@ -1420,9 +1455,9 @@
      "url": "https://www.scento.com/cz/blog/perfume-gifting-statistics-2026"
     },
     {
-     "text": "Bvlgari's new 10 ml travel spray refills from the full bottle in under five seconds (Sep 2026).",
-     "source": "Packaging Insights",
-     "url": "https://www.packaginginsights.com/news/aptar-bvlgari-refillable-travel-spray.html"
+     "text": "Aptar's Nomad Refill is a 10 ml purse spray that refills from standard bottles in under 5 seconds (Apr 2026).",
+     "source": "GCI Magazine",
+     "url": "https://www.gcimagazine.com/packaging/dispensing/news/22965689/refill-in-5-seconds-recycle-everything-aptars-packaging-lineup-targets-circular-luxury-at-luxe-pack-nyc"
     },
     {
      "text": "Solid perfume searches rose 174.6% in 2025; Sol de Janeiro's alcohol-free balm sticks claim up to 10 hours.",
@@ -1495,8 +1530,8 @@
   }
  ],
  "overview_action_ids": [
-  "a1",
-  "a2",
-  "a4"
+  "a20",
+  "a4",
+  "a1"
  ]
 }

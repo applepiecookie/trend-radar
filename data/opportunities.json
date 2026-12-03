@@ -654,5 +654,37 @@
    "Sonnet 116"
   ],
   "gap": "No osmanthus scent in any SAFF format; body care would test it at low risk before a Cloud Mist"
+ },
+ {
+  "id": "o24",
+  "segment": "Body & personal care",
+  "rank": 5,
+  "name": "Tea Mist + Hand Dew Duo",
+  "timing": "Act now",
+  "format": "Cloud Mist + matching Hand Dew in one set",
+  "price": "Mass-premium",
+  "notes": [
+   "iced lychee tea",
+   "kyobancha",
+   "fukamushicha",
+   "milk mousse"
+  ],
+  "packaging": "Slim sleeve per tea, styled like a café take-away cup",
+  "target": "Gift buyers and Cloud Mist fans",
+  "why": "Japan's MOTON sells each tea scent as hair & body mist plus hand cream (Dec 2026). SAFF already makes matching mists and Hand Dews in three tea scents.",
+  "trend_ids": [
+   "t005",
+   "t047",
+   "t045"
+  ],
+  "builds_on": [
+   "Annabel Lee",
+   "My Annabel Lee Hand Dew",
+   "Remedia Amoris",
+   "Remedia the Nostalgia Hand Dew",
+   "Sonnet 116",
+   "Solace of Sonnet Hand Dew"
+  ],
+  "gap": "Set and pack only"
  }
 ]

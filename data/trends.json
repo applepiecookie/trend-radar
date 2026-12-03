@@ -1372,7 +1372,8 @@
    "osmanthus",
    "oolong",
    "tea",
-   "lychee"
+   "lychee",
+   "hojicha"
   ],
   "saff": {
    "status": "Partial",
@@ -2113,7 +2114,7 @@
   "source_type": "News & industry",
   "source_name": "Who What Wear",
   "url": "https://www.whowhatwear.com/beauty/fragrance/dark-fruit-fragrance-winter",
-  "strength": "Medium",
+  "strength": "Strong",
   "status": "Ongoing",
   "stage": "Lead market",
   "local_fit": 2,
