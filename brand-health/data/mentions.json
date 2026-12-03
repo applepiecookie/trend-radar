@@ -4850,5 +4850,96 @@
    "Price & value"
   ],
   "summary": "Onix Chillin' Baby scores 4.4 from 5 reviews at about Rp90k, praised for all-day wear but with a sharp alcoholic opening."
+ },
+ {
+  "id": "m323",
+  "date": "2026-06-01",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Female Daily",
+  "url": "https://reviews.femaledaily.com/products/fragrance/edp/saff-co/morfosia-extrait-de-parfum",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Longevity",
+   "Packaging & bottle"
+  ],
+  "summary": "Morfosia scores 4.9 from 15 Female Daily reviews (100% recommend), praised as fresh and unisex with 3–6 hours on skin; one finds the full-size bottle heavy."
+ },
+ {
+  "id": "m324",
+  "date": "2023-04-18",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "IDN Times",
+  "url": "https://www.idntimes.com/life/women/5-parfum-lokal-dengan-konsep-kemasan-dan-aroma-unik-01-l9dnt-f8d63m",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Packaging & bottle",
+   "Scent character"
+  ],
+  "summary": "A local-perfume roundup picks Las Pozas for its nature-themed woody scent and artistic box packaging."
+ },
+ {
+  "id": "m325",
+  "date": "2025-04-24",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Suara.com",
+  "url": "https://www.suara.com/lifestyle/2025/04/24/172500/8-rekomendasi-parfum-lokal-di-tiktok-wangi-semerbak-dan-tahan-lama",
+  "type": "News & media",
+  "sentiment": "Neutral",
+  "themes": [
+   "Scent character",
+   "Brand reputation"
+  ],
+  "summary": "A TikTok-trend list recommends S.O.T.B for fans of strong creamy florals, next to Mykonos Aphrodite and HMNS Orgsm."
+ },
+ {
+  "id": "m326",
+  "date": "2025-07-11",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Lemon8",
+  "url": "https://www.lemon8-app.com/@miaagstyn/7525619220689142293",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Brand reputation",
+   "New launch"
+  ],
+  "summary": "A Jakarta outing post features the Morfosia photo spot at Central Park Mall and mentions free perfume samples for visitors."
+ },
+ {
+  "id": "m327",
+  "date": "2025-12-16",
+  "date_approx": true,
+  "brand": "Onix",
+  "source_name": "Lemon8",
+  "url": "https://www.lemon8-app.com/@its.raraaa13/7584289177220006420",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Scent character"
+  ],
+  "summary": "A user finds Onix soft but noticeable for daily wear, lasting about 4–6 hours with a midday top-up."
+ },
+ {
+  "id": "m328",
+  "date": "2025-12-13",
+  "date_approx": true,
+  "brand": "Onix",
+  "source_name": "Lemon8",
+  "url": "https://www.lemon8-app.com/@its.raraaa13/7583467993008652820",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Price & value"
+  ],
+  "summary": "Onix FWB is called sweet and fresh, worth it for everyday use, lasting 4–6 hours indoors and 3–4 outdoors."
  }
 ]
