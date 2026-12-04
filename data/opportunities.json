@@ -686,5 +686,32 @@
    "Solace of Sonnet Hand Dew"
   ],
   "gap": "Set and pack only"
+ },
+ {
+  "id": "o25",
+  "segment": "Fragrance",
+  "rank": 11,
+  "name": "Black Cherry Ostara Night",
+  "timing": "Watch",
+  "format": "Extrait de Parfum, 8 ml + 35 ml",
+  "price": "Same as current Extraits",
+  "notes": [
+   "black cherry",
+   "plum",
+   "cassis buds",
+   "amber"
+  ],
+  "packaging": "Ostara bottle with a deep-plum label for evening wear",
+  "target": "Young women buying an evening or concert scent",
+  "why": "Plum, black cherry and pomegranate lead new evening launches in lead markets. Ostara already carries raspberry, cassis and amber, so a darker flanker is a short step.",
+  "trend_ids": [
+   "t068",
+   "t014"
+  ],
+  "builds_on": [
+   "Ostara",
+   "Eulalie"
+  ],
+  "gap": "No dark-fruit evening scent yet"
  }
 ]

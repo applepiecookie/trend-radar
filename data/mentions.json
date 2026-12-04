@@ -2894,5 +2894,29 @@
   "date_approx": true,
   "source_name": "Hypebeast",
   "url": "https://hypebeast.com/2026/4/diptyque-classic-candle-reimagined-new-scents-cafe-ortie-sesame-noir-rhubarbe-shiso-release-info"
+ },
+ {
+  "id": "t060-sporked-nestle-zesty-2027-20261018",
+  "trend_id": "t060",
+  "date": "2026-10-18",
+  "date_approx": false,
+  "source_name": "Sporked (Nestlé USA 2027 forecast)",
+  "url": "https://sporked.com/article/goodbye-swicy-these-5-food-trends-will-take-over-2027/"
+ },
+ {
+  "id": "t030-cosmeticsbusiness-swavoury-rice-sesame-20251210",
+  "trend_id": "t030",
+  "date": "2025-12-10",
+  "date_approx": false,
+  "source_name": "Cosmetics Business",
+  "url": "https://cosmeticsbusiness.com/sticky-rice-sesame-and-salt-fragrance-will-enter"
+ },
+ {
+  "id": "t036-qualityedit-minis-discovery-20250507",
+  "trend_id": "t036",
+  "date": "2025-05-07",
+  "date_approx": true,
+  "source_name": "The Quality Edit",
+  "url": "https://thequalityedit.substack.com/p/the-future-of-fragrance-its-mini"
  }
 ]
