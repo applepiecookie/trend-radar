@@ -2838,5 +2838,61 @@
   "date_approx": false,
   "source_name": "ScentAdvice",
   "url": "https://scentadvice.com/untamed-2026-mykonos/"
+ },
+ {
+  "id": "t047-globalcosmeticsnews-olaplex-mist-20260702",
+  "trend_id": "t047",
+  "date": "2026-07-02",
+  "date_approx": false,
+  "source_name": "Global Cosmetics News",
+  "url": "https://www.globalcosmeticsnews.com/olaplex-expands-into-fragrance-with-limited-edition-hair-body-mist/"
+ },
+ {
+  "id": "t047-cosmeticsandtoiletries-amika-aura-20250822",
+  "trend_id": "t047",
+  "date": "2025-08-22",
+  "date_approx": false,
+  "source_name": "Cosmetics & Toiletries",
+  "url": "https://www.cosmeticsandtoiletries.com/formulas-products/bath-shower/news/22948327/amika-enters-fragrance-space-with-amikaaura-hair-body-mist"
+ },
+ {
+  "id": "t011-fimela-premium-body-mist-20260430",
+  "trend_id": "t011",
+  "date": "2026-04-30",
+  "date_approx": false,
+  "source_name": "Fimela",
+  "url": "https://www.fimela.com/beauty/read/6326444/body-mist-premium-menyaingi-parfum-tren-populer-di-kalangan-gen-z"
+ },
+ {
+  "id": "t048-happi-sdj-body-badalada-20260518",
+  "trend_id": "t048",
+  "date": "2026-05-18",
+  "date_approx": false,
+  "source_name": "Happi",
+  "url": "https://www.happi.com/exclusives/sol-de-janeiro-expands-body-care-with-body-badalada-franchise/"
+ },
+ {
+  "id": "t061-perfumerflavorist-sowvital-hand-cream-20251028",
+  "trend_id": "t061",
+  "date": "2025-10-28",
+  "date_approx": false,
+  "source_name": "Perfumer & Flavorist",
+  "url": "https://perfumerflavorist.com/fragrance/personal-care-beauty/news/22953585/sowvital-and-scentmate-launch-collection-of-hand-creams-inspired-by-orchard-fruits"
+ },
+ {
+  "id": "t052-yahoo-fmi-scented-candle-20260223",
+  "trend_id": "t052",
+  "date": "2026-02-23",
+  "date_approx": false,
+  "source_name": "Future Market Insights via Yahoo Finance",
+  "url": "https://finance.yahoo.com/news/scented-candle-market-outlook-2026-090500825.html"
+ },
+ {
+  "id": "t025-hypebeast-diptyque-refill-candle-20260401",
+  "trend_id": "t025",
+  "date": "2026-04-01",
+  "date_approx": true,
+  "source_name": "Hypebeast",
+  "url": "https://hypebeast.com/2026/4/diptyque-classic-candle-reimagined-new-scents-cafe-ortie-sesame-noir-rhubarbe-shiso-release-info"
  }
 ]
