@@ -4941,5 +4941,139 @@
    "Price & value"
   ],
   "summary": "Onix FWB is called sweet and fresh, worth it for everyday use, lasting 4–6 hours indoors and 3–4 outdoors."
+ },
+ {
+  "id": "m329",
+  "date": "2026-12-02",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Databoks (Katadata)",
+  "url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6b0fc0e23494b/10-merek-parfum-terlaris-di-shopee-indonesia-kuartal-iii-2026",
+  "type": "Research",
+  "sentiment": "Neutral",
+  "themes": [
+   "Brand reputation"
+  ],
+  "summary": "Shopee Q3 2026 sales-share ranking puts SAFF 5th (2.44%), behind Mykonos 1st (5.47%) and HMNS 3rd (3.71%)."
+ },
+ {
+  "id": "m330",
+  "date": "2026-12-02",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "IDN Times",
+  "url": "https://idntimes.com/men/grooming/rekomendasi-parfum-lokal-aroma-jasmine-sambac-c1c2-01-491ts-ds75gk",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "New launch",
+   "Scent character"
+  ],
+  "summary": "Jasmine sambac list features new SAFF scents Rae Nira and Alencine next to Mykonos Utopia and Onix Call Me Bento."
+ },
+ {
+  "id": "m331",
+  "date": "2026-04-08",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Liputan6",
+  "url": "https://www.liputan6.com/hot/read/6312511/8-parfum-lokal-tahan-lama-aromanya-mewah-elegan-dan-bikin-betah",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Price & value"
+  ],
+  "summary": "Long-lasting local perfume list ranks SAFF 2nd after HMNS, citing high concentration and Rp89k–249k prices."
+ },
+ {
+  "id": "m332",
+  "date": "2026-03-13",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Ponny Beaute",
+  "url": "https://www.ponnybeaute.co.id/review-saff-co/",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Packaging & bottle",
+   "Price & value"
+  ],
+  "summary": "Blog review reports 4–9 hours of wear by scent family, strong projection and premium-looking packaging; citrus scents fade first."
+ },
+ {
+  "id": "m333",
+  "date": "2026-06-17",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Gopos.id",
+  "url": "https://gopos.id/6-merek-parfum-wanita-lokal-yang-populer-di-tahun-2026/",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Brand reputation",
+   "Range & sizes"
+  ],
+  "summary": "Popular local women's perfume list names SAFF for quality compared with international brands and a wide scent range."
+ },
+ {
+  "id": "m334",
+  "date": "2023-09-07",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Lemon8",
+  "url": "https://lemon8-app.com/viviiyanti_/7276054135361946114?region=id",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Scent character"
+  ],
+  "summary": "Top-4 post rates S.O.T.B and Chno 5/5 (6–8 hours); Loui and Iliad score lower with about 4–5 hours of wear."
+ },
+ {
+  "id": "m335",
+  "date": "2023-10-31",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "YouTube",
+  "url": "https://www.youtube.com/watch?v=a1MCFqOudgY",
+  "type": "Forum & social",
+  "sentiment": "Neutral",
+  "themes": [
+   "Scent character"
+  ],
+  "summary": "Non-sponsored creator video reviews SAFF's Loui scent; no detailed verdict was readable."
+ },
+ {
+  "id": "m336",
+  "date": "2023-09-11",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Hello Sehat",
+  "url": "https://hellosehat.com/hidup-sehat/rekomendasi-parfum-lokal-terbaik/",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Packaging & bottle",
+   "Longevity"
+  ],
+  "summary": "Local perfume list praises SAFF's glass bottle and long wear; HMNS, Onix and Mykonos also listed."
+ },
+ {
+  "id": "m337",
+  "date": "2026-11-30",
+  "date_approx": false,
+  "brand": "Onix",
+  "source_name": "Popbela",
+  "url": "https://www.popbela.com/beauty/make-up/dari-imajinasi-menjadi-karya-yang-bisa-dimiliki-kolaborasi-onix-00-9z5cw-jgszc8/amp",
+  "type": "News & media",
+  "sentiment": "Neutral",
+  "themes": [
+   "New launch",
+   "Price & value"
+  ],
+  "summary": "Onix launched Sagittarius extrait (35ml, about Rp150k) on 23 Nov with an artist painting competition tie-in."
  }
 ]

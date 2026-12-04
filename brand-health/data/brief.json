@@ -1,10 +1,10 @@
 {
- "date": "2026-12-03",
- "headline": "SAFF holds 4.32 on Female Daily (last read 30 Nov), ahead of Mykonos 4.27 and behind Alchemist 4.43 (unchanged); new scent Morfosia scores 4.9 while retailer markdowns of 26–50% stay the main watch point.",
+ "date": "2026-12-04",
+ "headline": "New Shopee Q3 2026 data puts SAFF 5th by sales share (2.44%), behind Mykonos (5.47%) and HMNS (3.71%); Female Daily scores are stable and Harbolnas 12.12 discounting is the next watch point.",
  "kpis_note": "Awareness and NPS need a consumer survey; they are not measured from public web data.",
  "insights": [
   {
-   "text": "Female Daily today: only Alchemist was readable again (4.43 from 569 reviews, unchanged vs 2 Dec and 7 days ago). Last reads: SAFF 4.32 and Mykonos 4.27 (30 Nov), HMNS 4.15 and Onix 4.17 (28 Nov); no brand moved ±0.03 this week.",
+   "text": "Female Daily today: only Alchemist was readable (4.43 from 569 reviews, unchanged vs 3 Dec and 7 days ago). Last reads: SAFF 4.32 and Mykonos 4.27 (30 Nov), HMNS 4.15 and Onix 4.17 (28 Nov); no brand moved ±0.03 this week.",
    "evidence": "ratings"
   },
   {
@@ -16,8 +16,8 @@
    "evidence": "m323"
   },
   {
-   "text": "S.O.T.B makes up a third of SAFF's Female Daily reviews (4.1 from 586) but scores 4.9 from 18,246 Tokopedia ratings; one travel-size buyer says it now smells too common.",
-   "evidence": "m297"
+   "text": "Shopee Q3 2026 sales share (Compas data): Mykonos 5.47% (1st), HMNS 3.71% (3rd), SAFF 2.44% (5th); Alchemist and Onix are outside the top 10.",
+   "evidence": "m329"
   },
   {
    "text": "Price gaps keep widening: Zalora sells Kirithra at Rp259k vs Rp349k list (about 26% off), Beautyhaul runs flash sales up to 50% off, and resellers sell 8ml sizes at about Rp97k.",
@@ -30,7 +30,7 @@
    "horizon": "Now"
   },
   {
-   "text": "Agree a minimum advertised price with retail partners and confirm whether deep-discount resellers and 'saffnco.batam' are official; pin a list of official stores on the main profile.",
+   "text": "Before Harbolnas 12.12, agree a minimum advertised price with retail partners and confirm whether deep-discount resellers and 'saffnco.batam' are official; pin a list of official stores on the main profile.",
    "horizon": "Now"
   },
   {
@@ -48,9 +48,9 @@
  ],
  "watch": [
   "SAFF Female Daily score 4.32 vs Mykonos 4.27 and Alchemist 4.43",
-  "Retailer markdowns (Zalora ~26%, Beautyhaul up to 50%) and unofficial accounts such as 'saffnco.batam'",
-  "Oily texture and 'too common / sharper than expected' scent notes in new SAFF reviews",
-  "New scents ALENCINE, MECHLINE and POSTOJNA: first ratings on Female Daily and retailer listings (Morfosia now 4.9 from 15)",
-  "Female Daily pages for SAFF, HMNS, Mykonos and Onix: not readable on 1–3 Dec"
+  "Shopee sales share: SAFF 2.44% (5th) vs Mykonos 5.47% and HMNS 3.71%; next quarterly ranking",
+  "Harbolnas 12.12 retailer markdowns (Zalora ~26%, Beautyhaul up to 50%) and unofficial accounts such as 'saffnco.batam'",
+  "New scents Rae Nira, ALENCINE, MECHLINE and POSTOJNA: first ratings (Morfosia now 4.9 from 15); Onix launched Sagittarius at about Rp150k",
+  "Female Daily pages for SAFF, HMNS, Mykonos and Onix: not readable on 1–4 Dec"
  ]
 }
