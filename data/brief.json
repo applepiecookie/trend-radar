@@ -618,6 +618,13 @@
    "end": "2026-12-16"
   },
   {
+   "date": "2026-12-11",
+   "end": "2026-12-13",
+   "label": "Djakarta Warehouse Project at JIExpo",
+   "relevance": "Three-night dance festival; heat and sweat test for longevity.",
+   "action_id": "a1"
+  },
+  {
    "date": "2026-12-25",
    "label": "Christmas",
    "relevance": "Gifting: scent-world sets.",
@@ -632,8 +639,15 @@
   },
   {
    "date": "2027-01-16",
-   "label": "BIGBANG at JIS",
+   "label": "BIGBANG at JIS (16–17 Jan)",
    "relevance": "First Indonesia show since 2015; another stadium longevity moment.",
+   "action_id": "a1",
+   "end": "2027-01-17"
+  },
+  {
+   "date": "2027-01-23",
+   "label": "ENHYPEN at JIS and Westlife at GBK",
+   "relevance": "Two big shows on one night; second concert-kit wave.",
    "action_id": "a1"
   },
   {
@@ -652,6 +666,12 @@
    "date": "2027-03-10",
    "label": "Lebaran (estimate)",
    "relevance": "Peak gifting.",
+   "action_id": "a4"
+  },
+  {
+   "date": "2027-03-20",
+   "label": "TXT in Jakarta",
+   "relevance": "K-pop fan moment during Ramadan; gift-set angle.",
    "action_id": "a4"
   }
  ],
@@ -1244,6 +1264,12 @@
    "item": "Best new fragrances Nov 2026",
    "source": "NewBeauty (30 Nov 2026)",
    "url": "https://www.newbeauty.com/view/best-new-fragrances-november-2026",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "Jakarta concerts Dec 2026–Apr 2027",
+   "source": "InvestorTrust (26 Nov 2026)",
+   "url": "https://investortrust.id/lifestyle/123767/bts-tiga-malam-panggung-indonesia-padat-hingga-april",
    "confidence": "Editorial"
   }
  ],

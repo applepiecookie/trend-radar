@@ -2782,5 +2782,61 @@
   "date_approx": false,
   "source_name": "Metro TV News",
   "url": "https://www.metrotvnews.com/read/KvJCJ1A6-bikin-ngiler-ini-4-parfum-lokal-beraroma-makanan-dan-cake"
+ },
+ {
+  "id": "t020-tiktokshop-beauty-20260901",
+  "trend_id": "t020",
+  "date": "2026-09-01",
+  "date_approx": false,
+  "source_name": "Databoks / Cube",
+  "url": "https://databoks.katadata.co.id/teknologi-telekomunikasi/statistik/6a9647aadfb3f/shopee-dan-tiktok-shop-bersaing-ketat-di-pasar-produk-kecantikan-indonesia-kuartal-i-2026"
+ },
+ {
+  "id": "t066-katadata-rp174t-20260902",
+  "trend_id": "t066",
+  "date": "2026-09-02",
+  "date_approx": false,
+  "source_name": "Katadata",
+  "url": "https://katadata.co.id/berita/industri/6a97aa1e2d97b/pasar-kosmetik-indonesia-capai-rp174-triliun-gen-z-jadi-pendorong"
+ },
+ {
+  "id": "t044-investortrust-concerts-20261126",
+  "trend_id": "t044",
+  "date": "2026-11-26",
+  "date_approx": false,
+  "source_name": "InvestorTrust",
+  "url": "https://investortrust.id/lifestyle/123767/bts-tiga-malam-panggung-indonesia-padat-hingga-april"
+ },
+ {
+  "id": "t044-jpnn-drydown-20260730",
+  "trend_id": "t044",
+  "date": "2026-07-30",
+  "date_approx": false,
+  "source_name": "JPNN",
+  "url": "https://m.jpnn.com/news/parfum-berkualitas-dinilai-dari-performa-bukan-sekadar-semprotan-pertama"
+ },
+ {
+  "id": "t039-jpnn-noes-20251013",
+  "trend_id": "t039",
+  "date": "2025-10-13",
+  "date_approx": false,
+  "source_name": "JPNN",
+  "url": "https://www.jpnn.com/news/noes-gandeng-umkm-produsen-parfum-lokal-premium"
+ },
+ {
+  "id": "t056-popbela-scarlett-pistachio-20250914",
+  "trend_id": "t056",
+  "date": "2025-09-14",
+  "date_approx": false,
+  "source_name": "Popbela",
+  "url": "https://www.popbela.com/beauty/make-up/scarlett-luncurkan-parfum-beraroma-pistachio-manis-dan-segar-00-mfw3q-cg6zmq"
+ },
+ {
+  "id": "t071-scentadvice-mykonos-untamed-20260831",
+  "trend_id": "t071",
+  "date": "2026-08-31",
+  "date_approx": false,
+  "source_name": "ScentAdvice",
+  "url": "https://scentadvice.com/untamed-2026-mykonos/"
  }
 ]
