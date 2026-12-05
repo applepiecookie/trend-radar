@@ -5075,5 +5075,123 @@
    "Price & value"
   ],
   "summary": "Onix launched Sagittarius extrait (35ml, about Rp150k) on 23 Nov with an artist painting competition tie-in."
+ },
+ {
+  "id": "m338",
+  "date": "2026-10-26",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "SAFF & Co. blog",
+  "url": "https://saffnco.com/blogs/news/alencine-mechline-merayakan-womanhood-dan-beragam-sisi-feminin",
+  "type": "Retail content",
+  "sentiment": "Neutral",
+  "themes": [
+   "New launch",
+   "Price & value",
+   "Packaging & bottle"
+  ],
+  "summary": "Brand post details ALENCINE and MECHLINE extraits, on sale from 25 Oct in Indonesia and Malaysia; ALENCINE shown at Rp319k vs Rp409k."
+ },
+ {
+  "id": "m339",
+  "date": "2026-11-23",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "SAFF & Co. blog",
+  "url": "https://saffnco.com/blogs/news/6-rekomendasi-koleksi-saff-co-untuk-menemani-musim-hujan",
+  "type": "Retail content",
+  "sentiment": "Neutral",
+  "themes": [
+   "Range & sizes",
+   "Price & value"
+  ],
+  "summary": "Rainy-season guide groups six scents by mood (fresh, bold, earthy); Rae Nira shown at Rp249k vs Rp299k."
+ },
+ {
+  "id": "m340",
+  "date": "2026-12-05",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "SAFF & Co. web store",
+  "url": "https://saffnco.com/collections/frontpage",
+  "type": "Retail content",
+  "sentiment": "Neutral",
+  "themes": [
+   "Price & value"
+  ],
+  "summary": "Official store 'Payday Sale' marks 24 of 43 listed items down about 15–39%, with no end date shown."
+ },
+ {
+  "id": "m341",
+  "date": "2026-10-13",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Fimela",
+  "url": "https://www.fimela.com/beauty/read/8311209/bukan-sekadar-wangi-parfum-bisa-jadi-cara-perempuan-mengekspresikan-diri",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "New launch",
+   "Packaging & bottle"
+  ],
+  "summary": "Feature on ALENCINE and MECHLINE covers the master-perfumer collaboration, scent notes and illustrated pink packaging."
+ },
+ {
+  "id": "m342",
+  "date": "2023-04-17",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "TikTok",
+  "url": "https://www.tiktok.com/@santossid/video/7222953838712589594",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character"
+  ],
+  "summary": "Creator video calls the Troupe scent unexpectedly unique and pleasant."
+ },
+ {
+  "id": "m343",
+  "date": "2026-11-25",
+  "date_approx": false,
+  "brand": "Mykonos",
+  "source_name": "Female Daily",
+  "url": "https://reviews.femaledaily.com/products/fragrance/edp/mykonos/utopia-extrait-de-parfum",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Scent character"
+  ],
+  "summary": "Utopia extrait scores 4.8 with 93% recommending; reviewers report a strong white floral lasting roughly 3–9 hours."
+ },
+ {
+  "id": "m344",
+  "date": "2026-07-26",
+  "date_approx": false,
+  "brand": "Mykonos",
+  "source_name": "MEGA",
+  "url": "https://mega-asia.com/beauty/discoveries/indonesian-fragrance-brands-mykonos-hmns-velixir",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Brand reputation"
+  ],
+  "summary": "Regional feature lists Mykonos and HMNS among five Indonesian brands shaping modern perfumery; SAFF is not included."
+ },
+ {
+  "id": "m345",
+  "date": "2026-04-08",
+  "date_approx": true,
+  "brand": "Mykonos",
+  "source_name": "Parfumo",
+  "url": "https://www.parfumo.com/Perfumes/mykonos/slow-living-eau-de-parfum/reviews/701068",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Price & value"
+  ],
+  "summary": "Reviewer scores Slow Living 8.5/10, likens it to a designer neroli scent and reports about 7 hours of wear."
  }
 ]
