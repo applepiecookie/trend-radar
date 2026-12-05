@@ -713,5 +713,35 @@
    "Eulalie"
   ],
   "gap": "No dark-fruit evening scent yet"
+ },
+ {
+  "id": "o26",
+  "segment": "Market & consumer",
+  "rank": 3,
+  "name": "Scent World Hamper",
+  "timing": "Act now",
+  "format": "Gift box: 8 ml Extrait + matching Deo or Hand Potion + Body Potion",
+  "price": "Mid-range gift tier",
+  "notes": [
+   "violet leaf",
+   "rose",
+   "peony"
+  ],
+  "packaging": "Ready-to-gift sleeve that works for 12.12, then Ramadan with a sleeve swap",
+  "target": "Online gift buyers, Gen Z and young professionals",
+  "why": "Gift sets and hampers sold online rose 133% quarter on quarter in Q1 2026. Minis are 38% of US prestige fragrance sales, so a small-size hamper fits how people now buy.",
+  "trend_ids": [
+   "t069",
+   "t036",
+   "t051"
+  ],
+  "builds_on": [
+   "Loui",
+   "Loui's Lullaby Deo",
+   "Loui's Lullaby Hand Potion",
+   "Loui's Lullaby Body Potion",
+   "8 ml & 2 ml sizes"
+  ],
+  "gap": "SAFF has the formats but no ready-made hamper sold as one gift."
  }
 ]

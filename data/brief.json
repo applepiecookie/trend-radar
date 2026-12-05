@@ -1,6 +1,6 @@
 {
- "date": "2026-12-05",
- "one_line": "Harbolnas opens in five days and BTS plays GBK in three weeks: lead every SAFF listing with the 8 ml concert kit and melati edit, backed by wear-test proof.",
+ "date": "2026-12-06",
+ "one_line": "Mini sizes now drive perfume growth worldwide; with Harbolnas opening in four days, make SAFF's 8 ml Extraits the first thing shoppers see.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -598,12 +598,6 @@
   }
  ],
  "moments": [
-  {
-   "date": "2026-12-05",
-   "label": "BOYNEXTDOOR at ICE BSD",
-   "relevance": "K-pop fans; concert-kit content.",
-   "action_id": "a1"
-  },
   {
    "date": "2026-12-06",
    "label": "5 Seconds of Summer at Indonesia Arena",
@@ -1277,6 +1271,12 @@
    "source": "Cube Asia (Aug 2026)",
    "url": "https://cube.asia/indonesia-beauty-personal-care-ecommerce-2026/",
    "confidence": "Market report summary"
+  },
+  {
+   "item": "Mini perfume growth (Spate, Circana)",
+   "source": "Cosmetics Business (May 2026)",
+   "url": "https://www.cosmeticsbusiness.com/scent-stacking-how-minis-and-discovery-sets-are",
+   "confidence": "Published data"
   }
  ],
  "scent_worlds": [
@@ -1479,12 +1479,12 @@
   },
   {
    "name": "Packaging & format",
-   "message": "Small and refillable formats are where perfume grows: launches now ship a 10 ml from day one, and holiday buyers want ready sets. Recruit with SAFF's 8 ml sizes now, then test a refill case and a solid stick.",
+   "message": "Small sizes are now the growth engine: minis are a top trend and new launches ship a 10 ml from day one. Recruit with SAFF's 8 ml sets now, then test a refill case and a solid stick.",
    "happening": [
     {
-     "text": "Mini and discovery sets rose 41% in US prestige fragrance (Jan–Sep 2025); gift sets are over a quarter of Q4 sales.",
-     "source": "Scento / Circana",
-     "url": "https://www.scento.com/cz/blog/perfume-gifting-statistics-2026"
+     "text": "Spate ranks mini perfume as 2026's top beauty trend (+78.4%); minis are 38% of US prestige fragrance sales.",
+     "source": "Cosmetics Business",
+     "url": "https://www.cosmeticsbusiness.com/scent-stacking-how-minis-and-discovery-sets-are"
     },
     {
      "text": "Aptar's Nomad Refill is a 10 ml purse spray that refills from standard bottles in under 5 seconds (Apr 2026).",
