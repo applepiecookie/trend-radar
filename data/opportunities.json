@@ -743,5 +743,32 @@
    "8 ml & 2 ml sizes"
   ],
   "gap": "SAFF has the formats but no ready-made hamper sold as one gift."
+ },
+ {
+  "id": "o27",
+  "segment": "Packaging & format",
+  "rank": 5,
+  "name": "Kie Raha Aqua 2027 Edition",
+  "timing": "Test next",
+  "format": "8 ml Extrait in a limited aqua sleeve, plus a 2 ml sample in gift sets",
+  "price": "Same as current 8 ml",
+  "notes": [
+   "yuzu",
+   "cajuput",
+   "aquamare"
+  ],
+  "packaging": "Aqua Splash-tinted sleeve over the existing bottle; no new mould",
+  "target": "Gen Z and young professionals who shop by thumbnail",
+  "why": "Pantone named Aqua Splash its 2027 colour, and dsm-firmenich launched a full scent range around it. Kie Raha is already aquatic, so only the look changes.",
+  "trend_ids": [
+   "t074",
+   "t023",
+   "t001"
+  ],
+  "builds_on": [
+   "Kie Raha",
+   "8 ml & 2 ml sizes"
+  ],
+  "gap": "First SAFF pack designed around a trend colour."
  }
 ]

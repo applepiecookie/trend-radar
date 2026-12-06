@@ -1,6 +1,6 @@
 {
- "date": "2026-12-06",
- "one_line": "Mini sizes now drive perfume growth worldwide; with Harbolnas opening in four days, make SAFF's 8 ml Extraits the first thing shoppers see.",
+ "date": "2026-12-07",
+ "one_line": "2027's colour, Aqua Splash, already has its own perfume, diffuser and body wash from dsm-firmenich; Kie Raha is SAFF's ready-made aquatic answer.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -248,7 +248,7 @@
    "items": [
     {
      "title": "Smaller sizes win",
-     "text": "50 ml and discovery sets replace 100 ml as the default; SAFF's 35, 8 and 2 ml sizing is already aligned.",
+     "text": "50 ml and discovery sets replace 100 ml as the default; SAFF's 35, 8 and 2 ml sizing is already aligned. New launches such as Burberry Her Wisteria now ship a 10 ml from day one.",
      "products": [
       "8 ml & 2 ml sizes"
      ]
@@ -264,6 +264,14 @@
      "products": [
       "Loui",
       "SAFF"
+     ]
+    },
+    {
+     "title": "Aqua is 2027's colour",
+     "text": "Pantone picked Aqua Splash, a watery blue-green, and dsm-firmenich built a scent range around it. Kie Raha is SAFF's aquatic Extrait and the natural hero for an aqua look.",
+     "products": [
+      "Kie Raha",
+      "Mechline"
      ]
     }
    ]
@@ -595,15 +603,31 @@
     "t028"
    ],
    "metric": "Listing views and add-to-cart for the four scents, 10–16 Dec vs the week before"
+  },
+  {
+   "id": "a21",
+   "action": "Aqua Splash look for Kie Raha",
+   "detail": "Pantone's 2027 colour is a watery blue-green. Shoot Kie Raha (yuzu, cajuput, aquamare) on aqua backgrounds for January content and test an aqua 8 ml sleeve.",
+   "type": "Packaging & content",
+   "horizon": "Next",
+   "effort": "S",
+   "team": [
+    "Brand",
+    "Design",
+    "Content"
+   ],
+   "products": [
+    "Kie Raha",
+    "8 ml & 2 ml sizes"
+   ],
+   "trend_ids": [
+    "t074",
+    "t001"
+   ],
+   "metric": "Kie Raha page views and add-to-cart vs December"
   }
  ],
  "moments": [
-  {
-   "date": "2026-12-06",
-   "label": "5 Seconds of Summer at Indonesia Arena",
-   "relevance": "Second Jakarta date; concert-kit push.",
-   "action_id": "a1"
-  },
   {
    "date": "2026-12-10",
    "label": "Harbolnas 2026 (10–16 Dec, 12.12 peak)",
@@ -746,7 +770,8 @@
   "Banda Aceh's 'perfume city' plan (patchouli lab, target 2028) and whether local brands start naming Aceh patchouli.",
   "TXT 'Steal the Wind' Jakarta show in March 2027: confirm the date, then add it to moments.",
   "More local jasmine sambac (melati) launches and roundups, and whether rivals start telling melati as a heritage note.",
-  "Tea perfume lines from Taiwan and Japan (P.Seven, MOTON) reaching Southeast Asian retail."
+  "Tea perfume lines from Taiwan and Japan (P.Seven, MOTON) reaching Southeast Asian retail.",
+  "Aqua Splash packs and watery launches from local brands in early 2027."
  ],
  "coverage": "Open web only: news, retail listings, review sites and published data. X, TikTok, Instagram and Shopee are not read directly, so social buzz is under-represented. Product facts come from SAFF's own product list (names and notes only).",
  "sources": [
@@ -1277,6 +1302,18 @@
    "source": "Cosmetics Business (May 2026)",
    "url": "https://www.cosmeticsbusiness.com/scent-stacking-how-minis-and-discovery-sets-are",
    "confidence": "Published data"
+  },
+  {
+   "item": "Pantone 2027 Aqua Splash; dsm-firmenich scent range",
+   "source": "BeautyMatter (Dec 2026)",
+   "url": "https://beautymatter.com/articles/pantone-debuts-aqua-splash-as-2027-color-of-the-year",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "Aqua Splash packaging examples",
+   "source": "The Dieline (Dec 2026)",
+   "url": "https://thedieline.com/pantone-color-of-the-year-2027-aqua-splash-packaging/",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
@@ -1479,7 +1516,7 @@
   },
   {
    "name": "Packaging & format",
-   "message": "Small sizes are now the growth engine: minis are a top trend and new launches ship a 10 ml from day one. Recruit with SAFF's 8 ml sets now, then test a refill case and a solid stick.",
+   "message": "Small sizes are now the growth engine, and 2027's colour is a watery aqua. Recruit with SAFF's 8 ml sets now, refresh Kie Raha's look for 2027, then test a refill case and a solid stick.",
    "happening": [
     {
      "text": "Spate ranks mini perfume as 2026's top beauty trend (+78.4%); minis are 38% of US prestige fragrance sales.",
@@ -1497,14 +1534,15 @@
      "url": "https://www.glossy.co/beauty/can-solid-perfume-be-the-next-body-mist/"
     },
     {
-     "text": "Burberry's new Her Wisteria (Dec 2026) comes in 10, 30, 50 and 100 ml; 10 ml is now a standard launch size.",
-     "source": "Now Smell This",
-     "url": "https://nstperfume.com/2026/12/01/burberry-her-wisteria-new-fragrance/"
+     "text": "Pantone's 2027 colour is Aqua Splash; dsm-firmenich made a matching EDP, diffuser and body wash.",
+     "source": "BeautyMatter",
+     "url": "https://beautymatter.com/articles/pantone-debuts-aqua-splash-as-2027-color-of-the-year"
     }
    ],
    "saff_has": [
     "Extraits in 35, 8 and 2 ml.",
-    "Travel-size Cloud Mist (Annabel Lee)."
+    "Travel-size Cloud Mist (Annabel Lee).",
+    "Kie Raha, an aquatic Extrait, fits the 2027 aqua colour."
    ],
    "gaps": [
     "No ready-made discovery set",
@@ -1513,7 +1551,7 @@
    ],
    "action_ids": [
     "a4",
-    "a11",
+    "a21",
     "a15",
     "a18"
    ]
@@ -1557,7 +1595,8 @@
    "action_ids": [
     "a1",
     "a13",
-    "a6"
+    "a6",
+    "a11"
    ]
   }
  ],

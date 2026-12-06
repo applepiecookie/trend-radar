@@ -1704,7 +1704,8 @@
    "perfume balm",
    "alcohol-free",
    "travel size",
-   "jelly stick"
+   "jelly stick",
+   "cream perfume"
   ],
   "saff": {
    "status": "White space",
@@ -2288,6 +2289,38 @@
     "Loui"
    ],
    "note": "SAFF sells via official stores; reseller reach is untested in public data."
+  }
+ },
+ {
+  "id": "t074",
+  "found": "2026-12-07",
+  "published": "2026-12",
+  "segment": "Packaging & format",
+  "category": "Packaging & design",
+  "trend": "Aqua Splash: watery blue-green for 2027",
+  "summary": "Pantone named Aqua Splash (14-4812), a blue-green, its 2027 colour on 1 Dec 2026. dsm-firmenich built a matching scent range: EDP, reed diffuser, body wash and more.",
+  "angle": "Aqua packs and watery scents will look current through 2027, and SAFF already has an aquatic Extrait.",
+  "idea": "Give Kie Raha (yuzu, cajuput, aquamare) a limited aqua-tinted 8 ml sleeve and lead 2027 visuals with it.",
+  "source_type": "News & industry",
+  "source_name": "The Dieline",
+  "url": "https://thedieline.com/pantone-color-of-the-year-2027-aqua-splash-packaging/",
+  "strength": "Medium",
+  "status": "New",
+  "stage": "Upstream",
+  "local_fit": 2,
+  "keywords": [
+   "aquatic",
+   "fresh",
+   "colour of the year",
+   "sea salt"
+  ],
+  "saff": {
+   "status": "Partial",
+   "products": [
+    "Kie Raha",
+    "Mechline"
+   ],
+   "note": "Kie Raha is aquatic and Mechline has lotus, but no SAFF pack uses aqua colour."
   }
  }
 ]

@@ -3062,5 +3062,77 @@
   "date_approx": false,
   "source_name": "Mann Publications",
   "url": "https://www.mannpublications.com/mannabouttown/2026/05/07/valentino-beauty-introduces-born-in-roma-hair-and-body-mists-a-new-sensorial-experience-for-summer-2026/"
+ },
+ {
+  "id": "t074-dieline-aquasplash-20261201",
+  "trend_id": "t074",
+  "date": "2026-12-01",
+  "date_approx": false,
+  "source_name": "The Dieline",
+  "url": "https://thedieline.com/pantone-color-of-the-year-2027-aqua-splash-packaging/"
+ },
+ {
+  "id": "t074-beautymatter-aquasplash-20261202",
+  "trend_id": "t074",
+  "date": "2026-12-02",
+  "date_approx": false,
+  "source_name": "BeautyMatter",
+  "url": "https://beautymatter.com/articles/pantone-debuts-aqua-splash-as-2027-color-of-the-year"
+ },
+ {
+  "id": "t074-newbeauty-aquasplash-20261201",
+  "trend_id": "t074",
+  "date": "2026-12-01",
+  "date_approx": false,
+  "source_name": "NewBeauty",
+  "url": "https://www.newbeauty.com/view/pantone-color-of-the-year-2027-beauty"
+ },
+ {
+  "id": "t064-beautymatter-dsmfirmenich-aquasplash-20261202",
+  "trend_id": "t064",
+  "date": "2026-12-02",
+  "date_approx": false,
+  "source_name": "BeautyMatter",
+  "url": "https://beautymatter.com/articles/pantone-debuts-aqua-splash-as-2027-color-of-the-year"
+ },
+ {
+  "id": "t055-tamburins-perfumeshellx-20261001",
+  "trend_id": "t055",
+  "date": "2026-10-01",
+  "date_approx": true,
+  "source_name": "Yahoo Lifestyle",
+  "url": "https://www.yahoo.com/lifestyle/k-beauty-brand-tamburins-introduces-065907832.html"
+ },
+ {
+  "id": "t061-tamburins-perfumeshellx-20261001",
+  "trend_id": "t061",
+  "date": "2026-10-01",
+  "date_approx": true,
+  "source_name": "Yahoo Lifestyle",
+  "url": "https://www.yahoo.com/lifestyle/k-beauty-brand-tamburins-introduces-065907832.html"
+ },
+ {
+  "id": "t065-eurofragance-olivante-20251023",
+  "trend_id": "t065",
+  "date": "2025-10-23",
+  "date_approx": false,
+  "source_name": "PR Newswire (Eurofragance)",
+  "url": "https://www.prnewswire.com/id/rilis-berita/eurofragance-perkenalkan-olivante-bahan-inovatif-terbaru-untuk-parfum-premium-302592292.html"
+ },
+ {
+  "id": "t045-nez-notesshanghai-20260521",
+  "trend_id": "t045",
+  "date": "2026-05-21",
+  "date_approx": false,
+  "source_name": "Nez",
+  "url": "https://mag.bynez.com/en/fairs-events/notes-shanghai-chinas-fragrance-moment/"
+ },
+ {
+  "id": "t034-nez-notesshanghai-20260521",
+  "trend_id": "t034",
+  "date": "2026-05-21",
+  "date_approx": false,
+  "source_name": "Nez",
+  "url": "https://mag.bynez.com/en/fairs-events/notes-shanghai-chinas-fragrance-moment/"
  }
 ]
