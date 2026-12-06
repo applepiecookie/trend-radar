@@ -2998,5 +2998,29 @@
   "date_approx": true,
   "source_name": "The Perfume Shop",
   "url": "https://www.theperfumeshop.com/blog/fragrance/new-perfume-launches"
+ },
+ {
+  "id": "t020-fortuneidn-tiktokbeauty60-20260526",
+  "trend_id": "t020",
+  "date": "2026-05-26",
+  "date_approx": false,
+  "source_name": "Fortune IDN",
+  "url": "https://www.fortuneidn.com/business/dipacu-konten-transaksi-kosmetik-di-tiktok-shop-naik-60-per-tahun-00-ccw2k-rdk9gq/amp"
+ },
+ {
+  "id": "t013-glossy-tiktokshopfragrance-20260331",
+  "trend_id": "t013",
+  "date": "2026-03-31",
+  "date_approx": false,
+  "source_name": "Glossy",
+  "url": "https://www.glossy.co/beauty/beauty-briefing-how-fragrance-is-winning-on-tiktok-shop/"
+ },
+ {
+  "id": "t069-voi-1212shakepromo-20251229",
+  "trend_id": "t069",
+  "date": "2025-12-29",
+  "date_approx": true,
+  "source_name": "VOI",
+  "url": "https://voi.id/en/amp/547244"
  }
 ]
