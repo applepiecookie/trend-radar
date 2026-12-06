@@ -3022,5 +3022,45 @@
   "date_approx": true,
   "source_name": "VOI",
   "url": "https://voi.id/en/amp/547244"
+ },
+ {
+  "id": "t049-dove-holidaytreatsdeo-20261203",
+  "trend_id": "t049",
+  "date": "2026-12-03",
+  "date_approx": false,
+  "source_name": "Parade",
+  "url": "https://parade.com/news/doves-new-limited-edition-body-care-collection-is-a-cozy-twist-on-holiday-desserts"
+ },
+ {
+  "id": "t047-dove-holidaytreatsmist-20261203",
+  "trend_id": "t047",
+  "date": "2026-12-03",
+  "date_approx": false,
+  "source_name": "Parade",
+  "url": "https://parade.com/news/doves-new-limited-edition-body-care-collection-is-a-cozy-twist-on-holiday-desserts"
+ },
+ {
+  "id": "t064-bbw-candleday-countryapple-20261202",
+  "trend_id": "t064",
+  "date": "2026-12-02",
+  "date_approx": false,
+  "source_name": "GlobeNewswire (Bath & Body Works)",
+  "url": "https://www.globenewswire.com/news-release/2026/12/02/3413849/0/en/bath-body-works-celebrates-15-years-of-candle-day-with-50-new-and-returning-fragrances.html"
+ },
+ {
+  "id": "t046-avella-kitchencandle-20261128",
+  "trend_id": "t046",
+  "date": "2026-11-28",
+  "date_approx": false,
+  "source_name": "Citi Newsroom",
+  "url": "https://www.citinewsroom.com/2026/11/avella-living-introduces-kitchen-candle-designed-to-tackle-lingering-cooking-smells/"
+ },
+ {
+  "id": "t047-valentino-borninromamist-20260507",
+  "trend_id": "t047",
+  "date": "2026-05-07",
+  "date_approx": false,
+  "source_name": "Mann Publications",
+  "url": "https://www.mannpublications.com/mannabouttown/2026/05/07/valentino-beauty-introduces-born-in-roma-hair-and-body-mists-a-new-sensorial-experience-for-summer-2026/"
  }
 ]
