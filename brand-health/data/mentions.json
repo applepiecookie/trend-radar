@@ -5193,5 +5193,111 @@
    "Price & value"
   ],
   "summary": "Reviewer scores Slow Living 8.5/10, likens it to a designer neroli scent and reports about 7 hours of wear."
+ },
+ {
+  "id": "m346",
+  "date": "2026-12-06",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Tokopedia (official store)",
+  "url": "https://www.tokopedia.com/saffnco/saff-co-extrait-de-parfum-saff/review",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Ratings & reviews",
+   "Packaging & bottle",
+   "Longevity"
+  ],
+  "summary": "The SAFF scent listing shows 5.0 from 5,742 ratings (about 0.3% at 1–2 stars); buyers praise lasting scent, with a few noting loose caps or dented boxes."
+ },
+ {
+  "id": "m347",
+  "date": "2026-12-05",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "IDN Times",
+  "url": "https://www.idntimes.com/men/grooming/rekomendasi-parfum-lokal-untuk-menemani-kehangatan-perayaan-natal-c1c2-01-491ts-nbsx7b",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character"
+  ],
+  "summary": "Christmas list of five local perfumes picks SAFF Irai Leima as a light, clean floral-aquatic option next to HMNS, Mykonos and Alchemist."
+ },
+ {
+  "id": "m348",
+  "date": "2026-12-06",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Tribun Shopping",
+  "url": "https://shopping.tribunnews.com/2026/12/06/3-varian-saff-and-co-hand-potion-cocok-untuk-penggunaan-sehari-hari",
+  "type": "Retail content",
+  "sentiment": "Positive",
+  "themes": [
+   "Range & sizes"
+  ],
+  "summary": "Shopping article presents three SAFF Hand Potion variants as suited to everyday use (headline only; page could not be read)."
+ },
+ {
+  "id": "m349",
+  "date": "2025-02-08",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Lemon8",
+  "url": "https://www.lemon8-app.com/@rinadinda33/7468856886725804552",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Longevity"
+  ],
+  "summary": "User calls Solaris a comfortable citrus-floral that turns creamy, lasting about 5–6 hours, but not a true dupe of a designer scent."
+ },
+ {
+  "id": "m350",
+  "date": "2026-09-13",
+  "date_approx": true,
+  "brand": "Mykonos",
+  "source_name": "Female Daily",
+  "url": "https://reviews.femaledaily.com/products/fragrance/edp/mykonos/eau-de-perfume-musk-aura-4",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Longevity",
+   "Ratings & reviews"
+  ],
+  "summary": "Musk Aura holds 4.4 from 28 reviews with 85% recommending; clean musky scent lasts about 3–6 hours, though some find it generic."
+ },
+ {
+  "id": "m351",
+  "date": "2026-07-09",
+  "date_approx": true,
+  "brand": "Mykonos",
+  "source_name": "Female Daily",
+  "url": "https://reviews.femaledaily.com/products/fragrance/edp/mykonos/cafe-drops-edp",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Longevity",
+   "Price & value"
+  ],
+  "summary": "Cafe Drops scores 4.4 from 10 reviews (90% recommend) for a strong coffee gourmand; a few say the coffee note dominates or the price is high."
+ },
+ {
+  "id": "m352",
+  "date": "2026-04-26",
+  "date_approx": true,
+  "brand": "HMNS",
+  "source_name": "Female Daily",
+  "url": "https://reviews.femaledaily.com/products/fragrance/edc-body-mist-spray/hmns-perfume/sore-ena",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Longevity"
+  ],
+  "summary": "HMNS SORE Źena body mist rates 4.9 from 7 reviews, all recommending its creamy vanilla-coconut scent and good wear for a mist."
  }
 ]
