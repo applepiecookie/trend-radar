@@ -382,7 +382,7 @@
   {
    "id": "a12",
    "action": "Sell Deo Potion on its scent",
-   "detail": "Name and show each Deo Potion as its Extrait's scent ('your perfume, in a deo'), and target 16–35 shoppers who already use deo beyond the underarm.",
+   "detail": "Name and show each Deo Potion as its Extrait's scent ('your perfume, in a deo'), and target 16–35 shoppers who already use deo beyond the underarm. Pair Into SAFF's Shadow Deo with Am Kamin Cloud Mist as a men's all-over set.",
    "type": "Content",
    "horizon": "Next",
    "effort": "S",
@@ -391,10 +391,12 @@
     "Into SAFF's Shadow Deo",
     "Reign of Solaris Deo",
     "Loui's Lullaby Deo",
-    "Ode to Ostara Deo"
+    "Ode to Ostara Deo",
+    "Am Kamin"
    ],
    "trend_ids": [
-    "t049"
+    "t049",
+    "t075"
    ],
    "metric": "Deo Potion repeat rate; share of Deo buyers who also buy the Extrait"
   },

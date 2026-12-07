@@ -2322,5 +2322,40 @@
    ],
    "note": "Kie Raha is aquatic and Mechline has lotus, but no SAFF pack uses aqua colour."
   }
+ },
+ {
+  "id": "t075",
+  "found": "2026-12-07",
+  "published": "2026-07",
+  "segment": "Body & personal care",
+  "category": "Product format",
+  "trend": "Bold men's body and cologne mists",
+  "summary": "Men's demand for long-lasting 'beast mode' scent is moving into body care: Bespoke London launched oud, saffron and suede body mists, and Sol de Janeiro added two 90 ml men's cologne mists at $26.",
+  "angle": "Men's perfume is SAFF's fastest-growing online pocket, but its mists are framed as soft and feminine; a cheaper men's mist could pull in new buyers.",
+  "idea": "Pair Am Kamin Cloud Mist with Into SAFF's Shadow Deo as a men's all-over set, and test a cologne-style mist in the SAFF scent.",
+  "source_type": "News & industry",
+  "source_name": "Cosmetics Business, Perfumer & Flavorist",
+  "url": "https://cosmeticsbusiness.com/the-beast-mode-fragrance-trend-is-moving-into",
+  "strength": "Medium",
+  "status": "New",
+  "stage": "Lead market",
+  "local_fit": 3,
+  "keywords": [
+   "body mist",
+   "deodorant",
+   "men's fragrance",
+   "longevity",
+   "oud"
+  ],
+  "saff": {
+   "status": "Partial",
+   "products": [
+    "Am Kamin",
+    "Into SAFF's Shadow Deo",
+    "Reign of Solaris Deo",
+    "SAFF"
+   ],
+   "note": "SAFF has spicy Am Kamin mist and masculine Deo Potions, but no mist sold to men."
+  }
  }
 ]
