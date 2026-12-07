@@ -2180,7 +2180,7 @@
   "source_name": "Have a Good Holiday (SHIRO)",
   "url": "https://www.haveagood-holiday.com/en/articles/shiro-holiday-perfume-2026",
   "strength": "Early",
-  "status": "New",
+  "status": "Ongoing",
   "stage": "Lead market",
   "local_fit": 2,
   "keywords": [
@@ -2356,6 +2356,38 @@
     "SAFF"
    ],
    "note": "SAFF has spicy Am Kamin mist and masculine Deo Potions, but no mist sold to men."
+  }
+ },
+ {
+  "id": "t076",
+  "found": "2026-12-08",
+  "published": "2026-04",
+  "segment": "Packaging & format",
+  "category": "Packaging & design",
+  "trend": "Bag-charm minis and fragrance keychains",
+  "summary": "Beauty is clipping onto bags: 'beauty charm' talk online rose 41.8% to 218,000 posts in Vietnam, and brands sell perfume minis with charm holders from about $6 to $20.",
+  "angle": "SAFF's 8 ml Extraits are already the right size; a charm holder turns them into a visible, giftable accessory for Gen Z.",
+  "idea": "Sell the 8 ml Extrait with a clip-on charm sleeve as a Harbolnas and Christmas add-on, starting with Loui and Annabel Lee fans.",
+  "source_type": "News & industry",
+  "source_name": "Index.vn / VnEconomy, Glossy, NewBeauty",
+  "url": "https://index.vn/en/news/beauty-charm-trend-gains-traction-in-decorative-accessory-market",
+  "strength": "Medium",
+  "status": "New",
+  "stage": "Lead market",
+  "local_fit": 2,
+  "keywords": [
+   "bag charm",
+   "keychain",
+   "travel size",
+   "body mist"
+  ],
+  "saff": {
+   "status": "White space",
+   "products": [
+    "8 ml & 2 ml sizes",
+    "Annabel Lee"
+   ],
+   "note": "SAFF has 8 ml Extraits and a travel Cloud Mist, but nothing designed to clip on and show."
   }
  }
 ]

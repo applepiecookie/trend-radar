@@ -1,6 +1,6 @@
 {
- "date": "2026-12-07",
- "one_line": "2027's colour, Aqua Splash, already has its own perfume, diffuser and body wash from dsm-firmenich; Kie Raha is SAFF's ready-made aquatic answer.",
+ "date": "2026-12-08",
+ "one_line": "Harbolnas opens on 10 Dec: get the concert kit and the melati edit live on Shopee and TikTok Shop before the 12.12 peak.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -273,6 +273,14 @@
       "Kie Raha",
       "Mechline"
      ]
+    },
+    {
+     "title": "Minis become bag charms",
+     "text": "Beauty minis now come with clip-on charm holders, from £6 mist-and-charm sets in the UK to perfume charm cases at Sephora. SAFF's 8 ml Extraits and the Annabel Lee travel mist are the right size.",
+     "products": [
+      "8 ml & 2 ml sizes",
+      "Annabel Lee"
+     ]
     }
    ]
   }
@@ -423,7 +431,7 @@
   {
    "id": "a4",
    "action": "8 ml discovery sets: holiday, then Ramadan",
-   "detail": "Build a 3–4 scent 8 ml set for Harbolnas and Christmas now, then re-skin it for Ramadan & Lebaran 2027 with a Body or Hand Potion.",
+   "detail": "Build a 3–4 scent 8 ml set for Harbolnas and Christmas now, with an optional clip-on charm sleeve; re-skin it for Ramadan & Lebaran 2027 with a Body or Hand Potion.",
    "type": "Bundle + Pack",
    "horizon": "Now",
    "effort": "M",
@@ -436,7 +444,8 @@
    "trend_ids": [
     "t036",
     "t042",
-    "t011"
+    "t011",
+    "t076"
    ],
    "metric": "Sets launched by mid-Jan 2027; share of new customers buying a set"
   },
@@ -456,8 +465,8 @@
   },
   {
    "id": "a15",
-   "action": "Refillable 8 ml travel case",
-   "detail": "Brief a refillable travel case that takes SAFF's 8 ml refills, turning the travel size into an entry product; refill pumps for purse-size 13 mm necks now exist off the shelf.",
+   "action": "Refillable 8 ml charm case",
+   "detail": "Brief a refillable 8 ml travel case that clips onto a bag like a charm; refill pumps for purse-size necks exist off the shelf, and beauty bag charms are a growing accessory.",
    "type": "NPD",
    "horizon": "Later",
    "effort": "L",
@@ -467,7 +476,8 @@
    ],
    "trend_ids": [
     "t051",
-    "t025"
+    "t025",
+    "t076"
    ],
    "metric": "Case brief; refill repurchase rate after launch"
   },
@@ -773,7 +783,8 @@
   "TXT 'Steal the Wind' Jakarta show in March 2027: confirm the date, then add it to moments.",
   "More local jasmine sambac (melati) launches and roundups, and whether rivals start telling melati as a heritage note.",
   "Tea perfume lines from Taiwan and Japan (P.Seven, MOTON) reaching Southeast Asian retail.",
-  "Aqua Splash packs and watery launches from local brands in early 2027."
+  "Aqua Splash packs and watery launches from local brands in early 2027.",
+  "Indonesian brands selling perfume minis as bag charms or keychains."
  ],
  "coverage": "Open web only: news, retail listings, review sites and published data. X, TikTok, Instagram and Shopee are not read directly, so social buzz is under-represented. Product facts come from SAFF's own product list (names and notes only).",
  "sources": [
@@ -1322,6 +1333,12 @@
    "source": "Kontan (4 Dec 2026)",
    "url": "https://industri.kontan.co.id/news/penjualan-parfum-pria-di-e-commerce-naik-306-airlangga-soroti-dominasi-merek-lokal",
    "confidence": "Government figure via news"
+  },
+  {
+   "item": "Beauty charm trend: +41.8% online discussion",
+   "source": "Index.vn / VnEconomy (25 Apr 2026)",
+   "url": "https://index.vn/en/news/beauty-charm-trend-gains-traction-in-decorative-accessory-market",
+   "confidence": "News citing social listening data"
   }
  ],
  "scent_worlds": [
@@ -1524,7 +1541,7 @@
   },
   {
    "name": "Packaging & format",
-   "message": "Small sizes are now the growth engine, and 2027's colour is a watery aqua. Recruit with SAFF's 8 ml sets now, refresh Kie Raha's look for 2027, then test a refill case and a solid stick.",
+   "message": "Small sizes are now the growth engine, and they are turning into accessories that clip onto bags. Recruit with SAFF's 8 ml sets now, refresh Kie Raha's look for 2027, then test a refillable charm case and a solid stick.",
    "happening": [
     {
      "text": "Spate ranks mini perfume as 2026's top beauty trend (+78.4%); minis are 38% of US prestige fragrance sales.",
@@ -1532,9 +1549,9 @@
      "url": "https://www.cosmeticsbusiness.com/scent-stacking-how-minis-and-discovery-sets-are"
     },
     {
-     "text": "Aptar's Nomad Refill is a 10 ml purse spray that refills from standard bottles in under 5 seconds (Apr 2026).",
-     "source": "GCI Magazine",
-     "url": "https://www.gcimagazine.com/packaging/dispensing/news/22965689/refill-in-5-seconds-recycle-everything-aptars-packaging-lineup-targets-circular-luxury-at-luxe-pack-nyc"
+     "text": "'Beauty charm' posts rose 41.8% to over 218,000 in a year; Chanel and Fenty sell clip-on minis.",
+     "source": "Index.vn / VnEconomy",
+     "url": "https://index.vn/en/news/beauty-charm-trend-gains-traction-in-decorative-accessory-market"
     },
     {
      "text": "Solid perfume searches rose 174.6% in 2025; Sol de Janeiro's alcohol-free balm sticks claim up to 10 hours.",
@@ -1554,7 +1571,7 @@
    ],
    "gaps": [
     "No ready-made discovery set",
-    "No refillable travel case",
+    "No clip-on or refillable travel case",
     "No solid / balm format"
    ],
    "action_ids": [

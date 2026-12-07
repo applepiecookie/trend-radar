@@ -301,7 +301,7 @@
  {
   "id": "o11",
   "segment": "Packaging & format",
-  "rank": 2,
+  "rank": 3,
   "name": "Tea Bar Mist Trio",
   "timing": "Act now",
   "format": "3 × travel Cloud Mist in one box",
@@ -356,7 +356,7 @@
  {
   "id": "o13",
   "segment": "Packaging & format",
-  "rank": 3,
+  "rank": 4,
   "name": "Solid Extrait Stick",
   "timing": "Test next",
   "format": "Alcohol-free solid stick, about 5 g",
@@ -549,7 +549,7 @@
  {
   "id": "o20",
   "segment": "Packaging & format",
-  "rank": 4,
+  "rank": 5,
   "name": "Refillable 8 ml Extrait Case",
   "timing": "Test next",
   "format": "Metal travel case + 8 ml refill vials",
@@ -747,7 +747,7 @@
  {
   "id": "o27",
   "segment": "Packaging & format",
-  "rank": 5,
+  "rank": 6,
   "name": "Kie Raha Aqua 2027 Edition",
   "timing": "Test next",
   "format": "8 ml Extrait in a limited aqua sleeve, plus a 2 ml sample in gift sets",
@@ -770,5 +770,33 @@
    "8 ml & 2 ml sizes"
   ],
   "gap": "First SAFF pack designed around a trend colour."
+ },
+ {
+  "id": "o28",
+  "segment": "Packaging & format",
+  "rank": 2,
+  "name": "8 ml Extrait Bag Charm",
+  "timing": "Act now",
+  "format": "8 ml Extrait spray in a clip-on silicone or metal charm sleeve",
+  "price": "Mass-premium add-on (sleeve sold with or without the 8 ml)",
+  "notes": [
+   "Loui",
+   "Annabel Lee",
+   "any SAFF Extrait"
+  ],
+  "packaging": "Soft-touch sleeve with a ring clip, in scent-world colours; fits SAFF's existing 8 ml bottle",
+  "target": "Gen Z gifters and concert-goers",
+  "why": "Online talk about beauty bag charms rose 41.8% in a year, and brands like Skylar and DAISE sell minis with charm holders. Charms turn a travel size into a visible, giftable accessory.",
+  "trend_ids": [
+   "t076",
+   "t051",
+   "t036"
+  ],
+  "builds_on": [
+   "8 ml & 2 ml sizes",
+   "Loui",
+   "Annabel Lee"
+  ],
+  "gap": "First SAFF format designed to be seen, not just carried"
  }
 ]
