@@ -3262,5 +3262,45 @@
   "date_approx": false,
   "source_name": "Innova Market Insights",
   "url": "https://innovamarketinsights.com/trends/top-10-food-trends-2027"
+ },
+ {
+  "id": "t020-marketingcoid-guncang1212-20261202",
+  "trend_id": "t020",
+  "date": "2026-12-02",
+  "date_approx": false,
+  "source_name": "Marketing.co.id",
+  "url": "https://marketing.co.id/promo-skincare-tiktok-shop/"
+ },
+ {
+  "id": "t020-magpieiq-shopeegap-20260703",
+  "trend_id": "t020",
+  "date": "2026-07-03",
+  "date_approx": false,
+  "source_name": "Magpie IQ",
+  "url": "https://magpieiq.com/insights/beauty-shopee-tiktok-shop-gap-2026/"
+ },
+ {
+  "id": "t050-antarabali-airlangga-20261204",
+  "trend_id": "t050",
+  "date": "2026-12-04",
+  "date_approx": false,
+  "source_name": "ANTARA News Bali",
+  "url": "https://bali.antaranews.com/berita/420839/penjualan-parfum-pria-di-lapak-online-naik-306-persen"
+ },
+ {
+  "id": "t028-liputan6-maharum-20261120",
+  "trend_id": "t028",
+  "date": "2026-11-20",
+  "date_approx": false,
+  "source_name": "Liputan6",
+  "url": "https://www.liputan6.com/bisnis/read/8339289/menperin-targetkan-indonesia-jadi-raja-industri-parfum-dunia"
+ },
+ {
+  "id": "t028-beritasatu-maharum-20261121",
+  "trend_id": "t028",
+  "date": "2026-11-21",
+  "date_approx": false,
+  "source_name": "Beritasatu",
+  "url": "https://www.beritasatu.com/banten/3042666/pemerintah-dorong-industri-parfum-serap-bahan-baku-lokal-ke-pasar-global"
  }
 ]
