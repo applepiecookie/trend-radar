@@ -5423,5 +5423,138 @@
    "Packaging & bottle"
   ],
   "summary": "Local perfume ranking puts Alchemist first for artisanal scents, longevity and packaging, ahead of SAFF (2nd), Onix, Mykonos and HMNS."
+ },
+ {
+  "id": "m361",
+  "date": "2025-09-01",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Lemon8",
+  "url": "https://www.lemon8-app.com/experience/review-parfum-saff-and-co?region=id",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Price & value",
+   "Texture & oiliness"
+  ],
+  "summary": "Lemon8 roundup of about 30 creator posts rates SAFF wear at roughly 4–10+ hours, notes travel sizes from about Rp49k, some oily feel and frequent sell-outs."
+ },
+ {
+  "id": "m362",
+  "date": "2025-06-01",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Hops ID",
+  "url": "https://www.hops.id/unik/29412309633/rachel-goddard-terpana-saat-review-jujur-parfum-lokal-saff-co-parfumnya-udah-jalan-orangnya-masih",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Scent character"
+  ],
+  "summary": "Entertainment site covers a creator's honest SAFF review, joking that the scent trail lingers long after the wearer leaves."
+ },
+ {
+  "id": "m363",
+  "date": "2025-06-01",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Hops ID",
+  "url": "https://www.hops.id/unik/29414203736/3-rekomendasi-parfum-saff-and-co-terbaik-tiktoker-ini-sebut-wanginya-seperti-masuk-hutan",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character"
+  ],
+  "summary": "Article relays a TikToker's three top SAFF picks, describing one scent as like walking into a forest."
+ },
+ {
+  "id": "m364",
+  "date": "2025-01-10",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "TikTok",
+  "url": "https://www.tiktok.com/@dergans15/video/7458284469573651720",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character"
+  ],
+  "summary": "Men's fragrance creator gives Irai Leima an honest review, calling it a clean fresh aquatic that is not fishy."
+ },
+ {
+  "id": "m365",
+  "date": "2025-12-15",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Tribun Shopping",
+  "url": "https://shopping.tribunnews.com/2025/12/15/review-lengkap-saff-and-co-extrait-de-parfum-laz-pozas-parfum-lokal-uniseks-dengan-nuansa-alam",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character"
+  ],
+  "summary": "Full review presents Las Pozas as a unisex local extrait with a nature-inspired scent."
+ },
+ {
+  "id": "m366",
+  "date": "2025-12-08",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Tribun Shopping",
+  "url": "https://shopping.tribunnews.com/2025/12/08/review-lengkap-saff-and-co-sofr-parfum-lokal-dengan-wangi-floral-manis",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character"
+  ],
+  "summary": "Full review describes S.O.F.R as a sweet floral local perfume."
+ },
+ {
+  "id": "m367",
+  "date": "2025-09-14",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Lemon8",
+  "url": "https://www.lemon8-app.com/@thiiersya/7549792708736664070?region=id",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Packaging & bottle"
+  ],
+  "summary": "Unboxing post calls a SAFF flowery, fresh scent the poster's favourite."
+ },
+ {
+  "id": "m368",
+  "date": "2026-09-09",
+  "date_approx": false,
+  "brand": "Mykonos",
+  "source_name": "Instagram via IDN Times",
+  "url": "https://www.idntimes.com/life/women/rekomendasi-parfum-mykonos-yang-paling-viral-c1c2-01-wdyz2-qz8tpk",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Brand reputation",
+   "Availability",
+   "Longevity"
+  ],
+  "summary": "IDN Times says an NCT member's Instagram Story featuring Baby Love drove sell-outs; Mykonos 50 ml picks run about Rp149k–325k."
+ },
+ {
+  "id": "m369",
+  "date": "2026-06-12",
+  "date_approx": false,
+  "brand": "Mykonos",
+  "source_name": "Fragrance Forte (EU)",
+  "url": "https://fragranceforte.eu/blogs/news/mykonos-perfumes-indonesia-viral-fragrance-brand",
+  "type": "Retail content",
+  "sentiment": "Positive",
+  "themes": [
+   "Brand reputation",
+   "Authenticity & fakes"
+  ],
+  "summary": "European retailer blog credits TikTok and Instagram reels for Mykonos hype and warns that resellers push prices up."
  }
 ]
