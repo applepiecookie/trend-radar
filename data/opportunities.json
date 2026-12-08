@@ -798,5 +798,62 @@
    "Annabel Lee"
   ],
   "gap": "First SAFF format designed to be seen, not just carried"
+ },
+ {
+  "id": "o29",
+  "segment": "Home fragrance",
+  "rank": 4,
+  "name": "Loui at Home Linen Mist",
+  "timing": "Test next",
+  "format": "Linen & room mist, 100 ml, in the Petali di Seta format",
+  "price": "Mass-premium, below a 35 ml Extrait",
+  "notes": [
+   "violet leaf",
+   "rose",
+   "peony",
+   "aldehyde"
+  ],
+  "packaging": "Loui colourway on The Eden fabric bottle; sold in a 'Loui at home' set",
+  "target": "Loui fans who already layer Body Potion and Deo",
+  "why": "Brands now launch one scent across perfume, candle, diffuser and hand cream (PAÑPURI, Japan, Nov 2026). Bath & Body Works did the same with Midnight Rouge.",
+  "trend_ids": [
+   "t064",
+   "t046",
+   "t011"
+  ],
+  "builds_on": [
+   "Loui",
+   "Petali di Seta",
+   "Loui's Lullaby Body Potion"
+  ],
+  "gap": "No SAFF Extrait scent exists as a home product yet"
+ },
+ {
+  "id": "o30",
+  "segment": "Body & personal care",
+  "rank": 6,
+  "name": "SAFF Intense Cologne Mist",
+  "timing": "Test next",
+  "format": "Intense body & cologne mist, 90–100 ml",
+  "price": "Between Cloud Mist and Extrait",
+  "notes": [
+   "saffron",
+   "bergamot",
+   "jasmine",
+   "leather"
+  ],
+  "packaging": "Dark SAFF-world bottle, matches Into SAFF's Shadow Deo",
+  "target": "Men 18–35 who want long-wear scent at a lower price than Extrait",
+  "why": "Sol de Janeiro sells 'Intense' mists at about double strength and added men's cologne mists. Men's perfume is the fastest-growing online category in Indonesia.",
+  "trend_ids": [
+   "t075",
+   "t062",
+   "t050"
+  ],
+  "builds_on": [
+   "SAFF",
+   "Into SAFF's Shadow Deo"
+  ],
+  "gap": "No men's or intense-strength mist in SAFF's line"
  }
 ]
