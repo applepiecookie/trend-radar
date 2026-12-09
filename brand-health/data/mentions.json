@@ -5556,5 +5556,82 @@
    "Authenticity & fakes"
   ],
   "summary": "European retailer blog credits TikTok and Instagram reels for Mykonos hype and warns that resellers push prices up."
+ },
+ {
+  "id": "m370",
+  "date": "2026-11-06",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Popbela",
+  "url": "https://www.popbela.com/beauty/make-up/parfum-saff-co-untuk-perempuan-n3v01-00-m97rq-2m87q5",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Price & value",
+   "Longevity",
+   "Range & sizes"
+  ],
+  "summary": "Seven-scent guide for women praises SAFF's long wear and fair prices, listing scents from about Rp202k (Chno) to Rp319k (Alencine, Mechline)."
+ },
+ {
+  "id": "m371",
+  "date": "2026-04-24",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "TikTok",
+  "url": "https://www.tiktok.com/@qelinci/video/7632217279140285717",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character"
+  ],
+  "summary": "Creator video features Solaris as a favourite fresh, 'handsome' scent (search snippet only)."
+ },
+ {
+  "id": "m372",
+  "date": "2026-08-15",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Threads",
+  "url": "https://www.threads.com/@mimisaidi/post/Dc514RhmjL7/perempuan-cantik-wajib-beli-perfume-saff-co-yang-viral-tu-sumpah-you-dah-mandi/",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Price & value",
+   "Brand reputation"
+  ],
+  "summary": "Malaysian user says SAFF scent stays on skin and clothes for 12+ hours at a low price, naming Irai Leima, Xocolatl, Sofr and Eulalie."
+ },
+ {
+  "id": "m373",
+  "date": "2024-10-23",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "TikTok",
+  "url": "https://www.tiktok.com/@keziaaletheia/video/7428945517675089158",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "New launch"
+  ],
+  "summary": "Creator reviews a then-new floral SAFF extrait (search snippet only)."
+ },
+ {
+  "id": "m374",
+  "date": "2026-02-07",
+  "date_approx": true,
+  "brand": "Mykonos",
+  "source_name": "Watsons",
+  "url": "https://www.watsons.co.id/en/mykonos-silent-whisper-extrait-de-parfum-50ml/p/BP_66773",
+  "type": "Retail content",
+  "sentiment": "Neutral",
+  "themes": [
+   "New launch",
+   "Price & value",
+   "Scent character"
+  ],
+  "summary": "Watsons lists Mykonos Silent Whisper extrait 50ml, a fruity-floral amber unisex scent, at Rp199k with no ratings shown."
  }
 ]
