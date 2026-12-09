@@ -703,6 +703,19 @@
    "label": "TXT in Jakarta",
    "relevance": "K-pop fan moment during Ramadan; gift-set angle.",
    "action_id": "a4"
+  },
+  {
+   "date": "2027-03-27",
+   "label": "L'Arc-en-Ciel at Stadion Madya GBK",
+   "relevance": "J-rock fan night during Ramadan; gift-set and longevity angle.",
+   "action_id": "a4"
+  },
+  {
+   "date": "2027-05-08",
+   "end": "2027-05-09",
+   "label": "IU at JIS (8–9 May)",
+   "relevance": "Two stadium nights after Lebaran; next concert-kit wave.",
+   "action_id": "a1"
   }
  ],
  "competitors": [
@@ -1341,6 +1354,12 @@
    "source": "Index.vn / VnEconomy (25 Apr 2026)",
    "url": "https://index.vn/en/news/beauty-charm-trend-gains-traction-in-decorative-accessory-market",
    "confidence": "News citing social listening data"
+  },
+  {
+   "item": "2027 concert calendar (L'Arc-en-Ciel, IU)",
+   "source": "HaiBunda (5 Dec 2026)",
+   "url": "https://haibunda.com/moms-life/20261203093103-76-401236/jadwal-konser-2027-di-indonesia-ada-musisi-dunia-hingga-k-pop-catat-tanggalnya",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
