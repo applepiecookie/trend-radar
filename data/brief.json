@@ -1,6 +1,6 @@
 {
- "date": "2026-12-09",
- "one_line": "Harbolnas starts tomorrow and ready-made bundles win 12.12: have the 8 ml set, men's duo and scent-world sets listed and priced today.",
+ "date": "2026-12-10",
+ "one_line": "Harbolnas runs 10–16 Dec: put ready-made SAFF sets live today, and lead tea content with Sonnet 116 as local brands now predict Chinese tea notes for 2027.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -1360,6 +1360,12 @@
    "source": "HaiBunda (5 Dec 2026)",
    "url": "https://haibunda.com/moms-life/20261203093103-76-401236/jadwal-konser-2027-di-indonesia-ada-musisi-dunia-hingga-k-pop-catat-tanggalnya",
    "confidence": "Editorial"
+  },
+  {
+   "item": "2027 Chinese tea and osmanthus forecast (local brand)",
+   "source": "MerahPutih (7 Nov 2026)",
+   "url": "https://www.merahputih.com/post/read/tren-parfum-2027-aroma-teh-asia-clean-scent",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
@@ -1441,7 +1447,7 @@
  "segments": [
   {
    "name": "Fragrance",
-   "message": "Tea is moving from drinks into perfume: Jakarta drinks osmanthus milk tea, and Japan now has a dedicated tea perfume line. Melati is also a local Extrait category where SAFF already has named scents.",
+   "message": "Tea is the scent story moving fastest: Jakarta drinks osmanthus milk tea, and local brands now expect Chinese tea notes to lead 2027. Melati is also a local Extrait category where SAFF already has named scents.",
    "happening": [
     {
      "text": "Chagee's floral milk teas (osmanthus oolong, jasmine, gardenia) became a Jakarta habit after its 2025 opening at PIK Avenue.",
@@ -1459,9 +1465,9 @@
      "url": "https://www.idntimes.com/men/grooming/rekomendasi-parfum-lokal-aroma-jasmine-sambac-c1c2-01-491ts-ds75gk"
     },
     {
-     "text": "Perfumers' winter 2026 picks: milky gourmands (Borntostandout Dirty Milk) and cold aldehydes (Le Labo Thé Noir 29).",
-     "source": "Who What Wear",
-     "url": "https://www.whowhatwear.com/beauty/fragrance/winter-fragrance-trends-2026"
+     "text": "A Jakarta perfume founder predicts 2027 shifts to Chinese tea notes (oolong, lapsang, pu'er) and osmanthus.",
+     "source": "MerahPutih",
+     "url": "https://www.merahputih.com/post/read/tren-parfum-2027-aroma-teh-asia-clean-scent"
     }
    ],
    "saff_has": [
