@@ -2391,5 +2391,36 @@
    ],
    "note": "SAFF has 8 ml Extraits and a travel Cloud Mist, but nothing designed to clip on and show."
   }
+ },
+ {
+  "id": "t077",
+  "found": "2026-12-09",
+  "published": "2026-02",
+  "segment": "Body & personal care",
+  "category": "Product format",
+  "trend": "Cooling body mists and gels",
+  "summary": "Japan's Maison de Bonheur launched an 'Ice Body' line in 2026: a cooling fragrance mist (52 ml, ¥1,760) and a cool body gel. Local brand Lavojoy already sells a cooling 'Keep It Chill' body range from Rp35k.",
+  "angle": "Indonesia is hot all year; a mist that cools as well as scents gives SAFF a reason-to-buy beyond scent alone.",
+  "idea": "Test a chilled, mint-or-tea cooling version of the Cloud Mist (start with Sonnet 116 or Annabel Lee) as a travel/outdoor mist for concerts and commutes.",
+  "source_type": "News & industry",
+  "source_name": "Have a Good Holiday (JP), Kumparan, Popbela",
+  "url": "https://haveagood-holiday.com/id/articles/maison-de-bonheur-ice-body-series-launch",
+  "strength": "Early",
+  "status": "New",
+  "stage": "Lead market",
+  "local_fit": 3,
+  "keywords": [
+   "body mist",
+   "cooling",
+   "body gel"
+  ],
+  "saff": {
+   "status": "White space",
+   "products": [
+    "Annabel Lee",
+    "Sonnet 116"
+   ],
+   "note": "SAFF's Cloud Mists scent the body but none promise a cooling feel."
+  }
  }
 ]
