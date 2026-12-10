@@ -3598,5 +3598,101 @@
   "date_approx": true,
   "source_name": "Female Daily",
   "url": "https://reviews.femaledaily.com/products/fragrance/edc-body-mist-spray/saff-co/cloud-mist-annabel-lee"
+ },
+ {
+  "id": "t030-kyunghyang-20261205",
+  "trend_id": "t030",
+  "date": "2026-12-05",
+  "date_approx": false,
+  "source_name": "Kyunghyang Shinmun",
+  "url": "https://www.khan.co.kr/en/article/202612050958057/"
+ },
+ {
+  "id": "t030-evoke-20261209",
+  "trend_id": "t030",
+  "date": "2026-12-09",
+  "date_approx": false,
+  "source_name": "EVOKE",
+  "url": "https://evoke.ie/2026/12/09/style/beauty/fragrance-trends-to-know-in-2027"
+ },
+ {
+  "id": "t030-edgar-20261210",
+  "trend_id": "t030",
+  "date": "2026-12-10",
+  "date_approx": false,
+  "source_name": "Edgar",
+  "url": "https://www.edgar.ae/perfume-trends-2027-these-3-unexpected-olfactory-notes-could-well-dominate-the-year/"
+ },
+ {
+  "id": "t004-ayerhs-20261119",
+  "trend_id": "t004",
+  "date": "2026-11-19",
+  "date_approx": false,
+  "source_name": "Ayerhs Magazine",
+  "url": "https://ayerhsmagazine.com/2026/11/19/fragrance-trends-2027/"
+ },
+ {
+  "id": "t068-evoke-20261209",
+  "trend_id": "t068",
+  "date": "2026-12-09",
+  "date_approx": false,
+  "source_name": "EVOKE",
+  "url": "https://evoke.ie/2026/12/09/style/beauty/fragrance-trends-to-know-in-2027"
+ },
+ {
+  "id": "t068-manilabulletin-20261206",
+  "trend_id": "t068",
+  "date": "2026-12-06",
+  "date_approx": false,
+  "source_name": "Manila Bulletin",
+  "url": "https://mb.com.ph/2026/12/06/six-local-fragrances-to-try-next"
+ },
+ {
+  "id": "t006-evoke-20261209",
+  "trend_id": "t006",
+  "date": "2026-12-09",
+  "date_approx": false,
+  "source_name": "EVOKE",
+  "url": "https://evoke.ie/2026/12/09/style/beauty/fragrance-trends-to-know-in-2027"
+ },
+ {
+  "id": "t005-manilabulletin-20261206",
+  "trend_id": "t005",
+  "date": "2026-12-06",
+  "date_approx": false,
+  "source_name": "Manila Bulletin",
+  "url": "https://mb.com.ph/2026/12/06/six-local-fragrances-to-try-next"
+ },
+ {
+  "id": "t053-justdrinks-20261208",
+  "trend_id": "t053",
+  "date": "2026-12-08",
+  "date_approx": false,
+  "source_name": "Just Drinks",
+  "url": "https://www.just-drinks.com/comment/drinks-trends-2027/"
+ },
+ {
+  "id": "t036-evoke-20261209",
+  "trend_id": "t036",
+  "date": "2026-12-09",
+  "date_approx": false,
+  "source_name": "EVOKE",
+  "url": "https://evoke.ie/2026/12/09/style/beauty/fragrance-trends-to-know-in-2027"
+ },
+ {
+  "id": "t051-spnews-20261210",
+  "trend_id": "t051",
+  "date": "2026-12-10",
+  "date_approx": false,
+  "source_name": "Sustainable Packaging News",
+  "url": "https://spnews.com/unveils-the-finalists-2027"
+ },
+ {
+  "id": "t025-spnews-20261210",
+  "trend_id": "t025",
+  "date": "2026-12-10",
+  "date_approx": false,
+  "source_name": "Sustainable Packaging News",
+  "url": "https://spnews.com/unveils-the-finalists-2027"
  }
 ]
