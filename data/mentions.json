@@ -3574,5 +3574,29 @@
   "date_approx": false,
   "source_name": "Scent Advice",
   "url": "https://scentadvice.com/luminos-2026-mykonos/"
+ },
+ {
+  "id": "t047-cosmeticsbusiness-trends2026-20261203",
+  "trend_id": "t047",
+  "date": "2026-12-03",
+  "date_approx": false,
+  "source_name": "Cosmetics Business",
+  "url": "https://cosmeticsbusiness.com/cosmetics-business-picks-5-beauty-trends-that-defined-2026"
+ },
+ {
+  "id": "t067-highsnobiety-byredo-car-20260727",
+  "trend_id": "t067",
+  "date": "2026-07-27",
+  "date_approx": false,
+  "source_name": "Highsnobiety",
+  "url": "https://www.highsnobiety.com/p/byredo-car-diffuser/"
+ },
+ {
+  "id": "t062-femaledaily-saff-cloudmist-20260224",
+  "trend_id": "t062",
+  "date": "2026-02-24",
+  "date_approx": true,
+  "source_name": "Female Daily",
+  "url": "https://reviews.femaledaily.com/products/fragrance/edc-body-mist-spray/saff-co/cloud-mist-annabel-lee"
  }
 ]
