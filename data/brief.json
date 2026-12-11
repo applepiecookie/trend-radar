@@ -644,7 +644,7 @@
   {
    "date": "2026-12-10",
    "label": "Harbolnas 2026 (10–16 Dec, 12.12 peak)",
-   "relevance": "Biggest year-end sale week (target ~Rp40T, vs Rp36.4T in 2025); push concert kit and gifting.",
+   "relevance": "Biggest year-end sale week (target cut to Rp37–39T, vs Rp36.4T in 2025); shoppers more promo-selective, so lead with bundles and proof, not deeper discounts.",
    "action_id": "a1",
    "end": "2026-12-16"
   },
@@ -1381,6 +1381,12 @@
    "source": "Sustainable Packaging News (10 Dec 2026)",
    "url": "https://spnews.com/unveils-the-finalists-2027",
    "confidence": "Trade press"
+  },
+  {
+   "item": "Harbolnas 2026 target revised to Rp37–39T; promo-selective shoppers",
+   "source": "Kontan (30 Nov 2026)",
+   "url": "https://industri.kontan.co.id/news/menakar-efektivitas-harbolnas-2026-mampukah-dongkrak-penjualan-e-commerce",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
