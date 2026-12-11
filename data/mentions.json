@@ -3710,5 +3710,37 @@
   "date_approx": false,
   "source_name": "Kontan",
   "url": "https://industri.kontan.co.id/news/idea-sebut-harbolnas-masih-efektif-dorong-transaksi-e-commerce"
+ },
+ {
+  "id": "t049-pg-oldspice-holiday-20261117",
+  "trend_id": "t049",
+  "date": "2026-11-17",
+  "date_approx": false,
+  "source_name": "P&G News",
+  "url": "https://us.pg.com/newsroom/news-releases/From-Lumberjacks-to-Jacked-Snowmen-Old-Spice-Delivers-247-Holiday-Freshness-Across-Six-Limited-Edition-Holiday-Scents/"
+ },
+ {
+  "id": "t048-elleindia-bodycare-collectibles-20261031",
+  "trend_id": "t048",
+  "date": "2026-10-31",
+  "date_approx": false,
+  "source_name": "ELLE India",
+  "url": "https://elle.in/trending/the-rise-of-bodycare-fragrance-why-lotions-and-body-mists-are-becoming-collectibles-12767642"
+ },
+ {
+  "id": "t047-cosmeticsbusiness-hairmist-dryshampoo-20261019",
+  "trend_id": "t047",
+  "date": "2026-10-19",
+  "date_approx": false,
+  "source_name": "Cosmetics Business",
+  "url": "https://cosmeticsbusiness.com/hair-mists-the-future-of-dry-shampoo"
+ },
+ {
+  "id": "t047-parade-eos-cashmere-mists-20251205",
+  "trend_id": "t047",
+  "date": "2025-12-05",
+  "date_approx": false,
+  "source_name": "Parade (via AOL)",
+  "url": "https://www.aol.com/articles/eos-finally-launches-collection-body-202242117.html"
  }
 ]
