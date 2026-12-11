@@ -5812,5 +5812,112 @@
    "Price & value"
   ],
   "summary": "A multi-brand local perfume store in Serang stocks Mykonos, HMNS and SAFF at Rp99k–500k, with launch discounts up to 20%."
+ },
+ {
+  "id": "m387",
+  "date": "2026-07-25",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Instagram via imginn",
+  "url": "https://imginn.com/p/DbNZBR7ib7R/",
+  "type": "Forum & social",
+  "sentiment": "Neutral",
+  "themes": [
+   "Brand reputation",
+   "New launch"
+  ],
+  "summary": "SAFF's Instagram post announced a live scent performance at Kota Kasablanka mall (29 Jul–2 Aug) tied to the Postojna project."
+ },
+ {
+  "id": "m388",
+  "date": "2026-12-11",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Tokopedia",
+  "url": "https://www.tokopedia.com/find/saff-and-co-perfume",
+  "type": "Retail content",
+  "sentiment": "Positive",
+  "themes": [
+   "Ratings & reviews",
+   "Price & value",
+   "Range & sizes"
+  ],
+  "summary": "Tokopedia search shows SAFF 8 ml travel sets at 4.9 with 2,000+ sold and 30 ml sets at 4.9 with 1,000+ sold, both about 30% off for December."
+ },
+ {
+  "id": "m389",
+  "date": "2026-12-11",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Tokopedia",
+  "url": "https://www.tokopedia.com/find/perfume-saff-co",
+  "type": "Retail content",
+  "sentiment": "Neutral",
+  "themes": [
+   "Authenticity & fakes",
+   "Price & value"
+  ],
+  "summary": "125 SAFF-related listings include decants from Rp18k and third-party 'inspired by S.O.T.B' dupes from Rp28k next to official items."
+ },
+ {
+  "id": "m390",
+  "date": "2026-10-29",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "IDN Times",
+  "url": "https://www.idntimes.com/men/grooming/rekomendasi-parfum-lokal-aroma-amberwood-wanginya-tahan-lama-c1c2-01-491ts-1yfz8v",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Longevity",
+   "New launch"
+  ],
+  "summary": "Amberwood round-up picks new scent Eulalie for its fruity-rose opening, strong projection and long wear, alongside HMNS and Mykonos."
+ },
+ {
+  "id": "m391",
+  "date": "2026-12-11",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Watsons",
+  "url": "https://www.watsons.co.id/en/saff-co-mini-size-saff-5ml/p/BP_35862",
+  "type": "Retail content",
+  "sentiment": "Neutral",
+  "themes": [
+   "Price & value",
+   "Range & sizes"
+  ],
+  "summary": "Watsons lists the 5 ml SAFF mini at Rp29.5k with a 50% discount; no ratings shown."
+ },
+ {
+  "id": "m392",
+  "date": "2026-12-11",
+  "date_approx": false,
+  "brand": "HMNS",
+  "source_name": "IDN Times",
+  "url": "https://www.idntimes.com/men/grooming/rekomendasi-parfum-lokal-untuk-hadiah-natal-yang-berkesan-c1c2-01-xjx4f-cfpj7s",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Longevity"
+  ],
+  "summary": "Christmas gift list picks HMNS Unpatched (about 5–6 hours wear), Mykonos Vanilla Clouds and Alchemist Out West; SAFF is not included."
+ },
+ {
+  "id": "m393",
+  "date": "2026-02-09",
+  "date_approx": false,
+  "brand": "Mykonos",
+  "source_name": "Popbela",
+  "url": "https://www.popbela.com/beauty/make-up/parfum-mykonos-wangi-gourmand-go25q3-00-b57n8-531czl",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Range & sizes"
+  ],
+  "summary": "Listicle features nine Mykonos gourmand scents (vanilla, caramel, milk, coffee), showing the depth of its sweet range."
  }
 ]
