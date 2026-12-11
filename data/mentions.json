@@ -3742,5 +3742,45 @@
   "date_approx": false,
   "source_name": "Parade (via AOL)",
   "url": "https://www.aol.com/articles/eos-finally-launches-collection-body-202242117.html"
+ },
+ {
+  "id": "t005-mccormick-hojicha-20261208",
+  "trend_id": "t005",
+  "date": "2026-12-08",
+  "date_approx": false,
+  "source_name": "Food Business News (McCormick)",
+  "url": "https://www.foodbusinessnews.net/articles/31460-hojicha-named-flavor-of-the-year-for-2027"
+ },
+ {
+  "id": "t056-mccormick-sesame-hojicha-20261208",
+  "trend_id": "t056",
+  "date": "2026-12-08",
+  "date_approx": false,
+  "source_name": "Food Business News (McCormick)",
+  "url": "https://www.foodbusinessnews.net/articles/31460-hojicha-named-flavor-of-the-year-for-2027"
+ },
+ {
+  "id": "t076-cosmeticsbusiness-wearable-2027-20261209",
+  "trend_id": "t076",
+  "date": "2026-12-09",
+  "date_approx": false,
+  "source_name": "Cosmetics Business",
+  "url": "https://cosmeticsbusiness.com/cosmetics-business-top-5-packaging-trends-beauty-2027"
+ },
+ {
+  "id": "t026-cosmeticsbusiness-maximalist-2027-20261209",
+  "trend_id": "t026",
+  "date": "2026-12-09",
+  "date_approx": false,
+  "source_name": "Cosmetics Business",
+  "url": "https://cosmeticsbusiness.com/cosmetics-business-top-5-packaging-trends-beauty-2027"
+ },
+ {
+  "id": "t003-nst-japan-mood-scents-20261208",
+  "trend_id": "t003",
+  "date": "2026-12-08",
+  "date_approx": false,
+  "source_name": "Now Smell This (The Japan Times)",
+  "url": "https://nstperfume.com/2026/12/08/japanese-consumers-are-shifting"
  }
 ]

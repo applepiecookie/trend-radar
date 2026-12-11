@@ -1,6 +1,6 @@
 {
- "date": "2026-12-11",
- "one_line": "Rice, sesame and milk are now named as 2027's softer gourmands in Korea and Europe; Sonnet 116 already has rice and milk, so make it this Harbolnas week's hero.",
+ "date": "2026-12-12",
+ "one_line": "McCormick just named hojicha, a roasted Japanese tea, its 2027 flavour of the year; lead today's 12.12 content with SAFF's tea Cloud Mists.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -544,7 +544,7 @@
   {
    "id": "a17",
    "action": "'Drinks you can wear' content",
-   "detail": "Show Sonnet 116 as green milk tea with rice and Annabel Lee as iced lychee tea, next to the drinks people already buy. Tea and rice-milk notes are now named 2027 trends abroad, so SAFF can own the affordable version.",
+   "detail": "Show Sonnet 116 as green milk tea with rice and Annabel Lee as iced lychee tea, next to the drinks people already buy. Hojicha is McCormick's 2027 flavour and tea notes lead 2027 forecasts, so SAFF can own the affordable version.",
    "type": "Content",
    "horizon": "Now",
    "effort": "S",
@@ -556,7 +556,8 @@
    "trend_ids": [
     "t053",
     "t005",
-    "t045"
+    "t045",
+    "t056"
    ],
    "metric": "Saves and shares vs other Cloud Mist posts"
   },
@@ -1387,6 +1388,18 @@
    "source": "Kontan (30 Nov 2026)",
    "url": "https://industri.kontan.co.id/news/menakar-efektivitas-harbolnas-2026-mampukah-dongkrak-penjualan-e-commerce",
    "confidence": "Editorial"
+  },
+  {
+   "item": "Hojicha named 2027 flavour of the year",
+   "source": "Food Business News (8 Dec 2026)",
+   "url": "https://www.foodbusinessnews.net/articles/31460-hojicha-named-flavor-of-the-year-for-2027",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "Wearable packs carry into 2027",
+   "source": "Cosmetics Business (9 Dec 2026)",
+   "url": "https://cosmeticsbusiness.com/cosmetics-business-top-5-packaging-trends-beauty-2027",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
@@ -1468,7 +1481,7 @@
  "segments": [
   {
    "name": "Fragrance",
-   "message": "Tea is the scent story moving fastest: Jakarta drinks osmanthus milk tea, and local brands now expect Chinese tea notes to lead 2027. Melati is also a local Extrait category where SAFF already has named scents.",
+   "message": "Tea is the scent story moving fastest: Jakarta drinks osmanthus milk tea, and roasted and Chinese teas are tipped to lead 2027. Melati is also a local Extrait category where SAFF already has named scents.",
    "happening": [
     {
      "text": "Chagee's floral milk teas (osmanthus oolong, jasmine, gardenia) became a Jakarta habit after its 2025 opening at PIK Avenue.",
@@ -1476,14 +1489,14 @@
      "url": "https://www.popbela.com/lifestyle/food/menu-unggulan-chagee-00-9z5cw-49g0x5/amp"
     },
     {
+     "text": "McCormick named hojicha, a lightly caramel roasted green tea, its 2027 flavour of the year.",
+     "source": "Food Business News",
+     "url": "https://www.foodbusinessnews.net/articles/31460-hojicha-named-flavor-of-the-year-for-2027"
+    },
+    {
      "text": "Three December 2026 forecasts name steamed rice and toasted sesame as 2027's softer gourmand notes.",
      "source": "EVOKE",
      "url": "https://evoke.ie/2026/12/09/style/beauty/fragrance-trends-to-know-in-2027"
-    },
-    {
-     "text": "A Dec 2026 roundup of five local jasmine sambac Extraits names Mykonos, HINT, ONIX and two SAFF scents.",
-     "source": "IDN Times",
-     "url": "https://www.idntimes.com/men/grooming/rekomendasi-parfum-lokal-aroma-jasmine-sambac-c1c2-01-491ts-ds75gk"
     },
     {
      "text": "A Jakarta perfume founder predicts 2027 shifts to Chinese tea notes (oolong, lapsang, pu'er) and osmanthus.",
@@ -1597,9 +1610,9 @@
      "url": "https://www.cosmeticsbusiness.com/scent-stacking-how-minis-and-discovery-sets-are"
     },
     {
-     "text": "'Beauty charm' posts rose 41.8% to over 218,000 in a year; Chanel and Fenty sell clip-on minis.",
-     "source": "Index.vn / VnEconomy",
-     "url": "https://index.vn/en/news/beauty-charm-trend-gains-traction-in-decorative-accessory-market"
+     "text": "Four design agencies expect 2026's clip-on, wearable beauty packs to carry into 2027, with bolder colour and rounder shapes.",
+     "source": "Cosmetics Business",
+     "url": "https://cosmeticsbusiness.com/cosmetics-business-top-5-packaging-trends-beauty-2027"
     },
     {
      "text": "Solid perfume searches rose 174.6% in 2025; Sol de Janeiro's alcohol-free balm sticks claim up to 10 hours.",
@@ -1674,7 +1687,7 @@
   }
  ],
  "overview_action_ids": [
-  "a20",
+  "a17",
   "a4",
   "a1"
  ]
