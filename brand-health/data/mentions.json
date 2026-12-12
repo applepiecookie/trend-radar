@@ -5919,5 +5919,96 @@
    "Range & sizes"
   ],
   "summary": "Listicle features nine Mykonos gourmand scents (vanilla, caramel, milk, coffee), showing the depth of its sweet range."
+ },
+ {
+  "id": "m394",
+  "date": "2025-06-01",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Lemon8",
+  "url": "https://www.lemon8-app.com/experience/review-parfum-saff-co-untuk-cewek?region=id",
+  "type": "Forum & social",
+  "sentiment": "Neutral",
+  "themes": [
+   "Longevity",
+   "Packaging & bottle",
+   "Range & sizes"
+  ],
+  "summary": "Lemon8 overview praises SAFF's 4–8 hour wear and price, but notes 30 ml runs out fast and boxes can dent in shipping."
+ },
+ {
+  "id": "m395",
+  "date": "2023-03-29",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Lemon8",
+  "url": "https://www.lemon8-app.com/karrengray/7215797072782492161?region=id",
+  "type": "Forum & social",
+  "sentiment": "Neutral",
+  "themes": [
+   "Scent character",
+   "Longevity",
+   "Packaging & bottle"
+  ],
+  "summary": "User review of Las Pozas likes the woody dry-down and 5–7 hour wear but found the middle sweet and the box dented."
+ },
+ {
+  "id": "m396",
+  "date": "2026-10-09",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Lazada Brand Wiki",
+  "url": "https://brandwiki.lazada.co.id/saff-and-co/",
+  "type": "Retail content",
+  "sentiment": "Neutral",
+  "themes": [
+   "Price & value",
+   "Range & sizes"
+  ],
+  "summary": "Lazada brand profile lists SAFF extraits at about Rp224k–266k (from Rp299k–359k) and claims 10M+ units sold."
+ },
+ {
+  "id": "m397",
+  "date": "2026-04-14",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Compas",
+  "url": "https://compas.co.id/article/brand-parfum-terlaris-q1-2026-shopee/",
+  "type": "Research",
+  "sentiment": "Neutral",
+  "themes": [
+   "Brand reputation"
+  ],
+  "summary": "Q1 2026 Shopee perfume sales ranking puts SAFF 5th at 2.51% share, down one place; Mykonos leads at 5.27%, HMNS 3.40%."
+ },
+ {
+  "id": "m398",
+  "date": "2024-10-15",
+  "date_approx": false,
+  "brand": "Alchemist",
+  "source_name": "Popbela",
+  "url": "https://www.popbela.com/beauty/make-up/classic-dan-timeless-alchemist-luncurkan-empat-parfum-terbaru-00-mfw3q-29g4yg",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "New launch",
+   "Scent character"
+  ],
+  "summary": "Alchemist launched the four-scent Les Classiques line with a pop-up store, citing 35% oil concentration."
+ },
+ {
+  "id": "m399",
+  "date": "2024-09-26",
+  "date_approx": false,
+  "brand": "Onix",
+  "source_name": "IDX Channel",
+  "url": "https://www.idxchannel.com/ecotainment/onix-parfum-lokal-terbaik-untuk-iklim-tropis/all",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Brand reputation",
+   "New launch"
+  ],
+  "summary": "Advertorial-style piece highlights Onix's influencer collab that sold about 1,000 bottles in 30 minutes."
  }
 ]

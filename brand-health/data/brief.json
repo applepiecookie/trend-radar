@@ -1,10 +1,10 @@
 {
- "date": "2026-12-11",
- "headline": "On the eve of 12.12, no new SAFF complaints: Tokopedia shows SAFF travel and 30 ml sets at 4.9 with 1,000–2,000+ sold, but cheap 'inspired by S.O.T.B' dupes appear in the same search.",
+ "date": "2026-12-12",
+ "headline": "On 12.12, no new SAFF complaints surfaced; older Lemon8 reviews repeat two packaging gripes (dented boxes, 30 ml runs out fast) while marketplace prices sit about 25% below list.",
  "kpis_note": "Awareness and NPS need a consumer survey; they are not measured from public web data.",
  "insights": [
   {
-   "text": "Female Daily today: only Alchemist was readable, 4.41 from 571 reviews (unchanged vs 10 Dec, −0.02 vs 4 Dec). Last reads: SAFF 4.32, Mykonos 4.27, HMNS 4.15, Onix 4.17.",
+   "text": "Female Daily today: only Alchemist was readable, 4.41 from 571 reviews (unchanged vs 11 Dec, −0.03 vs 5 Dec). Last reads: SAFF 4.32, Mykonos 4.27, HMNS 4.15, Onix 4.17.",
    "evidence": "ratings"
   },
   {
@@ -12,21 +12,21 @@
    "evidence": "m388"
   },
   {
+   "text": "Two Lemon8 SAFF reviews both mention boxes denting in shipping; one also says the 30 ml bottle runs out fast.",
+   "evidence": "m394"
+  },
+  {
+   "text": "Lazada lists SAFF extraits at about Rp224k–266k against Rp299k–359k list prices, roughly 25% off.",
+   "evidence": "m396"
+  },
+  {
    "text": "A Tokopedia search returns 125 SAFF-related listings, including decants from Rp18k and third-party 'inspired by S.O.T.B' dupes from Rp28k.",
    "evidence": "m389"
-  },
-  {
-   "text": "An IDN Times Christmas gift list (11 Dec) features HMNS, Mykonos and Alchemist but no SAFF scent.",
-   "evidence": "m392"
-  },
-  {
-   "text": "Cascavel 30 ml still showed as sold out on the official Tokopedia store on 10 Dec, one day before the 12.12 peak.",
-   "evidence": "m382"
   }
  ],
  "recommendations": [
   {
-   "text": "Restock or clearly flag sold-out best sellers such as Cascavel for 12.12, and point buyers to a similar in-stock scent.",
+   "text": "Restock or clearly flag sold-out best sellers such as Cascavel during 12.12, and point buyers to a similar in-stock scent.",
    "horizon": "Now"
   },
   {
@@ -34,8 +34,8 @@
    "horizon": "Now"
   },
   {
-   "text": "Use product-level proof (travel set 4.9 from 2,000+ sold, S.O.T.B 4.9 from 82,500 ratings) in 12.12 ads and product pages.",
-   "horizon": "Now"
+   "text": "Add a stronger outer carton or bubble wrap for marketplace orders to stop dented boxes during the holiday shipping peak.",
+   "horizon": "Next"
   },
   {
    "text": "Pitch Eulalie and gift sets to media for Christmas and New Year gift lists, where competitors are currently featured instead of SAFF.",
@@ -48,9 +48,9 @@
  ],
  "watch": [
   "SAFF Female Daily score 4.32 vs Mykonos 4.27 and Alchemist 4.41",
-  "Harbolnas 12.12: best-seller stock (Cascavel), price levels, dupe and decant listings",
-  "Holiday gift-guide coverage: SAFF absent from IDN Times Christmas list",
-  "Shopee sales share: SAFF 2.44% (5th) vs Mykonos 5.47% and HMNS 3.71%; next quarterly ranking",
-  "Female Daily brand pages for SAFF, HMNS, Mykonos and Onix: not readable on 1–11 Dec"
+  "Post-12.12 reviews: delivery delays, dented boxes, stock-outs (Cascavel)",
+  "Dupe and decant listings using the SAFF name",
+  "Shopee sales share: SAFF 5th (2.44–2.51%) vs Mykonos and HMNS; next quarterly ranking",
+  "Female Daily brand pages for SAFF, HMNS, Mykonos and Onix: not readable on 1–12 Dec"
  ]
 }
