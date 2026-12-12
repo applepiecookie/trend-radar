@@ -1,6 +1,6 @@
 {
- "date": "2026-12-12",
- "one_line": "McCormick just named hojicha, a roasted Japanese tea, its 2027 flavour of the year; lead today's 12.12 content with SAFF's tea Cloud Mists.",
+ "date": "2026-12-13",
+ "one_line": "Plain sweet gourmands are cooling (US gourmand searches -75%) while coconut jumps 478%; check sweet SKUs and brief a coconut-pandan Cloud Mist.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -138,7 +138,7 @@
     },
     {
      "title": "Asian flavours are next",
-     "text": "2027 food and drink forecasts name pandan, ube, hojicha, calamansi and burnt honey, and Mykonos already sells a pandan scent. SAFF has rice and milk in Sonnet 116, honey in Kirithra and yuzu in Morfosia, but no pandan or calamansi yet.",
+     "text": "2027 food and drink forecasts name pandan, coconut, hojicha, calamansi and burnt honey, and coconut perfume searches are up 478% in the US. SAFF has rice and milk in Sonnet 116, honey in Kirithra and yuzu in Morfosia, but no pandan or coconut yet.",
      "products": [
       "Sonnet 116",
       "Kirithra",
@@ -309,7 +309,7 @@
   {
    "id": "a8",
    "action": "Kopi susu gula aren gourmand",
-   "detail": "Explore a local gourmand building on CHNO's coffee: kopi susu with palm sugar first; pandan and burnt honey are the next local-feeling flavours to watch.",
+   "detail": "Explore a local gourmand building on CHNO's coffee: kopi susu with palm sugar first; coconut, pandan and burnt honey are the next local-feeling flavours.",
    "type": "NPD",
    "horizon": "Later",
    "effort": "L",
@@ -321,7 +321,8 @@
     "t031",
     "t004",
     "t056",
-    "t059"
+    "t059",
+    "t078"
    ],
    "metric": "Concept test vs CHNO"
   },
@@ -625,11 +626,7 @@
    "type": "Packaging & content",
    "horizon": "Next",
    "effort": "S",
-   "team": [
-    "Brand",
-    "Design",
-    "Content"
-   ],
+   "team": "Packdev · Marketing",
    "products": [
     "Kie Raha",
     "8 ml & 2 ml sizes"
@@ -759,7 +756,7 @@
   },
   {
    "title": "Sweetness fatigue",
-   "text": "Overtly sweet gourmands are fading; monitor the sweeter SKUs before launching more sweetness."
+   "text": "Gourmand perfume searches fell 75% and vanilla 27% in US data; review the sweeter SKUs (Xocolatl, S.O.T.B) before launching more sweetness."
   },
   {
    "title": "Price pressure on Extrait",
@@ -803,7 +800,8 @@
   "App-controlled scent devices with refill pods (Ininum won a 2026 Formes de Luxe award) and whether they reach Asian retail.",
   "One scent sold as perfume, candle, diffuser and hand cream (PAÑPURI in Japan) and whether local brands copy the full-world launch.",
   "Paris Packaging Week winners on 2 Feb 2027: lighter glass, refills and 10 ml travel sprays.",
-  "Matcha and chamomile-tea Extraits from Southeast Asian indie brands (Philippines, Dec 2026)."
+  "Matcha and chamomile-tea Extraits from Southeast Asian indie brands (Philippines, Dec 2026).",
+  "Coconut scents from local brands, and whether kelapa muda shows up in Indonesian launches."
  ],
  "coverage": "Open web only: news, retail listings, review sites and published data. X, TikTok, Instagram and Shopee are not read directly, so social buzz is under-represented. Product facts come from SAFF's own product list (names and notes only).",
  "sources": [
@@ -1400,6 +1398,24 @@
    "source": "Cosmetics Business (9 Dec 2026)",
    "url": "https://cosmeticsbusiness.com/cosmetics-business-top-5-packaging-trends-beauty-2027",
    "confidence": "Editorial"
+  },
+  {
+   "item": "Coconut, cherry, fig searches; gourmand decline",
+   "source": "Scento (10 Dec 2026)",
+   "url": "https://www.scento.com/blog/fragrance-trends-2027",
+   "confidence": "Published data"
+  },
+  {
+   "item": "Asian drink flavours for 2027: hojicha, yuzu, pandan, coconut",
+   "source": "FoodNavigator (3 Dec 2026)",
+   "url": "https://www.foodnavigator.com/Article/2026/12/03/5-asian-flavours-inspiring-beverage-innovation/",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "Ornate holiday bottles; mass fragrance +15%",
+   "source": "BriefGlance (8 Dec 2026)",
+   "url": "https://briefglance.com/articles/the-vanity-statement-how-ornate-bottles-drive-2026-holiday-fragrance-sales",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
@@ -1481,7 +1497,7 @@
  "segments": [
   {
    "name": "Fragrance",
-   "message": "Tea is the scent story moving fastest: Jakarta drinks osmanthus milk tea, and roasted and Chinese teas are tipped to lead 2027. Melati is also a local Extrait category where SAFF already has named scents.",
+   "message": "Tea is still the scent story moving fastest in Jakarta, and coconut and pandan are the next Asian flavours as sugary gourmands cool. SAFF owns tea in its Cloud Mists but has no coconut or pandan yet.",
    "happening": [
     {
      "text": "Chagee's floral milk teas (osmanthus oolong, jasmine, gardenia) became a Jakarta habit after its 2025 opening at PIK Avenue.",
@@ -1489,14 +1505,14 @@
      "url": "https://www.popbela.com/lifestyle/food/menu-unggulan-chagee-00-9z5cw-49g0x5/amp"
     },
     {
-     "text": "McCormick named hojicha, a lightly caramel roasted green tea, its 2027 flavour of the year.",
-     "source": "Food Business News",
-     "url": "https://www.foodbusinessnews.net/articles/31460-hojicha-named-flavor-of-the-year-for-2027"
+     "text": "US coconut perfume searches rose 478% in a year, while gourmand searches fell 75% and vanilla 27%.",
+     "source": "Scento",
+     "url": "https://www.scento.com/blog/fragrance-trends-2027"
     },
     {
-     "text": "Three December 2026 forecasts name steamed rice and toasted sesame as 2027's softer gourmand notes.",
-     "source": "EVOKE",
-     "url": "https://evoke.ie/2026/12/09/style/beauty/fragrance-trends-to-know-in-2027"
+     "text": "Asia made 95% of 2026 pandan drink launches; hojicha, yuzu and toasted coconut also lead 2027 drink flavours.",
+     "source": "FoodNavigator",
+     "url": "https://www.foodnavigator.com/Article/2026/12/03/5-asian-flavours-inspiring-beverage-innovation/"
     },
     {
      "text": "A Jakarta perfume founder predicts 2027 shifts to Chinese tea notes (oolong, lapsang, pu'er) and osmanthus.",
@@ -1511,7 +1527,7 @@
    ],
    "gaps": [
     "No osmanthus / oolong milk tea",
-    "No pandan or calamansi scent",
+    "No coconut or pandan scent",
     "No salty sea or dark-tea scent"
    ],
    "action_ids": [
@@ -1620,9 +1636,9 @@
      "url": "https://www.glossy.co/beauty/can-solid-perfume-be-the-next-body-mist/"
     },
     {
-     "text": "Paris Packaging Week's 2027 finalists favour lighter, refillable packs; Dior's new 100 ml uses 53% less glass, and Bvlgari entered a 10 ml travel spray.",
-     "source": "Sustainable Packaging News",
-     "url": "https://spnews.com/unveils-the-finalists-2027"
+     "text": "US holiday 2026 bottles lean on charms, crystals and jewel tones; mass fragrance sales are up 15% into the season.",
+     "source": "BriefGlance",
+     "url": "https://briefglance.com/articles/the-vanity-statement-how-ornate-bottles-drive-2026-holiday-fragrance-sales"
     }
    ],
    "saff_has": [

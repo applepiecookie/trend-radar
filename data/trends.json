@@ -2023,7 +2023,7 @@
   "source_type": "News & industry",
   "source_name": "Flavorchem",
   "url": "https://www.flavorchem.com/trends/2026-27-fragrance-forecast/",
-  "strength": "Medium",
+  "strength": "Strong",
   "status": "Ongoing",
   "stage": "Upstream",
   "local_fit": 2,
@@ -2424,6 +2424,38 @@
     "Sonnet 116"
    ],
    "note": "SAFF's Cloud Mists scent the body but none promise a cooling feel."
+  }
+ },
+ {
+  "id": "t078",
+  "found": "2026-12-13",
+  "published": "2026-12",
+  "segment": "Fragrance",
+  "category": "Scent & notes",
+  "trend": "Coconut becomes the fresh gourmand",
+  "summary": "US coconut perfume searches rose 478% in a year while gourmand searches fell 75% and vanilla 27%. Toasted coconut is also named a 2027 drink flavour.",
+  "angle": "Coconut reads as fresh and tropical rather than sugary, and kelapa muda is an everyday Indonesian drink cue SAFF can own early.",
+  "idea": "Brief a sheer coconut-pandan milk Cloud Mist on Sonnet 116's rice and milk base, and check the sweetest SKUs as plain vanilla cools.",
+  "source_type": "Research & surveys",
+  "source_name": "Scento (Phia search data), FoodNavigator",
+  "url": "https://www.scento.com/blog/fragrance-trends-2027",
+  "strength": "Medium",
+  "status": "New",
+  "stage": "Lead market",
+  "local_fit": 3,
+  "keywords": [
+   "coconut",
+   "toasted coconut",
+   "gourmand",
+   "milky"
+  ],
+  "saff": {
+   "status": "White space",
+   "products": [
+    "Sonnet 116",
+    "Xocolatl"
+   ],
+   "note": "No SAFF scent has a coconut note; Sonnet 116's milk and rice base is the closest starting point."
   }
  }
 ]

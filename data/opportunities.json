@@ -330,7 +330,7 @@
   "id": "o12",
   "segment": "Fragrance",
   "rank": 2,
-  "name": "Pandan Milk Cloud Mist",
+  "name": "Pandan Coconut Milk Cloud Mist",
   "timing": "Test next",
   "format": "Cloud Mist, hair & body",
   "price": "Same as current Cloud Mist",
@@ -342,8 +342,9 @@
   ],
   "packaging": "Current Cloud Mist bottle in a pale pandan green",
   "target": "Gen Z who buy drinks for the flavour of the month",
-  "why": "Pandan and Asian desserts are rising locally, and December 2026 forecasts name rice and milky notes as 2027 gourmands. Sonnet 116 shows SAFF can do a milky rice note.",
+  "why": "US coconut perfume searches rose 478% while plain gourmand searches fell, and Asia made 95% of 2026 pandan drink launches. Sonnet 116 shows SAFF can do a milky rice note.",
   "trend_ids": [
+   "t078",
    "t056",
    "t053",
    "t030"
@@ -351,7 +352,7 @@
   "builds_on": [
    "Sonnet 116"
   ],
-  "gap": "No pandan or Asian dessert scent at SAFF"
+  "gap": "No pandan or coconut scent at SAFF"
  },
  {
   "id": "o13",
@@ -911,5 +912,32 @@
    "Reign of Solaris Deo"
   ],
   "gap": "Deo Potions are sold alone, not as the matching body step of the Extrait."
+ },
+ {
+  "id": "o33",
+  "segment": "Body & personal care",
+  "rank": 8,
+  "name": "Spearmint Cool-Down Mist",
+  "timing": "Test next",
+  "format": "Cloud Mist, hair & body, with a cooling feel",
+  "price": "Same as current Cloud Mist",
+  "notes": [
+   "spearmint",
+   "kyobancha",
+   "bergamot",
+   "soft musk"
+  ],
+  "packaging": "Current Cloud Mist bottle in icy frosted finish; travel size for concerts and commutes",
+  "target": "Commuters and concert-goers in Indonesia's heat",
+  "why": "Japan's Maison de Bonheur launched a cooling body mist and gel in 2026, and local brand Lavojoy sells a cooling body range. Remedia Amoris already has spearmint and tea.",
+  "trend_ids": [
+   "t077",
+   "t047"
+  ],
+  "builds_on": [
+   "Remedia Amoris",
+   "Remedia the Nostalgia Hand Dew"
+  ],
+  "gap": "No SAFF mist promises a cooling feel."
  }
 ]
