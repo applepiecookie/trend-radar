@@ -3982,5 +3982,53 @@
   "date_approx": false,
   "source_name": "Jawa Pos",
   "url": "https://www.jawapos.com/ekonomi/2511280398/tren-belanja-akhir-tahun-menguat-brand-lokal-catat-lonjakan-penjualan-jelang-1212"
+ },
+ {
+  "id": "t047-philstar-ckhairbodymist-20261121",
+  "trend_id": "t047",
+  "date": "2026-11-21",
+  "date_approx": false,
+  "source_name": "Philstar Life",
+  "url": "https://philstarlife.com/amp/article/316198-beauty-roundup-november-2026"
+ },
+ {
+  "id": "t078-philstar-ck-silkycoconut-mist-20261121",
+  "trend_id": "t078",
+  "date": "2026-11-21",
+  "date_approx": false,
+  "source_name": "Philstar Life",
+  "url": "https://philstarlife.com/style/316198-beauty-roundup-november-2026"
+ },
+ {
+  "id": "t049-pci-gourmand-personalcare-20260814",
+  "trend_id": "t049",
+  "date": "2026-08-14",
+  "date_approx": false,
+  "source_name": "Personal Care Insights",
+  "url": "https://www.personalcareinsights.com/news/fall-inspired-scent-launches.html"
+ },
+ {
+  "id": "t049-unilever-dove-refillable-ap-20260227",
+  "trend_id": "t049",
+  "date": "2026-02-27",
+  "date_approx": false,
+  "source_name": "Unilever UK",
+  "url": "https://www.unilever.co.uk/news/2026/dove-launches-its-first-refillable-72hour-antiperspirant-range-marking-a-major-leap-forward-for-the-deodorants-category/"
+ },
+ {
+  "id": "t052-idntimes-reeddiffuser-under50k-20260210",
+  "trend_id": "t052",
+  "date": "2026-02-10",
+  "date_approx": false,
+  "source_name": "IDN Times",
+  "url": "https://www.idntimes.com/life/diy/rekomendasi-reed-diffuser-di-bawah-rp50-ribu-c1c2-01-bf19v-f496wf/amp"
+ },
+ {
+  "id": "t079-rmid-soklin-edp-20260303",
+  "trend_id": "t079",
+  "date": "2026-03-03",
+  "date_approx": false,
+  "source_name": "RM.id",
+  "url": "https://rm.id/baca-berita/life-style/302750/tren-parfum-meningkat-wings-care-luncurkan-soklin-eau-de-parfum"
  }
 ]

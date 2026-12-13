@@ -2457,5 +2457,37 @@
    ],
    "note": "No SAFF scent has a coconut note; Sonnet 116's milk and rice base is the closest starting point."
   }
+ },
+ {
+  "id": "t079",
+  "found": "2026-12-13",
+  "published": "2026-03",
+  "segment": "Home fragrance",
+  "category": "Product format",
+  "trend": "Laundry care goes perfume-grade",
+  "summary": "Wings Care relaunched SoKlin detergent and softener as 'Eau de Parfum', made with a fine-fragrance perfumer and claiming scent that lasts up to 33 days.",
+  "angle": "Mass laundry brands now borrow perfume language, so shoppers will expect fabric scent to smell like fine fragrance; SAFF's fabric spray can claim the real thing.",
+  "idea": "Position Petali di Seta as the 'extrait for your sheets' and bundle it with Loui's Lullaby Body Potion as a matching clean-musk set.",
+  "source_type": "News & industry",
+  "source_name": "RM.id",
+  "url": "https://rm.id/baca-berita/life-style/302750/tren-parfum-meningkat-wings-care-luncurkan-soklin-eau-de-parfum",
+  "strength": "Early",
+  "status": "New",
+  "stage": "Mainstream",
+  "local_fit": 3,
+  "keywords": [
+   "laundry",
+   "fabric spray",
+   "clean laundry",
+   "long-lasting"
+  ],
+  "saff": {
+   "status": "Partial",
+   "products": [
+    "Petali di Seta",
+    "Loui's Lullaby Body Potion"
+   ],
+   "note": "Petali di Seta is a fabric spray, but SAFF has no laundry rinse or softener-style product."
+  }
  }
 ]
