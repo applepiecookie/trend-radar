@@ -4030,5 +4030,53 @@
   "date_approx": false,
   "source_name": "RM.id",
   "url": "https://rm.id/baca-berita/life-style/302750/tren-parfum-meningkat-wings-care-luncurkan-soklin-eau-de-parfum"
+ },
+ {
+  "id": "t030-edgar-rice-sesame-20261210",
+  "trend_id": "t030",
+  "date": "2026-12-10",
+  "date_approx": false,
+  "source_name": "Edgar",
+  "url": "https://www.edgar.ae/perfume-trends-2027-these-3-unexpected-olfactory-notes-could-well-dominate-the-year/"
+ },
+ {
+  "id": "t030-candleshack-toasted-rice-20261127",
+  "trend_id": "t030",
+  "date": "2026-11-27",
+  "date_approx": true,
+  "source_name": "Candle Shack",
+  "url": "https://candle-shack.co.uk/blogs/all-blogs/fragrance-trends-2027"
+ },
+ {
+  "id": "t080-candleshack-blackcurrant-bud-20261127",
+  "trend_id": "t080",
+  "date": "2026-11-27",
+  "date_approx": true,
+  "source_name": "Candle Shack",
+  "url": "https://candle-shack.co.uk/blogs/all-blogs/fragrance-trends-2027"
+ },
+ {
+  "id": "t048-parisselectbook-sephora-one-scent-20261208",
+  "trend_id": "t048",
+  "date": "2026-12-08",
+  "date_approx": false,
+  "source_name": "Paris Select Book",
+  "url": "https://www.parisselectbook.com/en/2026/12/08/sephora-collection-carries-a-single-scent-from-shower-to-body-lotion-in-its-holiday-gift-sets/"
+ },
+ {
+  "id": "t060-kinetics-yuzu-obsession-20261201",
+  "trend_id": "t060",
+  "date": "2026-12-01",
+  "date_approx": true,
+  "source_name": "KINETICS Magazine",
+  "url": "https://kineticsbeauty.com/uk_en/magazine/perfume-trends-2027"
+ },
+ {
+  "id": "t036-packaginginsights-coverpla-50ml-20260203",
+  "trend_id": "t036",
+  "date": "2026-02-03",
+  "date_approx": false,
+  "source_name": "Packaging Insights",
+  "url": "https://www.packaginginsights.com/news/Luxury-refill-packaging-trends.html"
  }
 ]

@@ -2489,5 +2489,37 @@
    ],
    "note": "Petali di Seta is a fabric spray, but SAFF has no laundry rinse or softener-style product."
   }
+ },
+ {
+  "id": "t080",
+  "found": "2026-12-14",
+  "published": "2026-11",
+  "segment": "Fragrance",
+  "category": "Scent & notes",
+  "trend": "Sharp green blackcurrant bud",
+  "summary": "A 2027 note forecast singles out blackcurrant bud for its raw, green, sharp edge, alongside less-sweet fruits like lychee and melon.",
+  "angle": "A green-tart fruit note gives SAFF a fruity story that is not sugary, as sweet gourmands cool.",
+  "idea": "Retell Ostara and Irai Leima as 'green berry' scents in content and test pages, leading with their cassis bud note.",
+  "source_type": "News & industry",
+  "source_name": "Candle Shack",
+  "url": "https://candle-shack.co.uk/blogs/all-blogs/fragrance-trends-2027",
+  "strength": "Early",
+  "status": "New",
+  "stage": "Upstream",
+  "local_fit": 2,
+  "keywords": [
+   "blackcurrant",
+   "cassis",
+   "green",
+   "fruity"
+  ],
+  "saff": {
+   "status": "Covered",
+   "products": [
+    "Ostara",
+    "Irai Leima"
+   ],
+   "note": "Ostara and Irai Leima already open on cassis buds, but it is never named as their hook."
+  }
  }
 ]
