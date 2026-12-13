@@ -642,7 +642,7 @@
   {
    "date": "2026-12-10",
    "label": "Harbolnas 2026 (10–16 Dec, 12.12 peak)",
-   "relevance": "Biggest year-end sale week (target cut to Rp37–39T, vs Rp36.4T in 2025); shoppers more promo-selective, so lead with bundles and proof, not deeper discounts.",
+   "relevance": "Biggest year-end sale week; official target Rp40T (vs Rp36.4T in 2025), with six of seven days set aside for local products. Lead with bundles and proof, not deeper discounts.",
    "action_id": "a1",
    "end": "2026-12-16"
   },
@@ -1416,6 +1416,12 @@
    "source": "BriefGlance (8 Dec 2026)",
    "url": "https://briefglance.com/articles/the-vanity-statement-how-ornate-bottles-drive-2026-holiday-fragrance-sales",
    "confidence": "Editorial"
+  },
+  {
+   "item": "Harbolnas 2026: Rp40T target, six local-product days, men's perfume +306% online (2022–25)",
+   "source": "BCA Sekuritas / IQPlus (7 Dec 2026)",
+   "url": "https://bcasekuritas.co.id/latest-news/news/kemendag-harbolnas-2026-bidik-transaksi-rp40-triliun",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
@@ -1668,9 +1674,9 @@
      "url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6b0fc0e23494b/10-merek-parfum-terlaris-di-shopee-indonesia-kuartal-iii-2026"
     },
     {
-     "text": "Men's perfume online sales grew 306% from 2022 to 2025, ahead of beauty care (+204%), per the government at the Harbolnas 2026 launch.",
-     "source": "Kontan",
-     "url": "https://industri.kontan.co.id/news/penjualan-parfum-pria-di-e-commerce-naik-306-airlangga-soroti-dominasi-merek-lokal"
+     "text": "Harbolnas 2026 gives local brands six of its seven days and a Rp40T target; men's perfume online sales grew 306% in 2022–2025.",
+     "source": "BCA Sekuritas / IQPlus",
+     "url": "https://bcasekuritas.co.id/latest-news/news/kemendag-harbolnas-2026-bidik-transaksi-rp40-triliun"
     },
     {
      "text": "Gift sets and hampers sold online rose 133% quarter on quarter in Q1 2026.",
