@@ -112,7 +112,7 @@
   "url": "https://www.chemicalukexpo.com/news/flavour-fragrance-trends-2026-whats-shaping-the-senses-70230/",
   "strength": "Strong",
   "status": "Ongoing",
-  "stage": "Lead market",
+  "stage": "Local early adopters",
   "local_fit": 2,
   "keywords": [
    "gourmand",
@@ -931,13 +931,13 @@
   "published": "2026-07",
   "category": "Scent & notes",
   "trend": "Palm-sugar iced coffee gourmand",
-  "summary": "Kopi susu and aren (palm sugar) lattes remain the most sought-after drinks in Jakarta cafés, while a Korean brand launched a coffee perfume with Mane. Gourmands built on local drinks are still largely untapped.",
+  "summary": "Kopi susu and aren lattes remain Jakarta's café favourites, and by late 2026 at least five local brands, incl. Scarlett and Mykonos, sell latte perfumes. Palm-sugar and local-drink takes are still rare.",
   "angle": "Turn Jakarta's best-selling drink into a perfume before competitors do.",
   "source_type": "News & industry",
   "source_name": "JawaPos, BeautyMatter",
   "url": "https://jawapos.com/kuliner/2606020219/jangan-ngaku-anak-jaksel-kalau-belum-coba-5-minuman-kopi-kekinian-yang-lagi-diburu-di-jakarta",
   "strength": "Early",
-  "stage": "Upstream",
+  "stage": "Local early adopters",
   "local_fit": 3,
   "found": "2026-10-27",
   "status": "Ongoing",
@@ -953,7 +953,7 @@
    "products": [
     "CHNO"
    ],
-   "note": "Coffee exists in CHNO; no kopi susu / palm-sugar gourmand."
+   "note": "CHNO has coffee, but SAFF has no latte or palm-sugar gourmand while local rivals now do."
   },
   "segment": "Fragrance"
  },
@@ -2310,7 +2310,7 @@
   "source_name": "The Dieline",
   "url": "https://thedieline.com/pantone-color-of-the-year-2027-aqua-splash-packaging/",
   "strength": "Medium",
-  "status": "New",
+  "status": "Ongoing",
   "stage": "Upstream",
   "local_fit": 2,
   "keywords": [
@@ -2342,7 +2342,7 @@
   "source_name": "Cosmetics Business, Perfumer & Flavorist",
   "url": "https://cosmeticsbusiness.com/the-beast-mode-fragrance-trend-is-moving-into",
   "strength": "Medium",
-  "status": "New",
+  "status": "Ongoing",
   "stage": "Lead market",
   "local_fit": 3,
   "keywords": [
@@ -2551,6 +2551,67 @@
     "Sonnet 116"
    ],
    "note": "SAFF has story-led literary scents but no public-figure or creator collab line."
+  }
+ },
+ {
+  "id": "t082",
+  "found": "2026-12-15",
+  "published": "2026-12",
+  "segment": "Packaging & format",
+  "category": "Product format",
+  "trend": "Perfume oils become a prestige format",
+  "summary": "Chanel's Extrait perfume oil (35 ml) and a purse-size Extrait are among 453-entry Paris Packaging Week 2027 finalists. Oils give an alcohol-free, close-to-skin way to wear an Extrait.",
+  "angle": "Oil is alcohol-free and familiar to Indonesian shoppers through attar, so it can answer halal-minded and sensitive-skin needs without a new scent.",
+  "idea": "Test a 10 ml roll-on perfume oil of two existing Extraits, Loui and Rae Nira, as an alcohol-free touch-up next to the 8 ml spray.",
+  "source_type": "News & industry",
+  "source_name": "Premium Beauty News",
+  "url": "https://www.premiumbeautynews.com/en/paris-packaging-week-unveils-the,28675",
+  "strength": "Early",
+  "status": "New",
+  "stage": "Lead market",
+  "local_fit": 2,
+  "keywords": [
+   "perfume oil",
+   "alcohol-free",
+   "extrait",
+   "travel size"
+  ],
+  "saff": {
+   "status": "White space",
+   "products": [
+    "All Extraits"
+   ],
+   "note": "SAFF sells Extraits only as sprays; no oil or roll-on format."
+  }
+ },
+ {
+  "id": "t083",
+  "found": "2026-12-15",
+  "published": "2026-12",
+  "segment": "Packaging & format",
+  "category": "Packaging & design",
+  "trend": "Easy-grip packs for every hand",
+  "summary": "Beauty packs are being redesigned for weak grip and older users: about 15% of people live with a disability and 22% will be 60+ by 2050. Aptar and Nivea are piloting easier actuators and grips.",
+  "angle": "Easy opening and spraying is a low-cost quality cue SAFF can check on every new pack and gift set.",
+  "idea": "Add an 'opens and sprays with one hand' check to the pack sign-off for the 8 ml set and the Eden refills.",
+  "source_type": "News & industry",
+  "source_name": "Premium Beauty News",
+  "url": "https://premiumbeautynews.com/en/beauty-packaging-universal-design,28687",
+  "strength": "Early",
+  "status": "New",
+  "stage": "Upstream",
+  "local_fit": 1,
+  "keywords": [
+   "bottle design",
+   "tactile",
+   "sensorial packaging"
+  ],
+  "saff": {
+   "status": "Watch",
+   "products": [
+    "8 ml & 2 ml sizes"
+   ],
+   "note": "No known accessibility issue; worth a check as packs and sets are added."
   }
  }
 ]

@@ -1,6 +1,6 @@
 {
- "date": "2026-12-14",
- "one_line": "2027 gourmands turn less sweet: rice and sesame lead new forecasts, and SAFF already sells that milky-rice comfort in Sonnet 116.",
+ "date": "2026-12-15",
+ "one_line": "Tea and latte perfumes have gone local, from Scarlett and Mykonos to a hojicha latte; SAFF should push Sonnet 116's tea story now, before it looks like a follower.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -130,8 +130,8 @@
      ]
     },
     {
-     "title": "Coffee is the next gourmand lane",
-     "text": "Coffee perfumes are starting in Korea and kopi susu remains Jakarta's go-to drink. CHNO has coffee, but no local kopi susu / palm-sugar take exists yet.",
+     "title": "Coffee latte is now a crowded lane",
+     "text": "At least five local brands, incl. Scarlett and Mykonos, now sell latte perfumes. CHNO has coffee; SAFF's way in is a clearly Indonesian take such as kopi susu with palm sugar.",
      "products": [
       "CHNO"
      ]
@@ -282,6 +282,15 @@
       "8 ml & 2 ml sizes",
       "Annabel Lee"
      ]
+    },
+    {
+     "title": "Perfume oil joins the formats",
+     "text": "Chanel's Extrait perfume oil is a Paris Packaging Week 2027 finalist. An alcohol-free roll-on of an existing Extrait would sit next to the 8 ml spray.",
+     "products": [
+      "Loui",
+      "Rae Nira",
+      "8 ml & 2 ml sizes"
+     ]
     }
    ]
   }
@@ -309,7 +318,7 @@
   {
    "id": "a8",
    "action": "Kopi susu gula aren gourmand",
-   "detail": "Explore a local gourmand building on CHNO's coffee: kopi susu with palm sugar first; coconut, pandan and burnt honey are the next local-feeling flavours.",
+   "detail": "Coffee-latte perfumes are now crowded locally (Scarlett, Mykonos, KoKe), so build on CHNO's coffee with a clearly Indonesian twist: kopi susu with palm sugar, or coconut and pandan.",
    "type": "NPD",
    "horizon": "Later",
    "effort": "L",
@@ -454,14 +463,15 @@
   {
    "id": "a11",
    "action": "Test packs at thumbnail size",
-   "detail": "Before signing off any new pack or set, check it at Shopee/Tokopedia thumbnail size next to Mykonos, Scarlett and HMNS listings. Packs are first judged as a screen thumbnail, so impact must survive small.",
+   "detail": "Before signing off any new pack or set, check it at Shopee/Tokopedia thumbnail size next to Mykonos, Scarlett and HMNS listings, and check it opens and sprays easily with one hand.",
    "type": "Research",
    "horizon": "Now",
    "effort": "S",
    "team": "Packdev",
    "products": [],
    "trend_ids": [
-    "t023"
+    "t023",
+    "t083"
    ],
    "metric": "Every new pack reviewed at thumbnail size"
   },
@@ -545,7 +555,7 @@
   {
    "id": "a17",
    "action": "'Drinks you can wear' content",
-   "detail": "Show Sonnet 116 as green milk tea with rice and Annabel Lee as iced lychee tea, next to the drinks people already buy. Hojicha is McCormick's 2027 flavour and tea notes lead 2027 forecasts, so SAFF can own the affordable version.",
+   "detail": "Show Sonnet 116 as green milk tea with rice and Annabel Lee as iced lychee tea, next to the drinks people already buy. Local press already lists Sonnet 116 among tea perfumes, and a local hojicha latte perfume just launched, so move first.",
    "type": "Content",
    "horizon": "Now",
    "effort": "S",
@@ -565,8 +575,8 @@
   },
   {
    "id": "a18",
-   "action": "Solid Extrait stick test",
-   "detail": "Scope an alcohol-free solid stick in Loui and SAFF as a touch-up partner to the 8 ml spray; it also answers the halal-friendly, alcohol-free gap. Check wear time in heat.",
+   "action": "Solid stick or oil touch-up test",
+   "detail": "Scope an alcohol-free touch-up partner to the 8 ml spray in Loui and SAFF: a solid stick or a 10 ml roll-on oil (Chanel's perfume oil is a 2027 packaging finalist). Both answer the halal-friendly gap; check wear time in heat.",
    "type": "NPD",
    "horizon": "Later",
    "effort": "M",
@@ -578,7 +588,8 @@
    ],
    "trend_ids": [
     "t055",
-    "t035"
+    "t035",
+    "t082"
    ],
    "metric": "Feasibility and cost note; wear-time test at 30°C"
   },
@@ -714,13 +725,13 @@
  "competitors": [
   {
    "brand": "Mykonos",
-   "move": "Leads Shopee perfume share (5.47% in Q3 2026, down from 6.78%); grows through TikTok/Reels creator reviews; reseller prices rising; already sells a pandan sticky rice scent; launched Soft Hour Extrait with Haechan (NCT) in Nov 2026.",
+   "move": "Leads Shopee perfume share (5.47% in Q3 2026, down from 6.78%); grows through TikTok/Reels creator reviews; reseller prices rising; already sells a pandan sticky rice scent; launched Soft Hour Extrait with Haechan (NCT) in Nov 2026. Sells a Chai Crema Latte and a Tea Poetry scent.",
    "response": "Compete on proof (longevity tests) and multi-format scent worlds; answer pandan with a milkier tea-shop take, not a copy.",
    "url": "https://fragranceforte.co.uk/blogs/news/mykonos-perfumes-indonesia-viral-fragrance-brand"
   },
   {
    "brand": "Scarlett",
-   "move": "Leads ShopTokopedia local perfume (12.72%, Q2 2026); #2 on Shopee (4.85%, Q3); sells Extrait under Rp60k; added two Gulf-inspired 30 ml Extraits in Nov 2026, now 21 scents.",
+   "move": "Leads ShopTokopedia local perfume (12.72%, Q2 2026); #2 on Shopee (4.85%, Q3); sells Extrait under Rp60k; added two Gulf-inspired 30 ml Extraits in Nov 2026, now 21 scents. Sells a Caramel Latte Extrait.",
    "response": "Defend price with materials, story and the body-care range, not discounts.",
    "url": "https://www.fortuneidn.com/luxury/scarlett-perluas-bisnis-parfum-kini-punya-21-varian-aroma-00-4vfn9-3vfx95"
   },
@@ -766,6 +777,8 @@
   }
  ],
  "watch": [
+  "Dear Helen's Indonesian launch (six 'emotional fragrance' scents on Shopee and TikTok Shop).",
+  "Perfume oils and roll-ons (Chanel's 2027 finalist) moving into local brands.",
   "Octarine's rise into Shopee's top 5 (3.02% in Q3) and what drives it.",
   "New concert announcements for early 2027 and whether rivals start positioning products for concerts.",
   "Osmanthus and tea launches by local brands.",
@@ -1440,6 +1453,24 @@
    "source": "Akurat (3 Dec 2026)",
    "url": "https://www.akurat.co/riil/912046/peran-konten-kreator-kian-besar-dalam-menorong-penjualan-produk-lokal-di-harbolnas-2026",
    "confidence": "Editorial"
+  },
+  {
+   "item": "Local coffee-latte perfumes",
+   "source": "IDN Times (28 Oct 2026)",
+   "url": "https://www.idntimes.com/men/grooming/rekomendasi-parfum-lokal-aroma-coffee-latte-c1c2-01-491ts-f0z3nb",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "Local gourmand list incl. hojicha latte and CHNO",
+   "source": "IDN Times (26 Nov 2026)",
+   "url": "https://www.idntimes.com/men/grooming/rekomendasi-parfum-lokal-aroma-gourmand-yang-manis-dan-memikat-c1c2-01-491ts-md7cx4",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "Paris Packaging Week 2027 finalists",
+   "source": "Premium Beauty News (10 Dec 2026)",
+   "url": "https://www.premiumbeautynews.com/en/paris-packaging-week-unveils-the,28675",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
@@ -1521,7 +1552,7 @@
  "segments": [
   {
    "name": "Fragrance",
-   "message": "Tea is still the fastest-moving scent story in Jakarta, while next year's comfort notes turn savoury: rice, sesame, coconut and pandan. SAFF owns tea and rice in its Cloud Mists but has no coconut or pandan yet.",
+   "message": "Tea and latte scents have gone local: Scarlett, Mykonos and a hojicha latte from The Body Tale are already on shelf. SAFF's edge is Sonnet 116, already named among local tea picks; osmanthus, coconut and pandan are still open.",
    "happening": [
     {
      "text": "Chagee's floral milk teas (osmanthus oolong, jasmine, gardenia) became a Jakarta habit after its 2025 opening at PIK Avenue.",
@@ -1529,9 +1560,9 @@
      "url": "https://www.popbela.com/lifestyle/food/menu-unggulan-chagee-00-9z5cw-49g0x5/amp"
     },
     {
-     "text": "US coconut perfume searches rose 478% in a year, while gourmand searches fell 75% and vanilla 27%.",
-     "source": "Scento",
-     "url": "https://www.scento.com/blog/fragrance-trends-2027"
+     "text": "At least five local brands now sell coffee-latte perfumes, incl. Scarlett Caramel Latte and Mykonos Chai Crema Latte.",
+     "source": "IDN Times",
+     "url": "https://www.idntimes.com/men/grooming/rekomendasi-parfum-lokal-aroma-coffee-latte-c1c2-01-491ts-f0z3nb"
     },
     {
      "text": "Asia made 95% of 2026 pandan drink launches; hojicha, yuzu and toasted coconut also lead 2027 drink flavours.",
@@ -1539,19 +1570,19 @@
      "url": "https://www.foodnavigator.com/Article/2026/12/03/5-asian-flavours-inspiring-beverage-innovation/"
     },
     {
-     "text": "A Jakarta perfume founder predicts 2027 shifts to Chinese tea notes (oolong, lapsang, pu'er) and osmanthus.",
-     "source": "MerahPutih",
-     "url": "https://www.merahputih.com/post/read/tren-parfum-2027-aroma-teh-asia-clean-scent"
+     "text": "A local gourmand list pairs The Body Tale's Hojicha Latte with SAFF's CHNO (vanilla, coffee).",
+     "source": "IDN Times",
+     "url": "https://www.idntimes.com/men/grooming/rekomendasi-parfum-lokal-aroma-gourmand-yang-manis-dan-memikat-c1c2-01-491ts-md7cx4"
     }
    ],
    "saff_has": [
     "Tea already: Sonnet 116 (fukamushicha + rice powder + milk mousse), Annabel Lee (iced lychee tea), Remedia Amoris (kyobancha).",
-    "Jasmine sambac or sampaguita in Rae Nira, Alencine, S.O.F.R and Eulalie; coffee in CHNO.",
+    "Coffee in CHNO; jasmine sambac or sampaguita in Rae Nira, Alencine, S.O.F.R and Eulalie.",
     "Honey in Kirithra, yuzu in Morfosia and Kie Raha, pine and cypress in Alencine."
    ],
    "gaps": [
     "No osmanthus / oolong milk tea",
-    "No coconut or pandan scent",
+    "No coconut, pandan or palm-sugar gourmand",
     "No salty sea or dark-tea scent"
    ],
    "action_ids": [
@@ -1642,7 +1673,7 @@
   },
   {
    "name": "Packaging & format",
-   "message": "Small sizes are now the growth engine, and they are turning into accessories that clip onto bags. Recruit with SAFF's 8 ml sets now, refresh Kie Raha's look for 2027, then test a refillable charm case and a solid stick.",
+   "message": "Small sizes are now the growth engine and new formats are joining them: bag charms, solids and now prestige perfume oils. Recruit with SAFF's 8 ml sets now, then test an alcohol-free stick or roll-on.",
    "happening": [
     {
      "text": "Spate ranks mini perfume as 2026's top beauty trend (+78.4%); minis are 38% of US prestige fragrance sales.",
@@ -1660,9 +1691,9 @@
      "url": "https://www.glossy.co/beauty/can-solid-perfume-be-the-next-body-mist/"
     },
     {
-     "text": "US holiday 2026 bottles lean on charms, crystals and jewel tones; mass fragrance sales are up 15% into the season.",
-     "source": "BriefGlance",
-     "url": "https://briefglance.com/articles/the-vanity-statement-how-ornate-bottles-drive-2026-holiday-fragrance-sales"
+     "text": "Paris Packaging Week's 2027 finalists (from 453 entries) include Chanel's 35 ml perfume oil and a 10 ml Bvlgari travel spray.",
+     "source": "Premium Beauty News",
+     "url": "https://www.premiumbeautynews.com/en/paris-packaging-week-unveils-the,28675"
     }
    ],
    "saff_has": [
@@ -1673,7 +1704,7 @@
    "gaps": [
     "No ready-made discovery set",
     "No clip-on or refillable travel case",
-    "No solid / balm format"
+    "No solid, balm or oil format"
    ],
    "action_ids": [
     "a4",

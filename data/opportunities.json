@@ -13,7 +13,7 @@
   ],
   "packaging": "Frosted bottle with a latte-gradient, café-cup inspired cap",
   "target": "Gen Z & young professionals in big cities",
-  "why": "Kopi susu with gula aren is Jakarta's most sought-after drink, coffee perfumes are just starting in Korea, and gourmands are moving toward creamy, toasted textures. No local brand owns this yet.",
+  "why": "At least five local brands now sell coffee-latte perfumes, so a plain latte would be a me-too. Kopi susu with palm sugar is still Jakarta's café favourite and gives CHNO's coffee a local twist.",
   "trend_ids": [
    "t031",
    "t004",
@@ -873,7 +873,7 @@
   ],
   "packaging": "Current Cloud Mist bottle in a warm toasted-brown tone",
   "target": "Gen Z tea and coffee-bar regulars",
-  "why": "McCormick named hojicha its 2027 flavour of the year in Dec 2026. Roasted tea is warmer than matcha and fits SAFF's tea mist range.",
+  "why": "Local brand The Body Tale already sells a hojicha latte perfume, and hojicha leads 2027 drink forecasts. Sonnet 116's tea and milk base lets SAFF do a softer mist version fast.",
   "trend_ids": [
    "t005",
    "t056",
@@ -939,5 +939,31 @@
    "Remedia the Nostalgia Hand Dew"
   ],
   "gap": "No SAFF mist promises a cooling feel."
+ },
+ {
+  "id": "o34",
+  "segment": "Packaging & format",
+  "rank": 7,
+  "name": "Extrait Roll-on Perfume Oil",
+  "timing": "Watch",
+  "format": "10 ml roll-on perfume oil, alcohol-free",
+  "price": "Below the 35 ml Extrait, above the 8 ml spray",
+  "notes": [
+   "Loui: violet leaf, rose, peony",
+   "Rae Nira: jasmine sambac, lavender, immortelle"
+  ],
+  "packaging": "Small glass roll-on in a pouch that fits the 8 ml set",
+  "target": "Halal-minded and sensitive-skin shoppers who avoid alcohol sprays",
+  "why": "Chanel's Extrait perfume oil is a Paris Packaging Week 2027 finalist. Oils are alcohol-free and familiar through attar, which suits Indonesian shoppers.",
+  "trend_ids": [
+   "t082",
+   "t035"
+  ],
+  "builds_on": [
+   "Loui",
+   "Rae Nira",
+   "8 ml & 2 ml sizes"
+  ],
+  "gap": "SAFF has no oil or roll-on format."
  }
 ]
