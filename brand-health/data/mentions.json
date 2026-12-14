@@ -6132,5 +6132,110 @@
    "Availability"
   ],
   "summary": "Older feature says HMNS drops sold out fast, e.g. 900 units of The Perfection in about four minutes."
+ },
+ {
+  "id": "m408",
+  "date": "2026-11-25",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Fragrantica",
+  "url": "https://www.fragrantica.com/perfume/SAFF-Co/Saff-98618.html",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Longevity"
+  ],
+  "summary": "Saff scores 4.04 from 28 votes; a November review calls it a clean, non-animalic leather that performs well."
+ },
+ {
+  "id": "m409",
+  "date": "2026-01-28",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Fragrantica",
+  "url": "https://www.fragrantica.com/perfume/SAFF-Co/Omnia-98620.html",
+  "type": "Review site",
+  "sentiment": "Neutral",
+  "themes": [
+   "Longevity",
+   "Scent character"
+  ],
+  "summary": "Omnia scores 3.71 from 24 votes; reviews split between fans and complaints of bitter top notes and under-an-hour wear."
+ },
+ {
+  "id": "m410",
+  "date": "2026-04-07",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Fragrantica",
+  "url": "https://www.fragrantica.com/perfume/SAFF-Co/Solaris-98616.html",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Price & value"
+  ],
+  "summary": "Solaris scores 4.10 from 40 votes; reviewers report 5–8 hours, though one finds 30 ml pricey for the size."
+ },
+ {
+  "id": "m411",
+  "date": "2024-10-23",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "KabarBaik",
+  "url": "https://kabarbaik.co/7-parfum-viral-tiktok-dari-floral-hingga-manis-mana-favoritmu/",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Brand reputation"
+  ],
+  "summary": "Listicle of TikTok-viral perfumes puts SAFF S.O.T.B first, ahead of Mykonos, as a creamy floral at an accessible price."
+ },
+ {
+  "id": "m412",
+  "date": "2025-07-12",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Amulia blog",
+  "url": "https://amulia.com/blog/parfum-viral-di-tiktok/",
+  "type": "Retail content",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Scent character"
+  ],
+  "summary": "A perfume maker's blog lists S.O.T.B among TikTok-viral scents, citing 6–8 hours wear at about Rp300k."
+ },
+ {
+  "id": "m413",
+  "date": "2024-09-27",
+  "date_approx": false,
+  "brand": "HMNS",
+  "source_name": "Female Daily",
+  "url": "https://reviews.femaledaily.com/products/fragrance/edp/hmns-perfume/y-series?cat_id=0&page=1",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Availability"
+  ],
+  "summary": "HMNS Y? Series rates 4.3 with 92% recommend; reviewers praise wear time but note it sells out quickly."
+ },
+ {
+  "id": "m414",
+  "date": "2025-01-20",
+  "date_approx": false,
+  "brand": "Alchemist",
+  "source_name": "Female Daily",
+  "url": "https://reviews.femaledaily.com/products/fragrance/edp/alchemist-fragrance/jatuh-hati-edp?cat_id=0&page=1",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Availability"
+  ],
+  "summary": "Limited Jatuh Hati collab rates 4.9 from 7 reviews; praised for 7–8 hours but hard to find."
  }
 ]

@@ -1,27 +1,27 @@
 {
- "date": "2026-12-13",
- "headline": "No fresh SAFF complaints after 12.12; a Lemon8 review flags a new packaging issue (loose caps, uneven spray on Ostara and Omnia), while a year-end list still ranks SAFF the top local favourite.",
+ "date": "2026-12-14",
+ "headline": "Quiet day: no new SAFF complaints, but Fragrantica confirms the weak spot is Omnia (3.71, short wear) while Saff leather (4.04) and Solaris (4.10) hold up well.",
  "kpis_note": "Awareness and NPS need a consumer survey; they are not measured from public web data.",
  "insights": [
   {
-   "text": "Female Daily today: only Alchemist was readable, 4.41 from 571 reviews (unchanged vs 12 Dec, −0.03 vs 6 Dec). Last reads: SAFF 4.32, Mykonos 4.27, HMNS 4.15, Onix 4.17.",
+   "text": "Female Daily today: only Alchemist was readable, 4.41 from 571 reviews (unchanged vs 13 Dec, −0.03 vs 7 Dec). Last reads: SAFF 4.32, Mykonos 4.27, HMNS 4.15, Onix 4.17.",
    "evidence": "ratings"
   },
   {
-   "text": "A Lemon8 review rates Ostara 5/5 (8–12 hours) but says Ostara and Omnia caps come off easily and the spray is uneven: a new hardware complaint.",
-   "evidence": "m403"
+   "text": "Omnia is SAFF's lowest-rated scent on Fragrantica (3.71 from 24 votes), with one review reporting under an hour of wear, matching recent Lemon8 longevity doubts.",
+   "evidence": "m409"
   },
   {
-   "text": "Packaging gripes now come from two sides: dented boxes in shipping (two Lemon8 reviews) and loose caps or uneven sprayers.",
-   "evidence": "m394"
+   "text": "Saff (4.04, 28 votes) and Solaris (4.10, 40 votes) score well on Fragrantica, with reviewers citing 5–8 hours on skin.",
+   "evidence": "m410"
+  },
+  {
+   "text": "A Lemon8 review says Ostara and Omnia caps come off easily and the spray is uneven: still the newest hardware complaint.",
+   "evidence": "m403"
   },
   {
    "text": "Popmama's 2025 year-end list ranks SAFF #1 local perfume brand, ahead of Mykonos and HMNS, citing S.O.T.B and Irai Leima.",
    "evidence": "m405"
-  },
-  {
-   "text": "Lighter scents draw the longevity doubts: one reviewer got 3–4 hours from Omnia and would not repurchase; Coco is said to need reapplying.",
-   "evidence": "m402"
   }
  ],
  "recommendations": [
@@ -34,7 +34,7 @@
    "horizon": "Now"
   },
   {
-   "text": "Check cap fit and sprayer evenness on Ostara and Omnia 30 ml, and add a stronger outer carton for marketplace orders.",
+   "text": "Check cap fit, sprayer evenness and longevity on Omnia and Ostara 30 ml; consider an Omnia reformulation or clearer 'light scent' labelling.",
    "horizon": "Next"
   },
   {
@@ -48,9 +48,9 @@
  ],
  "watch": [
   "SAFF Female Daily score 4.32 vs Mykonos 4.27 and Alchemist 4.41",
+  "Omnia: low Fragrantica score and short-wear reviews",
   "Packaging: loose caps, uneven sprayers, dented boxes",
   "Post-12.12 reviews: delivery delays and stock-outs (Cascavel)",
-  "Dupe and decant listings using the SAFF name",
-  "Female Daily brand pages for SAFF, HMNS, Mykonos and Onix: not readable on 1–13 Dec"
+  "Female Daily brand pages for SAFF, HMNS, Mykonos and Onix: not readable on 1–14 Dec"
  ]
 }
