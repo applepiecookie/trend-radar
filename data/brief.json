@@ -1,6 +1,6 @@
 {
- "date": "2026-12-15",
- "one_line": "Tea and latte perfumes have gone local, from Scarlett and Mykonos to a hojicha latte; SAFF should push Sonnet 116's tea story now, before it looks like a follower.",
+ "date": "2026-12-16",
+ "one_line": "2027 drink forecasts now rank hojicha, ube and creamy coconut above coffee; SAFF's next Cloud Mist should be a tea-shop dessert, not another latte.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -478,7 +478,7 @@
   {
    "id": "a15",
    "action": "Refillable 8 ml charm case",
-   "detail": "Brief a refillable 8 ml travel case that clips onto a bag like a charm; refill pumps for purse-size necks exist off the shelf, and beauty bag charms are a growing accessory. Lighter, refillable packs and 10 ml travel sprays are among Paris Packaging Week's 2027 finalists.",
+   "detail": "Brief a refillable 8 ml travel case that clips onto a bag like a charm; refill pumps for purse-size necks exist off the shelf, and beauty bag charms are a growing accessory. Lighter, refillable packs and 10 ml travel sprays are among Paris Packaging Week's 2027 finalists. Aptar's Nomad Refill already fills a 10 ml travel spray from the full bottle in under five seconds.",
    "type": "NPD",
    "horizon": "Later",
    "effort": "L",
@@ -613,8 +613,8 @@
   },
   {
    "id": "a20",
-   "action": "Melati edit for Harbolnas",
-   "detail": "Group the jasmine sambac Extraits on one listing banner and in a short video, opening with the two scents local press just named.",
+   "action": "Melati edit for year-end gifting",
+   "detail": "Harbolnas ends today; keep the jasmine sambac Extraits grouped on one banner and in a short video for Christmas and New Year gifting, opening with the two scents local press named.",
    "type": "Merchandising + Content",
    "horizon": "Now",
    "effort": "S",
@@ -629,7 +629,7 @@
     "t072",
     "t028"
    ],
-   "metric": "Listing views and add-to-cart for the four scents, 10–16 Dec vs the week before"
+   "metric": "Listing views and add-to-cart for the four scents, 17–31 Dec vs 10–16 Dec"
   },
   {
    "id": "a21",
@@ -1471,6 +1471,18 @@
    "source": "Premium Beauty News (10 Dec 2026)",
    "url": "https://www.premiumbeautynews.com/en/paris-packaging-week-unveils-the,28675",
    "confidence": "Editorial"
+  },
+  {
+   "item": "ADM 2027 flavour outlook (ube, hojicha, creamy coconut)",
+   "source": "Perfumer & Flavorist (30 Nov 2026)",
+   "url": "https://www.perfumerflavorist.com/flavor/beverage/news/22979111/adm-forecasts-2027-flavor-trends-ube-hojicha-amplified-citrus-and-creamy-comfort",
+   "confidence": "Industry news"
+  },
+  {
+   "item": "Aptar Nomad 10 ml refill",
+   "source": "MedEsthetics (18 May 2026)",
+   "url": "https://www.medestheticsmag.com/home/article/22965964/fragrance-in-flux-how-packaging-formats-and-experience-are-redefining-the-category",
+   "confidence": "Trade press"
   }
  ],
  "scent_worlds": [
@@ -1681,9 +1693,9 @@
      "url": "https://www.cosmeticsbusiness.com/scent-stacking-how-minis-and-discovery-sets-are"
     },
     {
-     "text": "Four design agencies expect 2026's clip-on, wearable beauty packs to carry into 2027, with bolder colour and rounder shapes.",
-     "source": "Cosmetics Business",
-     "url": "https://cosmeticsbusiness.com/cosmetics-business-top-5-packaging-trends-beauty-2027"
+     "text": "Aptar's Nomad Refill tops up a 10 ml travel spray from a full bottle in under five seconds.",
+     "source": "MedEsthetics",
+     "url": "https://www.medestheticsmag.com/home/article/22965964/fragrance-in-flux-how-packaging-formats-and-experience-are-redefining-the-category"
     },
     {
      "text": "Solid perfume searches rose 174.6% in 2025; Sol de Janeiro's alcohol-free balm sticks claim up to 10 hours.",

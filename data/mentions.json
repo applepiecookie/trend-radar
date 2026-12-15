@@ -4326,5 +4326,117 @@
   "date_approx": false,
   "source_name": "Parade via AOL",
   "url": "https://www.aol.com/articles/native-debuts-global-flavors-passport-184040206.html"
+ },
+ {
+  "id": "t056-adm-2027-ube-hojicha-20261130",
+  "trend_id": "t056",
+  "date": "2026-11-30",
+  "date_approx": false,
+  "source_name": "Perfumer & Flavorist",
+  "url": "https://www.perfumerflavorist.com/flavor/beverage/news/22979111/adm-forecasts-2027-flavor-trends-ube-hojicha-amplified-citrus-and-creamy-comfort"
+ },
+ {
+  "id": "t078-adm-creamy-coconut-20261130",
+  "trend_id": "t078",
+  "date": "2026-11-30",
+  "date_approx": false,
+  "source_name": "Perfumer & Flavorist",
+  "url": "https://www.perfumerflavorist.com/flavor/beverage/news/22979111/adm-forecasts-2027-flavor-trends-ube-hojicha-amplified-citrus-and-creamy-comfort"
+ },
+ {
+  "id": "t056-foodbev-senovia-2027-20260923",
+  "trend_id": "t056",
+  "date": "2026-09-23",
+  "date_approx": false,
+  "source_name": "FoodBev",
+  "url": "https://www.foodbev.com/news/from-yuzu-to-cr%C3%A8me-br%C3%BBl%C3%A9e-the-flavours-set-to-shape-2027"
+ },
+ {
+  "id": "t060-foodbev-yuzu-2027-20260923",
+  "trend_id": "t060",
+  "date": "2026-09-23",
+  "date_approx": false,
+  "source_name": "FoodBev",
+  "url": "https://www.foodbev.com/news/from-yuzu-to-cr%C3%A8me-br%C3%BBl%C3%A9e-the-flavours-set-to-shape-2027"
+ },
+ {
+  "id": "t060-nestle-zesty-2027-20261028",
+  "trend_id": "t060",
+  "date": "2026-10-28",
+  "date_approx": false,
+  "source_name": "Food Business News",
+  "url": "https://www.foodbusinessnews.net/articles/31255-nestle-usa-names-top-trends-for-2027"
+ },
+ {
+  "id": "t005-nestle-fruit-matcha-20261028",
+  "trend_id": "t005",
+  "date": "2026-10-28",
+  "date_approx": false,
+  "source_name": "Food Business News",
+  "url": "https://www.foodbusinessnews.net/articles/31255-nestle-usa-names-top-trends-for-2027"
+ },
+ {
+  "id": "t045-trendhunter-osmanthus19-20250806",
+  "trend_id": "t045",
+  "date": "2025-08-06",
+  "date_approx": false,
+  "source_name": "Trend Hunter",
+  "url": "https://www.trendhunter.com/trends/osmanthus19"
+ },
+ {
+  "id": "t045-fragrenza-osmanthus-rise-20250421",
+  "trend_id": "t045",
+  "date": "2025-04-21",
+  "date_approx": false,
+  "source_name": "Fragrenza",
+  "url": "https://www.fragrenza.com/blogs/the-dry-down/the-rise-of-osmanthus-perfumerys-most-beautiful-underrated-ingredient"
+ },
+ {
+  "id": "t031-idntimes-natal-oullu-palm-sugar-20261211",
+  "trend_id": "t031",
+  "date": "2026-12-11",
+  "date_approx": false,
+  "source_name": "IDN Times",
+  "url": "https://www.idntimes.com/men/grooming/rekomendasi-parfum-lokal-untuk-hadiah-natal-yang-berkesan-c1c2-01-xjx4f-cfpj7s"
+ },
+ {
+  "id": "t014-idntimes-natal-vanilla-gifts-20261211",
+  "trend_id": "t014",
+  "date": "2026-12-11",
+  "date_approx": false,
+  "source_name": "IDN Times",
+  "url": "https://www.idntimes.com/men/grooming/rekomendasi-parfum-lokal-untuk-hadiah-natal-yang-berkesan-c1c2-01-xjx4f-cfpj7s"
+ },
+ {
+  "id": "t006-haimi-skin-scent-2027-20261019",
+  "trend_id": "t006",
+  "date": "2026-10-19",
+  "date_approx": false,
+  "source_name": "HAIMI",
+  "url": "https://www.haimi.ch/en/blogs/news/parfumtrends-2027"
+ },
+ {
+  "id": "t051-medesthetics-nomad-10ml-20260518",
+  "trend_id": "t051",
+  "date": "2026-05-18",
+  "date_approx": false,
+  "source_name": "MedEsthetics",
+  "url": "https://www.medestheticsmag.com/home/article/22965964/fragrance-in-flux-how-packaging-formats-and-experience-are-redefining-the-category"
+ },
+ {
+  "id": "t025-packagingeurope-refill-ppwr-20260220",
+  "trend_id": "t025",
+  "date": "2026-02-20",
+  "date_approx": false,
+  "source_name": "Packaging Europe",
+  "url": "https://www.packagingeurope.com/refill-gains-ground-as-europes-2030-ppwr-targets-approach/"
+ },
+ {
+  "id": "t082-wineindustryadvisor-ppw-2027-20261210",
+  "trend_id": "t082",
+  "date": "2026-12-10",
+  "date_approx": false,
+  "source_name": "Wine Industry Advisor",
+  "url": "https://wineindustryadvisor.com/2026/12/10/paris-packaging-week-unveils-the-finalists-of-its-2027-innovation-awards/"
  }
 ]
