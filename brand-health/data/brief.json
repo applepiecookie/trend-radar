@@ -1,10 +1,10 @@
 {
- "date": "2026-12-15",
- "headline": "Quiet day: no new SAFF complaints; S.O.T.B appears in a Suara long-lasting extrait list today, while Omnia (Fragrantica 3.71, short wear) stays SAFF's weak spot.",
+ "date": "2026-12-16",
+ "headline": "Quiet day: no new SAFF complaints found; Omnia's short wear (Fragrantica 3.71) and loose caps remain the open risks, while SAFF still shows up in gift and long-lasting lists.",
  "kpis_note": "Awareness and NPS need a consumer survey; they are not measured from public web data.",
  "insights": [
   {
-   "text": "Female Daily today: only Alchemist was readable, 4.41 from 571 reviews (unchanged vs 14 Dec, −0.03 vs 8 Dec). Last reads: SAFF 4.32, Mykonos 4.27, HMNS 4.15, Onix 4.17.",
+   "text": "Female Daily today: only Alchemist was readable, 4.42 from 571 reviews (+0.01 vs 15 Dec, −0.02 vs 9 Dec) as Galleria moved from 4.4 to 4.5. Last reads: SAFF 4.32, Mykonos 4.27, HMNS 4.15, Onix 4.17.",
    "evidence": "ratings"
   },
   {
@@ -20,8 +20,8 @@
    "evidence": "m403"
   },
   {
-   "text": "Suara (15 Dec) lists S.O.T.B at Rp268k/35 ml with a claimed 6–12 h wear, beside HMNS Alpha Hyper Green at Rp525k/100 ml: SAFF is visible in year-end media.",
-   "evidence": "m415"
+   "text": "SAFF keeps appearing in media gift and long-lasting lists: Irai Leima in an IDN Times Christmas hamper list, S.O.T.B in Suara's extrait list (Rp268k/35 ml).",
+   "evidence": "m418"
   }
  ],
  "recommendations": [
@@ -47,10 +47,10 @@
   }
  ],
  "watch": [
-  "SAFF Female Daily score 4.32 vs Mykonos 4.27 and Alchemist 4.41",
+  "SAFF Female Daily score 4.32 vs Mykonos 4.27 and Alchemist 4.42",
   "Omnia: low Fragrantica score and short-wear reviews",
   "Packaging: loose caps, uneven sprayers, dented boxes",
   "Post-12.12 reviews: delivery delays and stock-outs (Cascavel)",
-  "Female Daily brand pages for SAFF, HMNS, Mykonos and Onix: not readable on 1–15 Dec"
+  "Female Daily brand pages for SAFF, HMNS, Mykonos and Onix: not readable on 1–16 Dec"
  ]
 }

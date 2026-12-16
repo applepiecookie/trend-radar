@@ -6284,5 +6284,50 @@
    "Scent character"
   ],
   "summary": "Mykonos Satin Blanc scores 4.2 with 94% recommending; reviewers like the clean scent but report 4–5 hours wear and scarce 100 ml stock."
+ },
+ {
+  "id": "m418",
+  "date": "2025-12-18",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "IDN Times",
+  "url": "https://www.idntimes.com/men/grooming/rekomendasi-parfum-lokal-untuk-hampers-natal-wanginya-fresh-c1c2-01-491ts-clvx5g",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Scent character"
+  ],
+  "summary": "IDN Times Christmas hamper list picks SAFF Irai Leima as a fairly long-lasting daily scent, alongside HMNS Alpha, Alchemist Out West and Onix Mexicola."
+ },
+ {
+  "id": "m419",
+  "date": "2025-04-04",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "TIMES Indonesia (Sabang)",
+  "url": "https://sabang.times.co.id/news/berita/HeNxwq8OY/5-Rekomendasi-Parfum-Lokal-Paling-Diburu",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Price & value"
+  ],
+  "summary": "Regional news roundup lists SAFF at Rp199–219k with a claimed 6–8 hours, next to Onix, HMNS and Mykonos."
+ },
+ {
+  "id": "m420",
+  "date": "2026-07-04",
+  "date_approx": false,
+  "brand": "Alchemist",
+  "source_name": "Female Daily",
+  "url": "https://reviews.femaledaily.com/products/fragrance/edp/alchemist-fragrance/galleria-eau-de-parfum",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Longevity"
+  ],
+  "summary": "Alchemist Galleria scores 4.5 from 61 reviews with 100% recommending; praise for the plum-honey floral, while some reviewers report only 3–5 hours."
  }
 ]
