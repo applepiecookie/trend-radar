@@ -4470,5 +4470,21 @@
   "date_approx": false,
   "source_name": "Databoks / Worldpanel",
   "url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6ae100d6933b9/pangsa-penjualan-skincare-hingga-kosmetik-di-perkotaan-indonesia-2026"
+ },
+ {
+  "id": "t057-womanandhome-neom-fir-candle-20261215",
+  "trend_id": "t057",
+  "date": "2026-12-15",
+  "date_approx": false,
+  "source_name": "Woman & Home",
+  "url": "https://www.womanandhome.com/beauty/new-beauty-launches-under-25-pound-december-2026/"
+ },
+ {
+  "id": "t067-ksl-scentedvents-aromalink-20261214",
+  "trend_id": "t067",
+  "date": "2026-12-14",
+  "date_approx": false,
+  "source_name": "KSL (sponsored)",
+  "url": "https://ksl.com/article/51651936/this-utah-company-brings-luxury-hotel-fragrance-home-through-your-existing-air-vents"
  }
 ]
