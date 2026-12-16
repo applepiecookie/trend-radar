@@ -4438,5 +4438,37 @@
   "date_approx": false,
   "source_name": "Wine Industry Advisor",
   "url": "https://wineindustryadvisor.com/2026/12/10/paris-packaging-week-unveils-the-finalists-of-its-2027-innovation-awards/"
+ },
+ {
+  "id": "t010-suara-local-extrait-sotb-20261215",
+  "trend_id": "t010",
+  "date": "2026-12-15",
+  "date_approx": false,
+  "source_name": "Suara",
+  "url": "https://www.suara.com/lifestyle/2026/12/15/114920/rekomendasi-extrait-de-parfum-lokal-ini-5-pilihan-yang-wanginya-nempel-seharian"
+ },
+ {
+  "id": "t028-wartaekonomi-aceh-patchouli-brand-20261215",
+  "trend_id": "t028",
+  "date": "2026-12-15",
+  "date_approx": false,
+  "source_name": "Warta Ekonomi",
+  "url": "https://wartaekonomi.co.id/read654943/tak-mau-cuma-ekspor-bahan-baku-kemenperin-dorong-umkm-aceh-produksi-parfum"
+ },
+ {
+  "id": "t016-wartaekonomi-saudi-perfume-demand-20261215",
+  "trend_id": "t016",
+  "date": "2026-12-15",
+  "date_approx": false,
+  "source_name": "Warta Ekonomi",
+  "url": "https://wartaekonomi.co.id/read654943/tak-mau-cuma-ekspor-bahan-baku-kemenperin-dorong-umkm-aceh-produksi-parfum"
+ },
+ {
+  "id": "t066-databoks-urban-bodycare-share-20261028",
+  "trend_id": "t066",
+  "date": "2026-10-28",
+  "date_approx": false,
+  "source_name": "Databoks / Worldpanel",
+  "url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6ae100d6933b9/pangsa-penjualan-skincare-hingga-kosmetik-di-perkotaan-indonesia-2026"
  }
 ]
