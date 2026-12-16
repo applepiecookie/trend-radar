@@ -965,5 +965,30 @@
    "8 ml & 2 ml sizes"
   ],
   "gap": "SAFF has no oil or roll-on format."
+ },
+ {
+  "id": "o35",
+  "segment": "Market & consumer",
+  "rank": 4,
+  "name": "8 ml Extrait Starter for TikTok Shop",
+  "timing": "Test next",
+  "format": "Single 8 ml Extrait + 2 ml sample of a second scent",
+  "price": "Entry price, close to mass Extrait shelf",
+  "notes": [
+   "best-selling Extrait",
+   "second scent as 2 ml"
+  ],
+  "packaging": "Slim sleeve with a scent-world QR and longevity claim",
+  "target": "Gen Z first-time buyers on TikTok Shop and Shopee",
+  "why": "Mass brands now sell Extrait far below SAFF's price and Gen Z shops mainly via Shopee and TikTok Shop. A low-ticket 8 ml starter lets them try SAFF's quality without a full-size price.",
+  "trend_ids": [
+   "t010",
+   "t020",
+   "t015"
+  ],
+  "builds_on": [
+   "8 ml & 2 ml sizes"
+  ],
+  "gap": "No entry-price product built for live and short-video selling"
  }
 ]

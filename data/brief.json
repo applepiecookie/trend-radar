@@ -1,6 +1,6 @@
 {
- "date": "2026-12-16",
- "one_line": "2027 drink forecasts now rank hojicha, ube and creamy coconut above coffee; SAFF's next Cloud Mist should be a tea-shop dessert, not another latte.",
+ "date": "2026-12-17",
+ "one_line": "Milky 'lactic' scents are now a named perfume category abroad; SAFF already owns one in Sonnet 116, so put it in front of shoppers before BTS week.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -555,7 +555,7 @@
   {
    "id": "a17",
    "action": "'Drinks you can wear' content",
-   "detail": "Show Sonnet 116 as green milk tea with rice and Annabel Lee as iced lychee tea, next to the drinks people already buy. Local press already lists Sonnet 116 among tea perfumes, and a local hojicha latte perfume just launched, so move first.",
+   "detail": "Show Sonnet 116 as green milk tea with rice and Annabel Lee as iced lychee tea, next to the drinks people already buy. Milky scents now have their own trade roundups and a local hojicha latte perfume just launched, so move first.",
    "type": "Content",
    "horizon": "Now",
    "effort": "S",
@@ -651,13 +651,6 @@
   }
  ],
  "moments": [
-  {
-   "date": "2026-12-10",
-   "label": "Harbolnas 2026 (10–16 Dec, 12.12 peak)",
-   "relevance": "Biggest year-end sale week; official target Rp40T (vs Rp36.4T in 2025), with six of seven days set aside for local products. Lead with bundles and proof, not deeper discounts.",
-   "action_id": "a1",
-   "end": "2026-12-16"
-  },
   {
    "date": "2026-12-25",
    "label": "Christmas",
@@ -784,7 +777,6 @@
   "Osmanthus and tea launches by local brands.",
   "Coffee perfumes moving from Korea into Southeast Asia.",
   "Alcohol-free and water-based fragrance launches.",
-  "Q3 2026 Shopee perfume share data from Compas.",
   "Solid perfume or balm launches by local brands.",
   "More local pandan or Asian-dessert scents after Mykonos' pandan sticky rice.",
   "Incense, palo santo and other 'calm evening' home scents from Indonesian brands.",
@@ -808,7 +800,9 @@
   "One scent sold as perfume, candle, diffuser and hand cream (PAÑPURI in Japan) and whether local brands copy the full-world launch.",
   "Paris Packaging Week winners on 2 Feb 2027: lighter glass, refills and 10 ml travel sprays.",
   "Matcha and chamomile-tea Extraits from Southeast Asian indie brands (Philippines, Dec 2026).",
-  "Coconut scents from local brands, and whether kelapa muda shows up in Indonesian launches."
+  "Coconut scents from local brands, and whether kelapa muda shows up in Indonesian launches.",
+  "Refill pouches for body and hand care (Aesop, Nov 2026) and whether local brands follow.",
+  "Floral drinks (rose, jasmine, elderflower) spreading in 2027 beverage launches, a cue for melati and tea mists."
  ],
  "coverage": "Open web only: news, retail listings, review sites and published data. X, TikTok, Instagram and Shopee are not read directly, so social buzz is under-represented. Product facts come from SAFF's own product list (names and notes only).",
  "sources": [
@@ -1483,6 +1477,18 @@
    "source": "MedEsthetics (18 May 2026)",
    "url": "https://www.medestheticsmag.com/home/article/22965964/fragrance-in-flux-how-packaging-formats-and-experience-are-redefining-the-category",
    "confidence": "Trade press"
+  },
+  {
+   "item": "Milky / lactic perfume picks",
+   "source": "Cosmetics Business (20 Nov 2026)",
+   "url": "https://cosmeticsbusiness.com/cb-picks-8-lactic-scents-milky-fragrance",
+   "confidence": "Trade press"
+  },
+  {
+   "item": "Aesop refill pouch, 66% less plastic",
+   "source": "Hypebeast (Nov 2026)",
+   "url": "https://hypebeast.com/2026/11/aesop-refills-announcement-info",
+   "confidence": "Trade press"
   }
  ],
  "scent_worlds": [
@@ -1582,9 +1588,9 @@
      "url": "https://www.foodnavigator.com/Article/2026/12/03/5-asian-flavours-inspiring-beverage-innovation/"
     },
     {
-     "text": "A local gourmand list pairs The Body Tale's Hojicha Latte with SAFF's CHNO (vanilla, coffee).",
-     "source": "IDN Times",
-     "url": "https://www.idntimes.com/men/grooming/rekomendasi-parfum-lokal-aroma-gourmand-yang-manis-dan-memikat-c1c2-01-491ts-md7cx4"
+     "text": "Milky 'lactic' perfumes now get their own trade roundups, e.g. Orebella Cashmere Milk and The Nue Co. Moon Rice.",
+     "source": "Cosmetics Business",
+     "url": "https://cosmeticsbusiness.com/cb-picks-8-lactic-scents-milky-fragrance"
     }
    ],
    "saff_has": [
@@ -1693,9 +1699,9 @@
      "url": "https://www.cosmeticsbusiness.com/scent-stacking-how-minis-and-discovery-sets-are"
     },
     {
-     "text": "Aptar's Nomad Refill tops up a 10 ml travel spray from a full bottle in under five seconds.",
-     "source": "MedEsthetics",
-     "url": "https://www.medestheticsmag.com/home/article/22965964/fragrance-in-flux-how-packaging-formats-and-experience-are-redefining-the-category"
+     "text": "Aesop's new refill pouch uses 66% less plastic than the 500 ml bottle it refills.",
+     "source": "Hypebeast",
+     "url": "https://hypebeast.com/2026/11/aesop-refills-announcement-info"
     },
     {
      "text": "Solid perfume searches rose 174.6% in 2025; Sol de Janeiro's alcohol-free balm sticks claim up to 10 hours.",

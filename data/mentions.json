@@ -4486,5 +4486,53 @@
   "date_approx": false,
   "source_name": "KSL (sponsored)",
   "url": "https://ksl.com/article/51651936/this-utah-company-brings-luxury-hotel-fragrance-home-through-your-existing-air-vents"
+ },
+ {
+  "id": "t030-cosmeticsbusiness-lactic-20261217",
+  "trend_id": "t030",
+  "date": "2026-11-20",
+  "date_approx": false,
+  "source_name": "Cosmetics Business",
+  "url": "https://cosmeticsbusiness.com/cb-picks-8-lactic-scents-milky-fragrance"
+ },
+ {
+  "id": "t003-innova-beverage-2027-20261217",
+  "trend_id": "t003",
+  "date": "2026-12-11",
+  "date_approx": false,
+  "source_name": "Innova Market Insights",
+  "url": "https://www.innovamarketinsights.com/trends/global-beverage-trends-2027/"
+ },
+ {
+  "id": "t072-innova-florals-drinks-20261217",
+  "trend_id": "t072",
+  "date": "2026-12-11",
+  "date_approx": false,
+  "source_name": "Innova Market Insights",
+  "url": "https://www.innovamarketinsights.com/trends/global-beverage-trends-2027/"
+ },
+ {
+  "id": "t026-packaginginsights-aesop-20261217",
+  "trend_id": "t026",
+  "date": "2026-09-03",
+  "date_approx": false,
+  "source_name": "Packaging Insights",
+  "url": "https://www.packaginginsights.com/news/aesop-fragrance-bottle-redesign.html"
+ },
+ {
+  "id": "t025-hypebeast-aesop-refills-20261217",
+  "trend_id": "t025",
+  "date": "2026-11-15",
+  "date_approx": true,
+  "source_name": "Hypebeast",
+  "url": "https://hypebeast.com/2026/11/aesop-refills-announcement-info"
+ },
+ {
+  "id": "t007-gulfnews-new-perfumes-20261217",
+  "trend_id": "t007",
+  "date": "2026-10-15",
+  "date_approx": false,
+  "source_name": "Gulf News (The Kurator)",
+  "url": "https://gulfnews.com/the-kurator/style/best-new-perfumes-of-2026-8-fragrances-making-a-splash-this-season-1.500711244"
  }
 ]
