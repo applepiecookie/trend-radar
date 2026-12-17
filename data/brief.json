@@ -708,6 +708,12 @@
    "action_id": "a4"
   },
   {
+   "date": "2027-04-10",
+   "label": "NCT WISH at ICE BSD and M2M in Jakarta",
+   "relevance": "K-pop fan night after Lebaran; concert-kit and longevity angle.",
+   "action_id": "a1"
+  },
+  {
    "date": "2027-05-08",
    "end": "2027-05-09",
    "label": "IU at JIS (8–9 May)",
@@ -1489,6 +1495,12 @@
    "source": "Hypebeast (Nov 2026)",
    "url": "https://hypebeast.com/2026/11/aesop-refills-announcement-info",
    "confidence": "Trade press"
+  },
+  {
+   "item": "2027 concert calendar (Jan–May)",
+   "source": "Fortune IDN (14 Dec 2026)",
+   "url": "https://www.fortuneidn.com/business/daftar-konser-di-indonesia-2027-bigbang-hingga-maroon-5-d7w02-00-fykp7-59nm85",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
