@@ -1,6 +1,6 @@
 {
- "date": "2026-12-17",
- "one_line": "Milky 'lactic' scents are now a named perfume category abroad; SAFF already owns one in Sonnet 116, so put it in front of shoppers before BTS week.",
+ "date": "2026-12-18",
+ "one_line": "BTS plays GBK in eight days: get the 8 ml concert kit and time-stamped longevity proof live on Shopee and TikTok Shop this week.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -123,10 +123,11 @@
     },
     {
      "title": "Saffron stays a hero note",
-     "text": "Saffron is a key 2026 note and the signature of the SAFF scent itself, which also exists as a Deo Potion.",
+     "text": "Saffron is a key 2026 note and this season's US gifting picks pair it with pomegranate and berries. It is the signature of the SAFF scent, also a Deo Potion; Ostara adds raspberry.",
      "products": [
       "SAFF",
-      "Into SAFF's Shadow Deo"
+      "Into SAFF's Shadow Deo",
+      "Ostara"
      ]
     },
     {
@@ -311,7 +312,8 @@
     "SAFF"
    ],
    "trend_ids": [
-    "t044"
+    "t044",
+    "t081"
    ],
    "metric": "Kit sell-through by 31 Dec; UGC posts using the wear-test format"
   },
@@ -808,7 +810,8 @@
   "Matcha and chamomile-tea Extraits from Southeast Asian indie brands (Philippines, Dec 2026).",
   "Coconut scents from local brands, and whether kelapa muda shows up in Indonesian launches.",
   "Refill pouches for body and hand care (Aesop, Nov 2026) and whether local brands follow.",
-  "Floral drinks (rose, jasmine, elderflower) spreading in 2027 beverage launches, a cue for melati and tea mists."
+  "Floral drinks (rose, jasmine, elderflower) spreading in 2027 beverage launches, a cue for melati and tea mists.",
+  "Berry, pomegranate and saffron notes in local year-end and Ramadan launches."
  ],
  "coverage": "Open web only: news, retail listings, review sites and published data. X, TikTok, Instagram and Shopee are not read directly, so social buzz is under-represented. Product facts come from SAFF's own product list (names and notes only).",
  "sources": [
@@ -1501,6 +1504,12 @@
    "source": "Fortune IDN (14 Dec 2026)",
    "url": "https://www.fortuneidn.com/business/daftar-konser-di-indonesia-2027-bigbang-hingga-maroon-5-d7w02-00-fykp7-59nm85",
    "confidence": "Editorial"
+  },
+  {
+   "item": "Holiday gifting notes: berries, creams, saffron",
+   "source": "Fragrance Foundation via GlobeNewswire (17 Dec 2026)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423840/0/en/fragrance-foundation-experts-share-the-season-s-most-giftable-scents-on-yourupdatetv.html",
+   "confidence": "Press release"
   }
  ],
  "scent_worlds": [
@@ -1582,7 +1591,7 @@
  "segments": [
   {
    "name": "Fragrance",
-   "message": "Tea and latte scents have gone local: Scarlett, Mykonos and a hojicha latte from The Body Tale are already on shelf. SAFF's edge is Sonnet 116, already named among local tea picks; osmanthus, coconut and pandan are still open.",
+   "message": "Tea and latte scents have gone local, where Sonnet 116 is SAFF's edge; osmanthus, coconut and pandan are still open. Berries and saffron lead this season's gifting picks, and Ostara and SAFF already carry them.",
    "happening": [
     {
      "text": "Chagee's floral milk teas (osmanthus oolong, jasmine, gardenia) became a Jakarta habit after its 2025 opening at PIK Avenue.",
@@ -1600,9 +1609,9 @@
      "url": "https://www.foodnavigator.com/Article/2026/12/03/5-asian-flavours-inspiring-beverage-innovation/"
     },
     {
-     "text": "Milky 'lactic' perfumes now get their own trade roundups, e.g. Orebella Cashmere Milk and The Nue Co. Moon Rice.",
-     "source": "Cosmetics Business",
-     "url": "https://cosmeticsbusiness.com/cb-picks-8-lactic-scents-milky-fragrance"
+     "text": "Fragrance Foundation holiday picks lean on berries and creams, e.g. a pomegranate-saffron musk; most are under $200.",
+     "source": "Fragrance Foundation via GlobeNewswire",
+     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423840/0/en/fragrance-foundation-experts-share-the-season-s-most-giftable-scents-on-yourupdatetv.html"
     }
    ],
    "saff_has": [
