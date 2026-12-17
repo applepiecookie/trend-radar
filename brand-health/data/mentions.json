@@ -6329,5 +6329,143 @@
    "Longevity"
   ],
   "summary": "Alchemist Galleria scores 4.5 from 61 reviews with 100% recommending; praise for the plum-honey floral, while some reviewers report only 3–5 hours."
+ },
+ {
+  "id": "m421",
+  "date": "2022-11-18",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Lemon8",
+  "url": "https://www.lemon8-app.com/darleneverica/7167273053074768386?region=id",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Texture & oiliness",
+   "Price & value"
+  ],
+  "summary": "User review of the 540 variant (about Rp189k) reports 6+ hours on skin and a premium bottle, but notes a slightly oily feel."
+ },
+ {
+  "id": "m422",
+  "date": "2025-06-01",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Lemon8",
+  "url": "https://www.lemon8-app.com/experience/dupes-parfum-saff-co?region=id",
+  "type": "Forum & social",
+  "sentiment": "Neutral",
+  "themes": [
+   "Price & value",
+   "Packaging & bottle",
+   "Texture & oiliness"
+  ],
+  "summary": "Lemon8 overview frames Ostara, Loui, Cascavel and S.O.T.B as affordable dupes, but mentions peeling bottle print and oily liquid."
+ },
+ {
+  "id": "m423",
+  "date": "2026-05-20",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Lazada blog",
+  "url": "https://www.lazada.co.id/blog/long-lasting-daily-perfume-saff-n-co/",
+  "type": "Retail content",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Price & value",
+   "Authenticity & fakes"
+  ],
+  "summary": "Lazada buying guide maps SAFF scent families to wear time and price bands, and tells shoppers to check batch codes and buy from official sellers."
+ },
+ {
+  "id": "m424",
+  "date": "2026-12-16",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "mybest Indonesia",
+  "url": "https://id.my-best.com/139757",
+  "type": "Review site",
+  "sentiment": "Neutral",
+  "themes": [
+   "Ratings & reviews",
+   "Range & sizes"
+  ],
+  "summary": "Sales-based 2026 ranking lists Ostara 7th among local perfumes, Coco 7th for men and Postojna 8th in men's perfume."
+ },
+ {
+  "id": "m425",
+  "date": "2026-07-28",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Suara.com",
+  "url": "https://www.suara.com/lifestyle/2026/07/28/202500/9-rekomendasi-parfum-yang-cocok-untuk-zodiak-taurus-hmns-hingga-mykonos",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Longevity"
+  ],
+  "summary": "Zodiac-themed list recommends SAFF CHNO, Las Pozas and Xocolatl alongside HMNS and Mykonos picks, stressing longevity."
+ },
+ {
+  "id": "m426",
+  "date": "2026-12-01",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "ResearchGate",
+  "url": "https://www.researchgate.net/publication/412258944_Pengaruh_Autentisitas_dan_Transparansi_Influencer_terhadap_Kepercayaan_dan_Keputusan_Pembelian_Konsumen_Produk_Parfum_SAFF_Co",
+  "type": "Research",
+  "sentiment": "Neutral",
+  "themes": [
+   "Brand reputation"
+  ],
+  "summary": "Academic paper studies how influencer authenticity and transparency affect consumer trust and purchase of SAFF perfume (title only; full text not readable)."
+ },
+ {
+  "id": "m427",
+  "date": "2026-01-09",
+  "date_approx": false,
+  "brand": "Mykonos",
+  "source_name": "Female Daily",
+  "url": "https://reviews.femaledaily.com/products/fragrance/edp/mykonos/slow-living-edp?cat_id=0&page=1",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Scent character"
+  ],
+  "summary": "Slow Living scores 4.7 from 12 users (91% recommend), with fresh citrus-musk scent and 4–8 hours of wear reported."
+ },
+ {
+  "id": "m428",
+  "date": "2024-07-12",
+  "date_approx": true,
+  "brand": "Mykonos",
+  "source_name": "Lemon8",
+  "url": "https://www.lemon8-app.com/@ellahudiani/7390746762828349953?region=id",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Price & value",
+   "Packaging & bottle"
+  ],
+  "summary": "User compares Mykonos Moroccan Vanilla (5–6 h, Rp99k for 15 ml) with HMNS Orgasm (6–8 h) and praises sturdy caps."
+ },
+ {
+  "id": "m429",
+  "date": "2023-04-13",
+  "date_approx": true,
+  "brand": "Mykonos",
+  "source_name": "Lemon8",
+  "url": "https://www.lemon8-app.com/novaliaprs/7221359978043458049?region=id",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Scent character"
+  ],
+  "summary": "User review of Mykonos gourmand scents says Coconut Dreams lasts 6–8 hours and the sweet scents are soft."
  }
 ]
