@@ -1,23 +1,23 @@
 {
- "date": "2026-12-17",
- "headline": "No new SAFF complaints today; Female Daily brand pages were not readable, so the last scores stand (SAFF 4.32). Dupe framing and oily texture keep recurring in user posts about SAFF.",
+ "date": "2026-12-18",
+ "headline": "Only Alchemist's Female Daily page was readable today (4.43, up 0.01; Galleria up to 4.6); SAFF stays at its last read of 4.32. No new SAFF complaints found, and Omnia now appears as discontinued on Fragrantica.",
  "kpis_note": "Awareness and NPS need a consumer survey; they are not measured from public web data.",
  "insights": [
   {
-   "text": "No fresh Female Daily read today for any brand (only a stale cached copy was served). Last reads: Alchemist 4.42 (16 Dec), SAFF 4.32, Mykonos 4.27, Onix 4.17, HMNS 4.15.",
+   "text": "Alchemist rose to 4.43 on Female Daily (from 4.42 on 16 Dec; 4.41 a week ago) as Galleria went from 4.5 to 4.6. Other brands had no fresh read; last reads: SAFF 4.32, Mykonos 4.27, Onix 4.17, HMNS 4.15.",
    "evidence": "ratings"
   },
   {
-   "text": "Omnia is SAFF's lowest-rated scent on Fragrantica (3.71 from 24 votes), with one review reporting under an hour of wear.",
-   "evidence": "m409"
+   "text": "Fragrantica lists 22 SAFF scents and marks Omnia and CHNO as discontinued; Omnia is also SAFF's lowest Fragrantica score (3.71).",
+   "evidence": "m431"
   },
   {
-   "text": "User posts keep calling SAFF scents 'dupes' of luxury perfumes (Cascavel, Ostara, S.O.T.B) and mention oily texture and peeling bottle print.",
+   "text": "A gift list ranks S.O.T.B 2nd among local perfumes for mature women, between HMNS Orgasm (1st) and Alchemist Pink Laundry (5th), at Rp200–300k.",
+   "evidence": "m430"
+  },
+  {
+   "text": "User posts keep calling SAFF scents 'dupes' of luxury perfumes and mention oily texture and peeling bottle print.",
    "evidence": "m422"
-  },
-  {
-   "text": "A Lemon8 review of the 540 variant reports 6+ hours of wear at about Rp189k but flags an oily feel on skin.",
-   "evidence": "m421"
   },
   {
    "text": "SAFF stays visible in sales-based rankings: Ostara 7th among local perfumes and Postojna 8th in men's perfume on mybest.",
@@ -34,7 +34,7 @@
    "horizon": "Now"
   },
   {
-   "text": "Check cap fit, sprayer evenness, print durability and longevity on Omnia and Ostara; consider clearer 'light scent' labelling for Omnia.",
+   "text": "Confirm Omnia's status publicly (discontinued or not) and point fans to a similar scent; check cap fit, sprayer and print durability on Ostara.",
    "horizon": "Next"
   },
   {
@@ -47,10 +47,10 @@
   }
  ],
  "watch": [
-  "SAFF Female Daily score 4.32 vs Mykonos 4.27 and Alchemist 4.42",
-  "Omnia: low Fragrantica score and short-wear reviews",
+  "SAFF Female Daily score 4.32 vs Alchemist 4.43 (gap widening)",
+  "Omnia: discontinued label on Fragrantica, low score and short-wear reviews",
   "Packaging: loose caps, uneven sprayers, peeling print, dented boxes",
   "Texture: oily-feel comments on 540 and S.O.T.B",
-  "Female Daily brand pages: no fresh read on 17 Dec"
+  "Female Daily pages for SAFF, HMNS, Mykonos, Onix: no fresh read since late Nov"
  ]
 }

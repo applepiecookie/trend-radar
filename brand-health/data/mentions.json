@@ -6467,5 +6467,35 @@
    "Scent character"
   ],
   "summary": "User review of Mykonos gourmand scents says Coconut Dreams lasts 6–8 hours and the sweet scents are soft."
+ },
+ {
+  "id": "m430",
+  "date": "2025-12-19",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Suara.com",
+  "url": "https://www.suara.com/lifestyle/2025/12/19/204438/5-parfum-lokal-terbaik-wanita-usia-50-tahun-wangi-elegan-kado-spesial-hari-ibu?page=all",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Price & value"
+  ],
+  "summary": "Mother's Day gift list ranks S.O.T.B 2nd (after HMNS Orgasm, ahead of Alchemist Pink Laundry) as a fresh, non-mainstream citrus at Rp200–300k."
+ },
+ {
+  "id": "m431",
+  "date": "2026-10-14",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Fragrantica",
+  "url": "https://www.fragrantica.com/designers/Saff-Co.html",
+  "type": "Review site",
+  "sentiment": "Neutral",
+  "themes": [
+   "Range & sizes",
+   "Availability"
+  ],
+  "summary": "Fragrantica lists 22 SAFF & Co. scents (2020–2026) and marks Omnia and CHNO as discontinued; S.O.T.B has the most entries."
  }
 ]
