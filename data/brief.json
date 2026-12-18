@@ -1,6 +1,6 @@
 {
- "date": "2026-12-18",
- "one_line": "BTS plays GBK in eight days: get the 8 ml concert kit and time-stamped longevity proof live on Shopee and TikTok Shop this week.",
+ "date": "2026-12-19",
+ "one_line": "BTS plays GBK in a week: push the 8 ml concert kit now, and lead holiday gifting with tea and fresh scents as sweet gourmands start to tire.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -1510,6 +1510,24 @@
    "source": "Fragrance Foundation via GlobeNewswire (17 Dec 2026)",
    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423840/0/en/fragrance-foundation-experts-share-the-season-s-most-giftable-scents-on-yourupdatetv.html",
    "confidence": "Press release"
+  },
+  {
+   "item": "2027 perfume trends: gourmand fatigue, green, salty, skin scents",
+   "source": "W Magazine (16 Dec 2026)",
+   "url": "https://www.wmagazine.com/beauty/fragrance-trends-2027-perfume",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "dsm-firmenich Aqua Splash 2027 fragrance collection",
+   "source": "SpecialChem (15 Dec 2026)",
+   "url": "https://www.specialchem.com/cosmetics/news/dsm-firmenich-unveils-fragrance-collection-inspired-by-pantone-color-of-the-year-2027",
+   "confidence": "Trade press"
+  },
+  {
+   "item": "2027 flavour forecasts: black garlic, matcha, pandan, yuzu, calamansi",
+   "source": "Food Business News (16 Dec 2026)",
+   "url": "https://www.foodbusinessnews.net/articles/31510-flavor-trends-poised-to-define-2027",
+   "confidence": "Trade press"
   }
  ],
  "scent_worlds": [
@@ -1591,7 +1609,7 @@
  "segments": [
   {
    "name": "Fragrance",
-   "message": "Tea and latte scents have gone local, where Sonnet 116 is SAFF's edge; osmanthus, coconut and pandan are still open. Berries and saffron lead this season's gifting picks, and Ostara and SAFF already carry them.",
+   "message": "Tea and latte scents have gone local, where Sonnet 116 is SAFF's edge; osmanthus, coconut and pandan are still open. Sweet gourmands are tiring, so the next twist is tea, green or lightly salty, not sweeter.",
    "happening": [
     {
      "text": "Chagee's floral milk teas (osmanthus oolong, jasmine, gardenia) became a Jakarta habit after its 2025 opening at PIK Avenue.",
@@ -1609,9 +1627,9 @@
      "url": "https://www.foodnavigator.com/Article/2026/12/03/5-asian-flavours-inspiring-beverage-innovation/"
     },
     {
-     "text": "Fragrance Foundation holiday picks lean on berries and creams, e.g. a pomegranate-saffron musk; most are under $200.",
-     "source": "Fragrance Foundation via GlobeNewswire",
-     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423840/0/en/fragrance-foundation-experts-share-the-season-s-most-giftable-scents-on-yourupdatetv.html"
+     "text": "Six of Luckyscent's ten 2026 bestsellers were gourmands, yet experts tip green, salty and skin scents for 2027.",
+     "source": "W Magazine",
+     "url": "https://www.wmagazine.com/beauty/fragrance-trends-2027-perfume"
     }
    ],
    "saff_has": [
@@ -1712,7 +1730,7 @@
   },
   {
    "name": "Packaging & format",
-   "message": "Small sizes are now the growth engine and new formats are joining them: bag charms, solids and now prestige perfume oils. Recruit with SAFF's 8 ml sets now, then test an alcohol-free stick or roll-on.",
+   "message": "Small sizes are now the growth engine and new formats are joining them: bag charms, solids, oils and water-based sprays. Recruit with SAFF's 8 ml sets now, then test an alcohol-free stick or roll-on.",
    "happening": [
     {
      "text": "Spate ranks mini perfume as 2026's top beauty trend (+78.4%); minis are 38% of US prestige fragrance sales.",
@@ -1720,9 +1738,9 @@
      "url": "https://www.cosmeticsbusiness.com/scent-stacking-how-minis-and-discovery-sets-are"
     },
     {
-     "text": "Aesop's new refill pouch uses 66% less plastic than the 500 ml bottle it refills.",
-     "source": "Hypebeast",
-     "url": "https://hypebeast.com/2026/11/aesop-refills-announcement-info"
+     "text": "dsm-firmenich built a 2027 Aqua Splash range in six formats, incl. an EDP, a water-based reed diffuser and body wash.",
+     "source": "SpecialChem",
+     "url": "https://www.specialchem.com/cosmetics/news/dsm-firmenich-unveils-fragrance-collection-inspired-by-pantone-color-of-the-year-2027"
     },
     {
      "text": "Solid perfume searches rose 174.6% in 2025; Sol de Janeiro's alcohol-free balm sticks claim up to 10 hours.",

@@ -2309,7 +2309,7 @@
   "source_type": "News & industry",
   "source_name": "The Dieline",
   "url": "https://thedieline.com/pantone-color-of-the-year-2027-aqua-splash-packaging/",
-  "strength": "Medium",
+  "strength": "Strong",
   "status": "Ongoing",
   "stage": "Upstream",
   "local_fit": 2,
@@ -2317,7 +2317,8 @@
    "aquatic",
    "fresh",
    "colour of the year",
-   "sea salt"
+   "sea salt",
+   "cypress"
   ],
   "saff": {
    "status": "Partial",
@@ -2612,6 +2613,37 @@
     "8 ml & 2 ml sizes"
    ],
    "note": "No known accessibility issue; worth a check as packs and sets are added."
+  }
+ },
+ {
+  "id": "t084",
+  "found": "2026-12-19",
+  "published": "2026-12",
+  "segment": "Fragrance",
+  "category": "Scent & notes",
+  "trend": "Salty, savoury twists on gourmands",
+  "summary": "Perfumers tip 'salty gourmand' notes and skin scents for 2027 as sweet gourmands tire. Food forecasts point the same way: black garlic is MorganMyers' 2027 flavour and tangy, zesty profiles are rising.",
+  "angle": "A less-sweet, savoury edge lets SAFF stay in gourmands without adding more sugar to the range.",
+  "idea": "Brief a light sea-salt and toasted-rice twist on Sonnet 116's rice and milk accord as a small less-sweet test.",
+  "source_type": "News & industry",
+  "source_name": "W Magazine",
+  "url": "https://www.wmagazine.com/beauty/fragrance-trends-2027-perfume",
+  "strength": "Early",
+  "status": "New",
+  "stage": "Upstream",
+  "local_fit": 2,
+  "keywords": [
+   "sea salt",
+   "gourmand",
+   "rice",
+   "skin scent"
+  ],
+  "saff": {
+   "status": "Watch",
+   "products": [
+    "Sonnet 116"
+   ],
+   "note": "Sonnet 116's rice and milk accord is the closest base; no salty gourmand in the range yet."
   }
  }
 ]
