@@ -6497,5 +6497,81 @@
    "Availability"
   ],
   "summary": "Fragrantica lists 22 SAFF & Co. scents (2020–2026) and marks Omnia and CHNO as discontinued; S.O.T.B has the most entries."
+ },
+ {
+  "id": "m432",
+  "date": "2025-11-06",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Female Daily Editorial",
+  "url": "https://editorial.femaledaily.com/blog/2025/11/06/saffco-hadirkan-kie-raha-dan-rae-nira-koleksi-parfum-yang-rayakan-aroma-indonesia",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "New launch",
+   "Scent character"
+  ],
+  "summary": "Female Daily covered the launch of Kie Raha and Rae Nira, two 35 ml cajuput-based scents by guest perfumers, sold via saffnco.com and official marketplaces."
+ },
+ {
+  "id": "m433",
+  "date": "2026-07-01",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Suara.com",
+  "url": "https://www.suara.com/lifestyle/2026/07/01/163349/10-parfum-lokal-terlaris-di-shopee-sepanjang-2026-wangi-tahan-lama",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Brand reputation",
+   "Availability"
+  ],
+  "summary": "Citing Compas Shopee sales data for 2026, the article ranks SAFF 5th among local perfume brands, behind Mykonos (1st) and HMNS (4th)."
+ },
+ {
+  "id": "m434",
+  "date": "2024-12-13",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Popmama",
+  "url": "https://www.popmama.com/life/fashion-and-beauty/rekomendasi-parfum-lokal-untuk-hadiah-natal-2024-holiday-vibes-00-6wd2h-pf3yvm",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Price & value"
+  ],
+  "summary": "A Christmas gift list includes SAFF Loui (Rp249k) for its floral-green blend, alongside HMNS The Perfection (Rp398k)."
+ },
+ {
+  "id": "m435",
+  "date": "2026-02-25",
+  "date_approx": true,
+  "brand": "Mykonos",
+  "source_name": "Lemon8",
+  "url": "https://www.lemon8-app.com/@gitzka26_/7610768684491620884?region=id",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Scent character",
+   "Packaging & bottle"
+  ],
+  "summary": "A user calls Mykonos Royal Ispahan a top local perfume of 2026, citing about 5–7 hours on skin and pretty, travel-friendly packaging."
+ },
+ {
+  "id": "m436",
+  "date": "2024-10-20",
+  "date_approx": false,
+  "brand": "Alchemist",
+  "source_name": "Lemon8",
+  "url": "https://www.lemon8-app.com/@makananreview/7427754438099485201?region=id",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Scent character"
+  ],
+  "summary": "A one-year user review of Alchemist Pink Laundry praises its clean powdery-rose scent and reports about 4–6 hours on skin, less on clothes."
  }
 ]

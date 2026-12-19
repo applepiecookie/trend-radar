@@ -1,27 +1,27 @@
 {
- "date": "2026-12-18",
- "headline": "Only Alchemist's Female Daily page was readable today (4.43, up 0.01; Galleria up to 4.6); SAFF stays at its last read of 4.32. No new SAFF complaints found, and Omnia now appears as discontinued on Fragrantica.",
+ "date": "2026-12-19",
+ "headline": "Ratings are flat: Alchemist holds 4.43 on Female Daily (4.41 a week ago) while SAFF's last read stays 4.32. A Shopee sales ranking puts SAFF 5th among local brands, behind Mykonos and HMNS.",
  "kpis_note": "Awareness and NPS need a consumer survey; they are not measured from public web data.",
  "insights": [
   {
-   "text": "Alchemist rose to 4.43 on Female Daily (from 4.42 on 16 Dec; 4.41 a week ago) as Galleria went from 4.5 to 4.6. Other brands had no fresh read; last reads: SAFF 4.32, Mykonos 4.27, Onix 4.17, HMNS 4.15.",
+   "text": "Alchemist is unchanged at 4.43 on Female Daily (4.41 on 12 Dec, +0.02 in a week). Other brands had no fresh read; last reads: SAFF 4.32, Mykonos 4.27, Onix 4.17, HMNS 4.15.",
    "evidence": "ratings"
+  },
+  {
+   "text": "A 2026 Shopee sales ranking (Compas data) puts SAFF 5th among local perfume brands; Mykonos is 1st and HMNS 4th.",
+   "evidence": "m433"
   },
   {
    "text": "Fragrantica lists 22 SAFF scents and marks Omnia and CHNO as discontinued; Omnia is also SAFF's lowest Fragrantica score (3.71).",
    "evidence": "m431"
   },
   {
-   "text": "A gift list ranks S.O.T.B 2nd among local perfumes for mature women, between HMNS Orgasm (1st) and Alchemist Pink Laundry (5th), at Rp200–300k.",
-   "evidence": "m430"
+   "text": "Competitor posts praise wear time and packaging: Mykonos Royal Ispahan ~5–7 hours with travel-friendly bottle; Alchemist Pink Laundry ~4–6 hours.",
+   "evidence": "m435"
   },
   {
    "text": "User posts keep calling SAFF scents 'dupes' of luxury perfumes and mention oily texture and peeling bottle print.",
    "evidence": "m422"
-  },
-  {
-   "text": "SAFF stays visible in sales-based rankings: Ostara 7th among local perfumes and Postojna 8th in men's perfume on mybest.",
-   "evidence": "m424"
   }
  ],
  "recommendations": [
@@ -47,10 +47,10 @@
   }
  ],
  "watch": [
-  "SAFF Female Daily score 4.32 vs Alchemist 4.43 (gap widening)",
+  "SAFF Female Daily score 4.32 vs Alchemist 4.43 (gap 0.11)",
+  "Shopee rank: SAFF 5th, behind Mykonos, Octarine, Scarlett, HMNS",
   "Omnia: discontinued label on Fragrantica, low score and short-wear reviews",
   "Packaging: loose caps, uneven sprayers, peeling print, dented boxes",
-  "Texture: oily-feel comments on 540 and S.O.T.B",
   "Female Daily pages for SAFF, HMNS, Mykonos, Onix: no fresh read since late Nov"
  ]
 }
