@@ -1,6 +1,6 @@
 {
- "date": "2026-12-19",
- "one_line": "BTS plays GBK in a week: push the 8 ml concert kit now, and lead holiday gifting with tea and fresh scents as sweet gourmands start to tire.",
+ "date": "2026-12-20",
+ "one_line": "BTS plays GBK from 26 Dec, so get the 8 ml concert kit live this week; 2027 drink forecasts (hojicha, white peach) back SAFF's tea mists next.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -101,7 +101,7 @@
    "items": [
     {
      "title": "Gourmands are getting grown-up",
-     "text": "Creamy, toasted, nutty gourmands are rising while candy-sweet ones fade; 2027 forecasts add steamed rice and sesame. Sonnet 116 (rice and milk), CHNO, Minouet and Remedia Amoris fit the new direction; Xocolatl and S.O.T.B are the ones to watch in reviews.",
+     "text": "Creamy, toasted, nutty gourmands are rising while candy-sweet ones fade; 2027 forecasts add steamed rice and sesame. Sonnet 116 (rice and milk), CHNO, Minouet and Remedia Amoris fit the new direction; Xocolatl and S.O.T.B are the ones to watch in reviews. Gourmands still led Luckyscent's 2026 bestsellers, but experts tip green, salty and skin scents for 2027.",
      "products": [
       "Sonnet 116",
       "CHNO",
@@ -184,6 +184,14 @@
      "products": [
       "Loui",
       "Loui's Lullaby Deo"
+     ]
+    },
+    {
+     "title": "Peach comes back, soft and tea-like",
+     "text": "White peach is rising in teas and sparkling drinks, and 2026 peach perfumes pair it with musk rather than candy. Annabel Lee and Ostara are the closest SAFF scents; there is no peach yet.",
+     "products": [
+      "Annabel Lee",
+      "Ostara"
      ]
     }
    ]
@@ -540,17 +548,19 @@
   {
    "id": "a7",
    "action": "Osmanthus milk tea mist",
-   "detail": "Brief an osmanthus-oolong milk tea Cloud Mist as the next 'drink you can wear', building on Sonnet 116's tea + milk base; keep it sheer and panel-test for 'too heavy'.",
+   "detail": "Brief an osmanthus-oolong milk tea Cloud Mist as the next 'drink you can wear', building on Sonnet 116's tea + milk base; keep it sheer and panel-test for 'too heavy'. Add a white peach oolong variant to the same panel.",
    "type": "NPD",
    "horizon": "Next",
    "effort": "M",
    "team": "Prodev",
    "products": [
-    "Sonnet 116"
+    "Sonnet 116",
+    "Annabel Lee"
    ],
    "trend_ids": [
     "t053",
-    "t045"
+    "t045",
+    "t085"
    ],
    "metric": "Concept test score vs Sonnet 116"
   },
@@ -616,7 +626,7 @@
   {
    "id": "a20",
    "action": "Melati edit for year-end gifting",
-   "detail": "Harbolnas ends today; keep the jasmine sambac Extraits grouped on one banner and in a short video for Christmas and New Year gifting, opening with the two scents local press named.",
+   "detail": "Keep the jasmine sambac Extraits grouped on one banner and in a short video for Christmas and New Year gifting; jasmine is also a named 2027 drink flavour.",
    "type": "Merchandising + Content",
    "horizon": "Now",
    "effort": "S",
@@ -811,7 +821,8 @@
   "Coconut scents from local brands, and whether kelapa muda shows up in Indonesian launches.",
   "Refill pouches for body and hand care (Aesop, Nov 2026) and whether local brands follow.",
   "Floral drinks (rose, jasmine, elderflower) spreading in 2027 beverage launches, a cue for melati and tea mists.",
-  "Berry, pomegranate and saffron notes in local year-end and Ramadan launches."
+  "Berry, pomegranate and saffron notes in local year-end and Ramadan launches.",
+  "White peach moving from tea drinks into local perfume and body mist launches."
  ],
  "coverage": "Open web only: news, retail listings, review sites and published data. X, TikTok, Instagram and Shopee are not read directly, so social buzz is under-represented. Product facts come from SAFF's own product list (names and notes only).",
  "sources": [
@@ -1528,6 +1539,18 @@
    "source": "Food Business News (16 Dec 2026)",
    "url": "https://www.foodbusinessnews.net/articles/31510-flavor-trends-poised-to-define-2027",
    "confidence": "Trade press"
+  },
+  {
+   "item": "2027 drink trends: hojicha flavour of the year, white peach +106%, chai and cardamom",
+   "source": "FoodNavigator (17 Dec 2026)",
+   "url": "https://www.foodnavigator.com/Article/2026/12/17/2027-beverage-trends-reshaping-how-consumers-drink/",
+   "confidence": "Trade press"
+  },
+  {
+   "item": "Peach scents and products surge in 2026",
+   "source": "Cosmetics Business (30 Apr 2026)",
+   "url": "https://www.cosmeticsbusiness.com/beauty-s-2026-peach-obsession-offers-something-sweet",
+   "confidence": "Trade press"
   }
  ],
  "scent_worlds": [
@@ -1609,7 +1632,7 @@
  "segments": [
   {
    "name": "Fragrance",
-   "message": "Tea and latte scents have gone local, where Sonnet 116 is SAFF's edge; osmanthus, coconut and pandan are still open. Sweet gourmands are tiring, so the next twist is tea, green or lightly salty, not sweeter.",
+   "message": "Tea and latte scents have gone local, where Sonnet 116 is SAFF's edge; osmanthus, white peach, coconut and pandan are still open. Sweet gourmands are tiring, so the next twist is tea, green or lightly salty, not sweeter.",
    "happening": [
     {
      "text": "Chagee's floral milk teas (osmanthus oolong, jasmine, gardenia) became a Jakarta habit after its 2025 opening at PIK Avenue.",
@@ -1627,9 +1650,9 @@
      "url": "https://www.foodnavigator.com/Article/2026/12/03/5-asian-flavours-inspiring-beverage-innovation/"
     },
     {
-     "text": "Six of Luckyscent's ten 2026 bestsellers were gourmands, yet experts tip green, salty and skin scents for 2027.",
-     "source": "W Magazine",
-     "url": "https://www.wmagazine.com/beauty/fragrance-trends-2027-perfume"
+     "text": "McCormick named hojicha its 2027 flavour; white peach rose 106% on US drink menus in a year.",
+     "source": "FoodNavigator",
+     "url": "https://www.foodnavigator.com/Article/2026/12/17/2027-beverage-trends-reshaping-how-consumers-drink/"
     }
    ],
    "saff_has": [

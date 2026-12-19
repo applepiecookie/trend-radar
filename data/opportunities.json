@@ -25,7 +25,7 @@
   ],
   "gap": "No local kopi susu gourmand yet",
   "segment": "Fragrance",
-  "rank": 4
+  "rank": 5
  },
  {
   "id": "o2",
@@ -118,7 +118,7 @@
   ],
   "gap": "Story not told as a series",
   "segment": "Fragrance",
-  "rank": 5
+  "rank": 6
  },
  {
   "id": "o5",
@@ -150,7 +150,7 @@
   ],
   "gap": "Guava / mangosteen not covered",
   "segment": "Fragrance",
-  "rank": 6
+  "rank": 7
  },
  {
   "id": "o6",
@@ -180,7 +180,7 @@
   ],
   "gap": "Clean-laundry framing",
   "segment": "Fragrance",
-  "rank": 7
+  "rank": 8
  },
  {
   "id": "o7",
@@ -467,7 +467,7 @@
  {
   "id": "o17",
   "segment": "Fragrance",
-  "rank": 8,
+  "rank": 9,
   "name": "Alencine Forest Cloud Mist",
   "timing": "Test next",
   "format": "Cloud Mist, 100 ml + travel size",
@@ -522,7 +522,7 @@
  {
   "id": "o19",
   "segment": "Fragrance",
-  "rank": 9,
+  "rank": 10,
   "name": "Calamansi Sparkling Cloud Mist",
   "timing": "Test next",
   "format": "Cloud Mist, hair & body, plus travel size",
@@ -576,7 +576,7 @@
  {
   "id": "o21",
   "segment": "Fragrance",
-  "rank": 10,
+  "rank": 11,
   "name": "Dark Tea Chai Extrait",
   "timing": "Watch",
   "format": "Extrait de Parfum 35 ml + 8 ml",
@@ -604,7 +604,7 @@
  {
   "id": "o22",
   "segment": "Fragrance",
-  "rank": 11,
+  "rank": 12,
   "name": "Sea Salt Fig Cloud Mist",
   "timing": "Watch",
   "format": "Cloud Mist, hair & body",
@@ -692,7 +692,7 @@
  {
   "id": "o25",
   "segment": "Fragrance",
-  "rank": 12,
+  "rank": 13,
   "name": "Black Cherry Ostara Night",
   "timing": "Watch",
   "format": "Extrait de Parfum, 8 ml + 35 ml",
@@ -993,5 +993,33 @@
    "8 ml & 2 ml sizes"
   ],
   "gap": "No entry-price product built for live and short-video selling"
+ },
+ {
+  "id": "o36",
+  "segment": "Fragrance",
+  "rank": 4,
+  "name": "White Peach Oolong Cloud Mist",
+  "timing": "Test next",
+  "format": "Cloud Mist",
+  "price": "Same as current Cloud Mist",
+  "notes": [
+   "white peach",
+   "oolong",
+   "pear",
+   "soft musk"
+  ],
+  "packaging": "Current Cloud Mist bottle in a pale peach tint",
+  "target": "Gen Z tea-bar regulars who find gourmands too sweet",
+  "why": "White peach rose 106% on US drink menus in a year and 'peach scents' searches jumped 3,000% in early 2026. A soft tea peach adds fruit to the tea mists without more sugar.",
+  "trend_ids": [
+   "t085",
+   "t005",
+   "t045"
+  ],
+  "builds_on": [
+   "Annabel Lee",
+   "Ostara"
+  ],
+  "gap": "No peach note in SAFF's range."
  }
 ]

@@ -1965,7 +1965,8 @@
    "chai",
    "smoky",
    "tea",
-   "lapsang"
+   "lapsang",
+   "cardamom"
   ],
   "saff": {
    "status": "Partial",
@@ -2644,6 +2645,38 @@
     "Sonnet 116"
    ],
    "note": "Sonnet 116's rice and milk accord is the closest base; no salty gourmand in the range yet."
+  }
+ },
+ {
+  "id": "t085",
+  "found": "2026-12-20",
+  "published": "2026-12",
+  "segment": "Fragrance",
+  "category": "Scent & notes",
+  "trend": "Soft white peach returns",
+  "summary": "White peach rose 106% on US drink menus in a year, in teas and sparkling drinks. In beauty, 'peach scents' Google searches were up 3,000% in early 2026, led by soft, musky peach launches.",
+  "angle": "A soft, tea-like peach is a fruit note that feels fresh rather than candy-sweet, which fits SAFF's tea Cloud Mists and the move away from sugary gourmands.",
+  "idea": "Brief a white peach oolong Cloud Mist that builds on Annabel Lee's iced lychee tea and Ostara's fruity opening; keep it sheer and musky.",
+  "source_type": "News & industry",
+  "source_name": "FoodNavigator",
+  "url": "https://www.foodnavigator.com/Article/2026/12/17/2027-beverage-trends-reshaping-how-consumers-drink/",
+  "strength": "Medium",
+  "status": "New",
+  "stage": "Lead market",
+  "local_fit": 2,
+  "keywords": [
+   "peach",
+   "realistic fruit",
+   "tea",
+   "musk"
+  ],
+  "saff": {
+   "status": "White space",
+   "products": [
+    "Annabel Lee",
+    "Ostara"
+   ],
+   "note": "Annabel Lee (lychee tea, pear) and Ostara (passionfruit, pear) are the closest; no peach note in the range."
   }
  }
 ]
