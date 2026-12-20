@@ -1,11 +1,15 @@
 {
- "date": "2026-12-19",
- "headline": "Ratings are flat: Alchemist holds 4.43 on Female Daily (4.41 a week ago) while SAFF's last read stays 4.32. A Shopee sales ranking puts SAFF 5th among local brands, behind Mykonos and HMNS.",
+ "date": "2026-12-20",
+ "headline": "Ratings are flat again: Alchemist holds 4.43 on Female Daily (+0.02 in a week) and SAFF's last read stays 4.32. A 2026 study says brand image, not influencers directly, drives SAFF purchases.",
  "kpis_note": "Awareness and NPS need a consumer survey; they are not measured from public web data.",
  "insights": [
   {
-   "text": "Alchemist is unchanged at 4.43 on Female Daily (4.41 on 12 Dec, +0.02 in a week). Other brands had no fresh read; last reads: SAFF 4.32, Mykonos 4.27, Onix 4.17, HMNS 4.15.",
+   "text": "Alchemist is unchanged at 4.43 on Female Daily (4.41 on 13 Dec, +0.02 in a week). No fresh read for the others; last reads: SAFF 4.32, Mykonos 4.27, Onix 4.17, HMNS 4.15.",
    "evidence": "ratings"
+  },
+  {
+   "text": "A 2026 survey of 167 Jabodetabek buyers finds product quality, price and brand image drive SAFF purchases; influencers matter only through brand image.",
+   "evidence": "m437"
   },
   {
    "text": "A 2026 Shopee sales ranking (Compas data) puts SAFF 5th among local perfume brands; Mykonos is 1st and HMNS 4th.",
@@ -14,10 +18,6 @@
   {
    "text": "Fragrantica lists 22 SAFF scents and marks Omnia and CHNO as discontinued; Omnia is also SAFF's lowest Fragrantica score (3.71).",
    "evidence": "m431"
-  },
-  {
-   "text": "Competitor posts praise wear time and packaging: Mykonos Royal Ispahan ~5–7 hours with travel-friendly bottle; Alchemist Pink Laundry ~4–6 hours.",
-   "evidence": "m435"
   },
   {
    "text": "User posts keep calling SAFF scents 'dupes' of luxury perfumes and mention oily texture and peeling bottle print.",
@@ -42,7 +42,7 @@
    "horizon": "Next"
   },
   {
-   "text": "Run a quarterly survey (awareness, NPS) and upload a marketplace export to the Drive folder so low-star themes can be tracked.",
+   "text": "Brief creators to stress quality and wear time (what the 2026 study says drives purchase), and run a quarterly survey (awareness, NPS); upload a marketplace export to the Drive folder.",
    "horizon": "Later"
   }
  ],

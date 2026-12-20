@@ -6573,5 +6573,67 @@
    "Scent character"
   ],
   "summary": "A one-year user review of Alchemist Pink Laundry praises its clean powdery-rose scent and reports about 4–6 hours on skin, less on clothes."
+ },
+ {
+  "id": "m437",
+  "date": "2026-02-01",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Jurnal Ekonomi Manajemen Sistem Informasi (via Mendeley)",
+  "url": "https://mendeley.com/catalogue/8e7bc91b-eb60-3a32-b1ea-be6827b8ae22",
+  "type": "Research",
+  "sentiment": "Neutral",
+  "themes": [
+   "Brand reputation",
+   "Price & value"
+  ],
+  "summary": "A 2026 survey of 167 Jabodetabek buyers finds quality, price and brand image drive SAFF purchases; influencers work only indirectly via brand image."
+ },
+ {
+  "id": "m438",
+  "date": "2025-12-16",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "mybest Indonesia",
+  "url": "https://id.my-best.com/139471",
+  "type": "Retail content",
+  "sentiment": "Positive",
+  "themes": [
+   "Range & sizes",
+   "Longevity",
+   "Price & value"
+  ],
+  "summary": "A travel-size local perfume ranking puts SAFF Irai Leima 8 ml first, citing a claimed 8–12 hours of wear; Mykonos also features."
+ },
+ {
+  "id": "m439",
+  "date": "2023-10-20",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Lemon8",
+  "url": "https://www.lemon8-app.com/@matchaenay_/7291895767709532674?region=id",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Longevity",
+   "Price & value"
+  ],
+  "summary": "A user calls SAFF CHNO an affordable, expensive-smelling night scent that lasts days on clothes but feels too heavy for daytime."
+ },
+ {
+  "id": "m440",
+  "date": "2026-01-26",
+  "date_approx": false,
+  "brand": "Alchemist",
+  "source_name": "Harper's Bazaar Malaysia",
+  "url": "https://harpersbazaar.my/?p=160094",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "New launch",
+   "Brand reputation"
+  ],
+  "summary": "Harper's Bazaar Malaysia covers Alchemist's OUT WEST A.M./P.M. duo made with IFF perfumers, noting its Indonesian best-brand awards."
  }
 ]
