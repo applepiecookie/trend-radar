@@ -254,7 +254,7 @@
   ],
   "packaging": "Joins the Cloud Mist family; milk-tea beige tint",
   "target": "Gen Z tea-bar regulars",
-  "why": "Floral milk teas like Chagee's osmanthus oolong are a daily Jakarta drink, and milky notes are 2026's comfort cue. Sonnet 116 already proves SAFF can do tea + milk; osmanthus is the next 'drink you can wear'.",
+  "why": "Floral milk teas like Chagee's osmanthus oolong are a daily Jakarta drink, and Vietnam's Longtien won Gold in 2026 with a milk-tea scent. Sonnet 116 already proves SAFF can do tea + milk; osmanthus is the next step.",
   "trend_ids": [
    "t053",
    "t045",
@@ -1021,5 +1021,31 @@
    "Ostara"
   ],
   "gap": "No peach note in SAFF's range."
+ },
+ {
+  "id": "o37",
+  "segment": "Body & personal care",
+  "rank": 9,
+  "name": "Hand Dew Care Upgrade",
+  "timing": "Test next",
+  "format": "Hand Dew / Hand Potion with a skincare claim",
+  "price": "Mass-premium",
+  "notes": [
+   "same scent as the matching Cloud Mist or Extrait",
+   "light, non-greasy texture"
+  ],
+  "packaging": "Existing tube; add a clear care claim on the front",
+  "target": "Office workers and gift buyers",
+  "why": "Premium hand care is now sold as skincare plus scent, with active ingredients and gift sets. SAFF already has Hand Dews and Hand Potions in its tea and Extrait scents.",
+  "trend_ids": [
+   "t061",
+   "t048"
+  ],
+  "builds_on": [
+   "My Annabel Lee Hand Dew",
+   "Solace of Sonnet Hand Dew",
+   "Loui's Lullaby Hand Potion"
+  ],
+  "gap": "A care claim (e.g. barrier or brightening) on SAFF hand care"
  }
 ]

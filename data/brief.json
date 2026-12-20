@@ -1,6 +1,6 @@
 {
- "date": "2026-12-20",
- "one_line": "BTS plays GBK from 26 Dec, so get the 8 ml concert kit live this week; 2027 drink forecasts (hojicha, white peach) back SAFF's tea mists next.",
+ "date": "2026-12-21",
+ "one_line": "Milk-tea scents now win awards in Southeast Asia, so lead with Sonnet 116 and Annabel Lee as SAFF's tea mists while BTS week sells 8 ml kits.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -38,7 +38,7 @@
   },
   {
    "title": "Tea is SAFF's Cloud Mist signature; osmanthus is the next tea",
-   "text": "Premium tea bars made osmanthus oolong a Jakarta cue and osmanthus leads niche launches in 2026. SAFF's mists already use iced lychee tea, kyobancha and fukamushicha.",
+   "text": "Premium tea bars made osmanthus oolong a Jakarta cue, and a Vietnamese milk-tea scent won Gold in 2026. SAFF's mists already use iced lychee tea, kyobancha and fukamushicha.",
    "so_what": "Market the mists as a tea collection now; brief an osmanthus-oolong mist as the next one rather than entering crowded matcha.",
    "products": [
     "Annabel Lee",
@@ -822,7 +822,8 @@
   "Refill pouches for body and hand care (Aesop, Nov 2026) and whether local brands follow.",
   "Floral drinks (rose, jasmine, elderflower) spreading in 2027 beverage launches, a cue for melati and tea mists.",
   "Berry, pomegranate and saffron notes in local year-end and Ramadan launches.",
-  "White peach moving from tea drinks into local perfume and body mist launches."
+  "White peach moving from tea drinks into local perfume and body mist launches.",
+  "Vietnamese tea-and-milk brands (Longtien, BLVNC pocket perfumes) spreading across Southeast Asia."
  ],
  "coverage": "Open web only: news, retail listings, review sites and published data. X, TikTok, Instagram and Shopee are not read directly, so social buzz is under-represented. Product facts come from SAFF's own product list (names and notes only).",
  "sources": [
@@ -1551,6 +1552,18 @@
    "source": "Cosmetics Business (30 Apr 2026)",
    "url": "https://www.cosmeticsbusiness.com/beauty-s-2026-peach-obsession-offers-something-sweet",
    "confidence": "Trade press"
+  },
+  {
+   "item": "Vietnamese milk-tea scent wins award; pocket perfumes for humid climates",
+   "source": "Mustsharenews (7 Sep 2026)",
+   "url": "https://mustsharenews.com/longtien-blvnc-fragrance-brands/",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "US fragrance search growth: samples, minis, oils, room sprays",
+   "source": "Rising Trends (updated 18 Dec 2026)",
+   "url": "https://www.risingtrends.co/trends/fragrance-trends-2027",
+   "confidence": "Search data"
   }
  ],
  "scent_worlds": [
@@ -1640,14 +1653,14 @@
      "url": "https://www.popbela.com/lifestyle/food/menu-unggulan-chagee-00-9z5cw-49g0x5/amp"
     },
     {
+     "text": "Vietnam's Longtien won Gold at the 2026 Artisan Fragrance Awards with a green tea, milk and cream scent.",
+     "source": "Mustsharenews",
+     "url": "https://mustsharenews.com/longtien-blvnc-fragrance-brands/"
+    },
+    {
      "text": "At least five local brands now sell coffee-latte perfumes, incl. Scarlett Caramel Latte and Mykonos Chai Crema Latte.",
      "source": "IDN Times",
      "url": "https://www.idntimes.com/men/grooming/rekomendasi-parfum-lokal-aroma-coffee-latte-c1c2-01-491ts-f0z3nb"
-    },
-    {
-     "text": "Asia made 95% of 2026 pandan drink launches; hojicha, yuzu and toasted coconut also lead 2027 drink flavours.",
-     "source": "FoodNavigator",
-     "url": "https://www.foodnavigator.com/Article/2026/12/03/5-asian-flavours-inspiring-beverage-innovation/"
     },
     {
      "text": "McCormick named hojicha its 2027 flavour; white peach rose 106% on US drink menus in a year.",
@@ -1771,9 +1784,9 @@
      "url": "https://www.glossy.co/beauty/can-solid-perfume-be-the-next-body-mist/"
     },
     {
-     "text": "Paris Packaging Week's 2027 finalists (from 453 entries) include Chanel's 35 ml perfume oil and a 10 ml Bvlgari travel spray.",
-     "source": "Premium Beauty News",
-     "url": "https://www.premiumbeautynews.com/en/paris-packaging-week-unveils-the,28675"
+     "text": "US searches for perfume samples rose 50% in a year and for mini perfumes 83% in three months; perfume oils +35%.",
+     "source": "Rising Trends",
+     "url": "https://www.risingtrends.co/trends/fragrance-trends-2027"
     }
    ],
    "saff_has": [
