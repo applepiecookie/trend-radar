@@ -4918,5 +4918,37 @@
   "date_approx": false,
   "source_name": "Inside Retail",
   "url": "https://insideretail.com.au/business/how-local-brands-and-consumer-tastes-are-disrupting-asias-fragrance-market-202611"
+ },
+ {
+  "id": "t061-glossy-hand-care-gifting-20261218",
+  "trend_id": "t061",
+  "date": "2026-12-18",
+  "date_approx": false,
+  "source_name": "Glossy",
+  "url": "https://www.glossy.co/pop/premium-hand-care-holiday-gifting/"
+ },
+ {
+  "id": "t047-glossy-boots-body-mist-20261218",
+  "trend_id": "t047",
+  "date": "2026-12-18",
+  "date_approx": false,
+  "source_name": "Glossy",
+  "url": "https://www.glossy.co/pop/premium-hand-care-holiday-gifting/"
+ },
+ {
+  "id": "t067-deccanherald-iris-ambience-20261219",
+  "trend_id": "t067",
+  "date": "2026-12-19",
+  "date_approx": false,
+  "source_name": "Deccan Herald",
+  "url": "https://www.deccanherald.com/business/companies/home-fragrance-market-iris-home-fragrances-targets-wellness-space-4259869"
+ },
+ {
+  "id": "t012-deccanherald-iris-voyage-20261219",
+  "trend_id": "t012",
+  "date": "2026-12-19",
+  "date_approx": false,
+  "source_name": "Deccan Herald",
+  "url": "https://www.deccanherald.com/business/companies/home-fragrance-market-iris-home-fragrances-targets-wellness-space-4259869"
  }
 ]
