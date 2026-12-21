@@ -1,27 +1,27 @@
 {
- "date": "2026-12-20",
- "headline": "Ratings are flat again: Alchemist holds 4.43 on Female Daily (+0.02 in a week) and SAFF's last read stays 4.32. A 2026 study says brand image, not influencers directly, drives SAFF purchases.",
+ "date": "2026-12-21",
+ "headline": "First fresh SAFF read on Female Daily since 30 Nov: 4.31 (−0.01) from 1,758 reviews. The brand is stable, but Cascavel (4.3 to 4.0) and Iliad (4.6 to 4.3) both slipped.",
  "kpis_note": "Awareness and NPS need a consumer survey; they are not measured from public web data.",
  "insights": [
   {
-   "text": "Alchemist is unchanged at 4.43 on Female Daily (4.41 on 13 Dec, +0.02 in a week). No fresh read for the others; last reads: SAFF 4.32, Mykonos 4.27, Onix 4.17, HMNS 4.15.",
+   "text": "SAFF scores 4.31 on Female Daily (4.32 on 30 Nov, 12 more reviews). Cascavel shows 4.0 (was 4.3) and Iliad 4.3 (was 4.6), each after one extra review, so part of the drop may be how the site calculates scores.",
    "evidence": "ratings"
   },
   {
-   "text": "A 2026 survey of 167 Jabodetabek buyers finds product quality, price and brand image drive SAFF purchases; influencers matter only through brand image.",
-   "evidence": "m437"
+   "text": "Onix is steady at 4.17 (4.17 on 28 Nov). HMNS, Mykonos and Alchemist had no fresh read today; last logged scores are 4.15, 4.27 and 4.43.",
+   "evidence": "ratings"
   },
   {
-   "text": "A 2026 Shopee sales ranking (Compas data) puts SAFF 5th among local perfume brands; Mykonos is 1st and HMNS 4th.",
-   "evidence": "m433"
+   "text": "Discounts were the strongest driver of SAFF purchases (0.41) in a 2026 study of 190 students in Sleman, ahead of product quality (0.29).",
+   "evidence": "m442"
   },
   {
-   "text": "Fragrantica lists 22 SAFF scents and marks Omnia and CHNO as discontinued; Omnia is also SAFF's lowest Fragrantica score (3.71).",
-   "evidence": "m431"
+   "text": "A December 2026 study of 130 Makassar consumers finds online word of mouth drives SAFF purchases only through brand image. A Jabodetabek survey found the same for influencers.",
+   "evidence": "m441"
   },
   {
-   "text": "User posts keep calling SAFF scents 'dupes' of luxury perfumes and mention oily texture and peeling bottle print.",
-   "evidence": "m422"
+   "text": "CHNO ranks 2nd of 10 in mybest's December extrait list, while Fragrantica marks it as discontinued. Shoppers get mixed signals.",
+   "evidence": "m445"
   }
  ],
  "recommendations": [
@@ -34,23 +34,23 @@
    "horizon": "Now"
   },
   {
-   "text": "Confirm Omnia's status publicly (discontinued or not) and point fans to a similar scent; check cap fit, sprayer and print durability on Ostara.",
+   "text": "Confirm publicly whether CHNO and Omnia are still sold, and point fans to a similar scent if not.",
+   "horizon": "Now"
+  },
+  {
+   "text": "Read recent Cascavel and Iliad reviews, and test projection and wear time; past low reviews call both weak.",
    "horizon": "Next"
   },
   {
-   "text": "Address the oily-feel comments in product copy (how to apply, fabric vs skin) and review the base for future batches.",
-   "horizon": "Next"
-  },
-  {
-   "text": "Brief creators to stress quality and wear time (what the 2026 study says drives purchase), and run a quarterly survey (awareness, NPS); upload a marketplace export to the Drive folder.",
+   "text": "Balance discounts with brand-image content on quality and wear time, so students do not buy on price alone. Run a quarterly awareness and NPS survey.",
    "horizon": "Later"
   }
  ],
  "watch": [
-  "SAFF Female Daily score 4.32 vs Alchemist 4.43 (gap 0.11)",
-  "Shopee rank: SAFF 5th, behind Mykonos, Octarine, Scarlett, HMNS",
-  "Omnia: discontinued label on Fragrantica, low score and short-wear reviews",
+  "SAFF Female Daily score 4.31 vs Alchemist's last read 4.43 (gap 0.12)",
+  "Cascavel (4.0) and Iliad (4.3): check whether the drop holds",
+  "CHNO and Omnia: discontinued label on Fragrantica",
   "Packaging: loose caps, uneven sprayers, peeling print, dented boxes",
-  "Female Daily pages for SAFF, HMNS, Mykonos, Onix: no fresh read since late Nov"
+  "Female Daily pages for HMNS, Mykonos, Alchemist: only October copies available today"
  ]
 }

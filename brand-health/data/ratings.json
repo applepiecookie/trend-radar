@@ -12485,6 +12485,182 @@
      "reviews": 1
     }
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "brand": "SAFF & Co.",
+   "source": "Female Daily",
+   "url": "https://reviews.femaledaily.com/brands/product/saff-co",
+   "products_total": 35,
+   "products_counted": 16,
+   "reviews_counted": 1758,
+   "weighted_rating": 4.31,
+   "products_below_4": 0,
+   "products": [
+    {
+     "name": "S.O.T.B Extrait de Parfum",
+     "rating": 4.1,
+     "reviews": 587
+    },
+    {
+     "name": "Loui Extrait de Parfum",
+     "rating": 4.3,
+     "reviews": 177
+    },
+    {
+     "name": "Omnia Extrait de Parfum",
+     "rating": 4.5,
+     "reviews": 141
+    },
+    {
+     "name": "Ostara Extrait de Parfum",
+     "rating": 4.1,
+     "reviews": 104
+    },
+    {
+     "name": "Chno Extrait de Parfum",
+     "rating": 4.3,
+     "reviews": 101
+    },
+    {
+     "name": "Troupe Extrait de Parfum",
+     "rating": 4.6,
+     "reviews": 95
+    },
+    {
+     "name": "Las Pozas Extrait de Parfum",
+     "rating": 4.6,
+     "reviews": 93
+    },
+    {
+     "name": "Xocolatl Extrait de Parfum",
+     "rating": 4.7,
+     "reviews": 91
+    },
+    {
+     "name": "Coco Extrait de Parfum",
+     "rating": 4.4,
+     "reviews": 77
+    },
+    {
+     "name": "Minouet Extrait de Parfum",
+     "rating": 4.5,
+     "reviews": 53
+    },
+    {
+     "name": "Cascavel Extrait de Parfum",
+     "rating": 4.0,
+     "reviews": 51
+    },
+    {
+     "name": "Saff Extrait de Parfum",
+     "rating": 4.1,
+     "reviews": 50
+    },
+    {
+     "name": "Irai Leima EDP",
+     "rating": 4.7,
+     "reviews": 45
+    },
+    {
+     "name": "Iliad Extrait de Parfum",
+     "rating": 4.3,
+     "reviews": 34
+    },
+    {
+     "name": "Cloud Mist Annabel Lee",
+     "rating": 4.7,
+     "reviews": 30
+    },
+    {
+     "name": "Solaris Extrait de Parfum",
+     "rating": 4.6,
+     "reviews": 29
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "brand": "Onix",
+   "source": "Female Daily",
+   "url": "https://reviews.femaledaily.com/brands/product/onix",
+   "products_total": 15,
+   "products_counted": 14,
+   "reviews_counted": 216,
+   "weighted_rating": 4.17,
+   "products_below_4": 2,
+   "products": [
+    {
+     "name": "FWB",
+     "rating": 4.1,
+     "reviews": 76
+    },
+    {
+     "name": "Mexicola",
+     "rating": 4.2,
+     "reviews": 53
+    },
+    {
+     "name": "Senoparty",
+     "rating": 4.0,
+     "reviews": 30
+    },
+    {
+     "name": "Gratitude",
+     "rating": 4.2,
+     "reviews": 23
+    },
+    {
+     "name": "Fresh Book Passion",
+     "rating": 4.3,
+     "reviews": 8
+    },
+    {
+     "name": "Call Me Bento",
+     "rating": 4.6,
+     "reviews": 5
+    },
+    {
+     "name": "Chillin' Baby",
+     "rating": 4.4,
+     "reviews": 5
+    },
+    {
+     "name": "Rose",
+     "rating": 4.8,
+     "reviews": 5
+    },
+    {
+     "name": "Vanilla Sorbe",
+     "rating": 5.0,
+     "reviews": 3
+    },
+    {
+     "name": "Gala Extrait de Parfum",
+     "rating": 5.0,
+     "reviews": 3
+    },
+    {
+     "name": "Helena",
+     "rating": 3.0,
+     "reviews": 2
+    },
+    {
+     "name": "Jack",
+     "rating": 4.0,
+     "reviews": 1
+    },
+    {
+     "name": "Seductress",
+     "rating": 4.0,
+     "reviews": 1
+    },
+    {
+     "name": "Scorpio",
+     "rating": 3.0,
+     "reviews": 1
+    }
+   ]
   }
  ]
 }
