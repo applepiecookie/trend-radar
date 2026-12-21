@@ -366,7 +366,7 @@
   {
    "id": "a2",
    "action": "Merchandise 'scent worlds'",
-   "detail": "Group same-scent products on PDPs and stores (Loui: Extrait, Deo, Hand, Body, Shower Potion; Ostara: Extrait, Deo, Hand Potion) and sell them as sets.",
+   "detail": "Group same-scent products on PDPs and stores (Loui: Extrait, Deo, Hand, Body, Shower Potion; Ostara: Extrait, Deo, Hand Potion) and sell them as sets. Sephora's holiday sets now do this from shower to lotion to mist, from €16.99.",
    "type": "Content + Bundle",
    "horizon": "Now",
    "effort": "S",
@@ -411,7 +411,7 @@
   {
    "id": "a12",
    "action": "Sell Deo Potion on its scent",
-   "detail": "Name and show each Deo Potion as its Extrait's scent ('your perfume, in a deo'), and target 16–35 shoppers who already use deo beyond the underarm. Pair Into SAFF's Shadow Deo with Am Kamin Cloud Mist as a men's all-over set.",
+   "detail": "Name and show each Deo Potion as its Extrait's scent ('your perfume, in a deo'), and target 16–35 shoppers who already use deo beyond the underarm. Pair Into SAFF's Shadow Deo with Am Kamin Cloud Mist as a men's all-over set. Add a gym-bag set: Reign of Solaris Deo with an 8 ml Kie Raha.",
    "type": "Content",
    "horizon": "Next",
    "effort": "S",
@@ -421,11 +421,14 @@
     "Reign of Solaris Deo",
     "Loui's Lullaby Deo",
     "Ode to Ostara Deo",
-    "Am Kamin"
+    "Am Kamin",
+    "Kie Raha",
+    "8 ml & 2 ml sizes"
    ],
    "trend_ids": [
     "t049",
-    "t075"
+    "t075",
+    "t089"
    ],
    "metric": "Deo Potion repeat rate; share of Deo buyers who also buy the Extrait"
   },
@@ -835,7 +838,8 @@
   "Berry, pomegranate and saffron notes in local year-end and Ramadan launches.",
   "White peach moving from tea drinks into local perfume and body mist launches.",
   "Vietnamese tea-and-milk brands (Longtien, BLVNC pocket perfumes) spreading across Southeast Asia.",
-  "Whether the 2028 halal deadline for cosmetics holds, and which rivals start using halal as a selling point."
+  "Whether the 2028 halal deadline for cosmetics holds, and which rivals start using halal as a selling point.",
+  "Workout mists reaching Asia, and local brands moving from 'perfumes for sport' lists to products made for sweat."
  ],
  "coverage": "Open web only: news, retail listings, review sites and published data. X, TikTok, Instagram and Shopee are not read directly, so social buzz is under-represented. Product facts come from SAFF's own product list (names and notes only).",
  "sources": [
@@ -1594,6 +1598,12 @@
    "source": "Hipwee (1 Dec 2026)",
    "url": "https://www.hipwee.com/showbiz/konser-k-pop-di-indonesia-2027/",
    "confidence": "Editorial"
+  },
+  {
+   "item": "Workout body mists (Snif x Ulta)",
+   "source": "Forbes via Yahoo Finance (18 Dec 2026)",
+   "url": "https://finance.yahoo.com/media-advertising/articles/gym-fragrances-newest-frontier-brands-184631509.html",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
@@ -1725,9 +1735,9 @@
      "url": "https://www.popbela.com/beauty/hair/botanical-essentials-luncurkan-hair-body-moodshake-mist-00-9z5cw-lnynqd"
     },
     {
-     "text": "Sephora's holiday sets carry one scent from shower oil to lotion to mist, from €16.99.",
-     "source": "Paris Select Book",
-     "url": "https://www.parisselectbook.com/en/2026/12/08/sephora-collection-carries-a-single-scent-from-shower-to-body-lotion-in-its-holiday-gift-sets/"
+     "text": "Snif and Ulta launched $38 workout mists with about 10% fragrance oil, a cooling element and a scent per exercise type.",
+     "source": "Forbes via Yahoo Finance",
+     "url": "https://finance.yahoo.com/media-advertising/articles/gym-fragrances-newest-frontier-brands-184631509.html"
     },
     {
      "text": "36% of consumers use deodorant beyond the underarm, led by 16–35s; a third want more premium scent.",
@@ -1747,7 +1757,8 @@
    ],
    "gaps": [
     "Cloud Mist not sold for hair",
-    "Sets not merchandised"
+    "Sets not merchandised",
+    "Nothing sold for sport"
    ],
    "action_ids": [
     "a16",

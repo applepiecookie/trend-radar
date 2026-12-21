@@ -5182,5 +5182,125 @@
   "date_approx": false,
   "source_name": "TopBusiness",
   "url": "https://www.topbusiness.id/136385/kosmetik-lokal-mendunia-ekspor-indonesia-tembus-us-4738-juta.html"
+ },
+ {
+  "id": "t089-forbes-gym-20261218",
+  "trend_id": "t089",
+  "date": "2026-12-18",
+  "date_approx": false,
+  "source_name": "Forbes via Yahoo Finance",
+  "url": "https://finance.yahoo.com/media-advertising/articles/gym-fragrances-newest-frontier-brands-184631509.html"
+ },
+ {
+  "id": "t089-beautypackaging-snif-20261218",
+  "trend_id": "t089",
+  "date": "2026-12-18",
+  "date_approx": false,
+  "source_name": "Beauty Packaging",
+  "url": "https://www.beautypackaging.com/breaking-news/snif-ulta-beauty-debut-movement-mists/"
+ },
+ {
+  "id": "t089-beautynewsdaily-snif-20261217",
+  "trend_id": "t089",
+  "date": "2026-12-17",
+  "date_approx": false,
+  "source_name": "Beauty News Daily",
+  "url": "https://beautynewsdaily.com/beauty-notes-snif-prequel-loreal-cellderma/"
+ },
+ {
+  "id": "t089-kontan-olahraga-20260903",
+  "trend_id": "t089",
+  "date": "2026-09-03",
+  "date_approx": false,
+  "source_name": "Kontan MomsMoney",
+  "url": "https://momsmoney.kontan.co.id/news/4-aroma-parfum-yang-cocok-untuk-olahraga-tetap-segar-meski-berkeringat"
+ },
+ {
+  "id": "t089-idntimes-olahraga-20260831",
+  "trend_id": "t089",
+  "date": "2026-08-31",
+  "date_approx": false,
+  "source_name": "IDN Times",
+  "url": "https://www.idntimes.com/life/women/parfum-lokal-untuk-olahraga-00-mm7zv-r10xpk"
+ },
+ {
+  "id": "t089-bola-ffar-20260611",
+  "trend_id": "t089",
+  "date": "2026-06-11",
+  "date_approx": false,
+  "source_name": "Bola.com (advertorial)",
+  "url": "https://www.bola.com/ragam/read/7812098/dari-trek-lari-hingga-aktivitas-outdoor-ffar-sigma-spirit-edp-siap-menjaga-kesegaran"
+ },
+ {
+  "id": "t089-popbela-irai-leima-20250717",
+  "trend_id": "t089",
+  "date": "2025-07-17",
+  "date_approx": false,
+  "source_name": "Popbela",
+  "url": "https://www.popbela.com/beauty/make-up/rekomendasi-parfum-lokal-wanita-untuk-olahraga-tetap-segar-dan-pede-00-mfw3q-8qqbg1"
+ },
+ {
+  "id": "t047-ouai-morocco-20261216",
+  "trend_id": "t047",
+  "date": "2026-12-16",
+  "date_approx": false,
+  "source_name": "Beauty Talk Club",
+  "url": "https://beauty-talk.club/news/3066-ouai-morocco-hair-body-mist"
+ },
+ {
+  "id": "t047-phlur-cashmere-frost-20261005",
+  "trend_id": "t047",
+  "date": "2026-10-05",
+  "date_approx": false,
+  "source_name": "Beauty Talk Club",
+  "url": "https://beauty-talk.club/posts/2477-phlur-cashmere-frost-body-mist"
+ },
+ {
+  "id": "t047-globalnews-hairmist-20260819",
+  "trend_id": "t047",
+  "date": "2026-08-19",
+  "date_approx": false,
+  "source_name": "Global News",
+  "url": "https://globalnews.ca/the-curator/12026926/hair-mist-perfume/"
+ },
+ {
+  "id": "t047-hetras-niacinamide-20260608",
+  "trend_id": "t047",
+  "date": "2026-06-08",
+  "date_approx": false,
+  "source_name": "National Law Review (press release)",
+  "url": "https://natlawreview.com/press-releases/hetras-launches-skincare-infused-k-beauty-body-mist-tiktok-shop-and-amazon"
+ },
+ {
+  "id": "t035-luvscent-japan-20260426",
+  "trend_id": "t035",
+  "date": "2026-04-26",
+  "date_approx": false,
+  "source_name": "Have a Good Holiday",
+  "url": "https://www.haveagood-holiday.com/en/articles/luv-scent-fragrance-mist-japan"
+ },
+ {
+  "id": "t012-grandview-sprays-20260901",
+  "trend_id": "t012",
+  "date": "2026-09-01",
+  "date_approx": true,
+  "source_name": "Grand View Research",
+  "url": "https://www.grandviewresearch.com/industry-analysis/home-fragrance-market"
+ },
+ {
+  "id": "t012-newdawn-2027-20261124",
+  "trend_id": "t012",
+  "date": "2026-11-24",
+  "date_approx": false,
+  "source_name": "New Dawn UK",
+  "url": "https://www.newdawnuk.co.uk/blogs/home-fragrances-blog/home-fragrance-trends-2027"
+ },
+ {
+  "id": "t079-laundrin-minttea-20260716",
+  "trend_id": "t079",
+  "date": "2026-07-16",
+  "date_approx": false,
+  "source_name": "Have a Good Holiday",
+  "url": "https://www.haveagood-holiday.com/en/articles/laundrin-mint-tea-fragrance-limited-release"
  }
 ]

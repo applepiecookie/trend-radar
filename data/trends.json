@@ -362,7 +362,7 @@
   "published": "2026-10",
   "category": "Product format",
   "trend": "Scent expands into home & rituals",
-  "summary": "Fall report: fragrance is used to build atmosphere through candles, incense, home fragrance and layering rituals.",
+  "summary": "Fall report: fragrance is used to build atmosphere through candles, incense, home fragrance and layering rituals. Sprays are the largest home format worldwide at 29.3% of 2026 sales (Grand View Research).",
   "angle": "Line extension into home scent.",
   "source_type": "News & industry",
   "source_name": "Scentbird",
@@ -376,7 +376,7 @@
    "rituals",
    "candles"
   ],
-  "idea": "Extend the best-selling scent into a room spray or reed diffuser.",
+  "idea": "Lead with sprays, the biggest global format, which The Eden already covers; then extend a best-selling scent into a reed diffuser.",
   "saff": {
    "status": "Covered",
    "products": [
@@ -2769,6 +2769,40 @@
     "8 ml & 2 ml sizes"
    ],
    "note": "SAFF already sells 8 ml and 2 ml sizes, but could frame them more clearly as value."
+  }
+ },
+ {
+  "id": "t089",
+  "found": "2026-12-21",
+  "published": "2026-12",
+  "segment": "Body & personal care",
+  "category": "Product format",
+  "trend": "Workout mists made for sweat",
+  "summary": "Snif and Ulta launched three 'Movement Mists' for cardio, toning and strength, with a cooling element and about 10% fragrance oil ($38, or $15 mini). In Snif's own test, 32 of 33 people still smelled it after training.",
+  "angle": "Indonesian media already list local perfumes for sport, but the picks we found are regular perfumes, not mists made for sweat.",
+  "idea": "Sell a gym-bag set now: Reign of Solaris Deo with an 8 ml Kie Raha. Then test a cooling post-workout Cloud Mist, with a sweat wear test before any claim.",
+  "source_type": "News & industry",
+  "source_name": "Forbes via Yahoo Finance, Beauty Packaging",
+  "url": "https://finance.yahoo.com/media-advertising/articles/gym-fragrances-newest-frontier-brands-184631509.html",
+  "strength": "Medium",
+  "status": "New",
+  "stage": "Lead market",
+  "local_fit": 3,
+  "keywords": [
+   "body mist",
+   "cooling",
+   "deodorant",
+   "longevity"
+  ],
+  "saff": {
+   "status": "Partial",
+   "products": [
+    "Reign of Solaris Deo",
+    "Kie Raha",
+    "8 ml & 2 ml sizes",
+    "Irai Leima"
+   ],
+   "note": "SAFF has deos and fresh scents in small sizes, but nothing sold for sport; Popbela once listed Irai Leima as a sport pick."
   }
  }
 ]
