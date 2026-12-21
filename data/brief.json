@@ -1,6 +1,6 @@
 {
- "date": "2026-12-21",
- "one_line": "Milk-tea scents now win awards in Southeast Asia, so lead with Sonnet 116 and Annabel Lee as SAFF's tea mists while BTS week sells 8 ml kits.",
+ "date": "2026-12-22",
+ "one_line": "Asia now sets the scent agenda: young buyers want tea, local desserts and calm, so SAFF's tea Cloud Mists and The Eden should lead January content.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -221,6 +221,15 @@
      "title": "Alcohol-free is a gap",
      "text": "Water-based and alcohol-free fragrance is rising abroad and suits halal-minded and sensitive-skin shoppers. SAFF has body care, but no alcohol-free fragrance.",
      "products": []
+    },
+    {
+     "title": "Body Potion as a perfume primer",
+     "text": "Suppliers now sell alcohol-free primers to make perfume last. SAFF's Body Potions can be told as that first step.",
+     "products": [
+      "Serenade on French Riviera Body Potion",
+      "Echoes of Irai Leima Body Potion",
+      "Loui's Lullaby Body Potion"
+     ]
     }
    ]
   },
@@ -248,6 +257,13 @@
      "text": "Young Chinese buyers are driving incense and aromatherapy sales online. The Eden has no incense-style scent yet; Maleali shows the palo santo mood.",
      "products": [
       "Maleali",
+      "Quinta da Regaleira"
+     ]
+    },
+    {
+     "title": "Scent moves to the desk",
+     "text": "Young Asian buyers scent desks, cars and entryways with small mists. The Eden's Ambience Mist could come in a desk size.",
+     "products": [
       "Quinta da Regaleira"
      ]
     }
@@ -348,7 +364,7 @@
   {
    "id": "a16",
    "action": "Show Body Potion as the base layer",
-   "detail": "Before rivals own the idea, show S.O.F.R, Irai Leima and Loui Body Potions as the step under their Extraits, with a simple 'lotion first, perfume second' guide.",
+   "detail": "Show S.O.F.R, Irai Leima and Loui Body Potions as the 'primer' step under their Extraits, with a simple 'lotion first, perfume second' longevity guide.",
    "type": "Content",
    "horizon": "Now",
    "effort": "S",
@@ -359,7 +375,8 @@
     "Loui's Lullaby Body Potion"
    ],
    "trend_ids": [
-    "t048"
+    "t048",
+    "t091"
    ],
    "metric": "Body Potion + Extrait baskets"
   },
@@ -664,6 +681,23 @@
     "t001"
    ],
    "metric": "Kie Raha page views and add-to-cart vs December"
+  },
+  {
+   "id": "a22",
+   "action": "Desk-size Eden mist test",
+   "detail": "Test a small Quinta da Regaleira Ambience Mist told as a 'desk reset' for office workers; check interest with a pre-order or sampling post.",
+   "type": "NPD brief + Content",
+   "horizon": "Next",
+   "effort": "S",
+   "team": "Prodev · Packdev · Marketing",
+   "products": [
+    "Quinta da Regaleira"
+   ],
+   "trend_ids": [
+    "t090",
+    "t058"
+   ],
+   "metric": "Pre-order or sample sign-ups; desk-size cost note"
   }
  ],
  "moments": [
@@ -839,7 +873,9 @@
   "White peach moving from tea drinks into local perfume and body mist launches.",
   "Vietnamese tea-and-milk brands (Longtien, BLVNC pocket perfumes) spreading across Southeast Asia.",
   "Whether the 2028 halal deadline for cosmetics holds, and which rivals start using halal as a selling point.",
-  "Workout mists reaching Asia, and local brands moving from 'perfumes for sport' lists to products made for sweat."
+  "Workout mists reaching Asia, and local brands moving from 'perfumes for sport' lists to products made for sweat.",
+  "Desk, car and entryway scents from Asian brands, and whether Indonesian brands launch desk-size mists.",
+  "Alcohol-free perfume primers and 'longevity prep' steps reaching local brands."
  ],
  "coverage": "Open web only: news, retail listings, review sites and published data. X, TikTok, Instagram and Shopee are not read directly, so social buzz is under-represented. Product facts come from SAFF's own product list (names and notes only).",
  "sources": [
@@ -1604,6 +1640,36 @@
    "source": "Forbes via Yahoo Finance (18 Dec 2026)",
    "url": "https://finance.yahoo.com/media-advertising/articles/gym-fragrances-newest-frontier-brands-184631509.html",
    "confidence": "Editorial"
+  },
+  {
+   "item": "Asian dessert gourmands (Eurofragance)",
+   "source": "Inside Retail Asia (13 Nov 2026)",
+   "url": "https://insideretail.asia/2026/11/13/how-local-brands-and-consumer-tastes-are-disrupting-asias-fragrance-market/",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "Sweet miso 2027 flavour",
+   "source": "Beverage Industry (19 Nov 2026)",
+   "url": "https://www.bevindustry.com/articles/98846-torani-names-sweet-miso-its-2027-flavor-of-the-year",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "Alcohol-free perfume primers",
+   "source": "Premium Beauty News (19 Oct 2026)",
+   "url": "https://www.premiumbeautynews.com/en/beautyworld-middle-east-stands-out,28373",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "Desk and healing scent searches",
+   "source": "ÉDELSKIN (23 Oct 2026)",
+   "url": "https://edelskin.com/journal/fragrance-for-yourself-xiaohongshu-mood-scents-2026",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "Young incense buyers in China",
+   "source": "Global Times (18 Nov 2026)",
+   "url": "https://www.globaltimes.cn/page/202611/1374573.shtml",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
@@ -1685,7 +1751,7 @@
  "segments": [
   {
    "name": "Fragrance",
-   "message": "Tea and latte scents have gone local, where Sonnet 116 is SAFF's edge; osmanthus, white peach, coconut and pandan are still open. Sweet gourmands are tiring, so the next twist is tea, green or lightly salty, not sweeter.",
+   "message": "Tea and latte scents have gone local, where Sonnet 116 is SAFF's edge; osmanthus, coconut and pandan are still open. The next gourmand twist is Asian desserts or a pinch of salt, not more sugar.",
    "happening": [
     {
      "text": "Chagee's floral milk teas (osmanthus oolong, jasmine, gardenia) became a Jakarta habit after its 2025 opening at PIK Avenue.",
@@ -1693,19 +1759,19 @@
      "url": "https://www.popbela.com/lifestyle/food/menu-unggulan-chagee-00-9z5cw-49g0x5/amp"
     },
     {
-     "text": "Vietnam's Longtien won Gold at the 2026 Artisan Fragrance Awards with a green tea, milk and cream scent.",
-     "source": "Mustsharenews",
-     "url": "https://mustsharenews.com/longtien-blvnc-fragrance-brands/"
-    },
-    {
      "text": "At least five local brands now sell coffee-latte perfumes, incl. Scarlett Caramel Latte and Mykonos Chai Crema Latte.",
      "source": "IDN Times",
      "url": "https://www.idntimes.com/men/grooming/rekomendasi-parfum-lokal-aroma-coffee-latte-c1c2-01-491ts-f0z3nb"
     },
     {
-     "text": "McCormick named hojicha its 2027 flavour; white peach rose 106% on US drink menus in a year.",
-     "source": "FoodNavigator",
-     "url": "https://www.foodnavigator.com/Article/2026/12/17/2027-beverage-trends-reshaping-how-consumers-drink/"
+     "text": "Eurofragance says Asian gourmands now draw on pandan cake, kue lapis and onde-onde.",
+     "source": "Inside Retail Asia",
+     "url": "https://insideretail.asia/2026/11/13/how-local-brands-and-consumer-tastes-are-disrupting-asias-fragrance-market/"
+    },
+    {
+     "text": "Torani made sweet miso its 2027 flavour; 'miso caramel' searches rose 107% in a year.",
+     "source": "Beverage Industry",
+     "url": "https://www.bevindustry.com/articles/98846-torani-names-sweet-miso-its-2027-flavor-of-the-year"
     }
    ],
    "saff_has": [
@@ -1727,7 +1793,7 @@
   },
   {
    "name": "Body & personal care",
-   "message": "Body care is turning into fragrance. Mists, lotions and even deodorant are now bought for their scent, and SAFF already makes all three in its Extrait scents.",
+   "message": "Body care is turning into fragrance, and the newest step is a 'primer' that makes perfume last. SAFF's Body Potions can play that role under the matching Extrait today.",
    "happening": [
     {
      "text": "Local brand Botanical Essentials launched an alcohol-free hair & body mist at Rp189k, in milk bun and matcha mochi scents.",
@@ -1735,9 +1801,9 @@
      "url": "https://www.popbela.com/beauty/hair/botanical-essentials-luncurkan-hair-body-moodshake-mist-00-9z5cw-lnynqd"
     },
     {
-     "text": "Snif and Ulta launched $38 workout mists with about 10% fragrance oil, a cooling element and a scent per exercise type.",
-     "source": "Forbes via Yahoo Finance",
-     "url": "https://finance.yahoo.com/media-advertising/articles/gym-fragrances-newest-frontier-brands-184631509.html"
+     "text": "Suppliers at Beautyworld Middle East showed four alcohol-free perfume primers to extend wear.",
+     "source": "Premium Beauty News",
+     "url": "https://www.premiumbeautynews.com/en/beautyworld-middle-east-stands-out,28373"
     },
     {
      "text": "36% of consumers use deodorant beyond the underarm, led by 16–35s; a third want more premium scent.",
@@ -1769,7 +1835,7 @@
   },
   {
    "name": "Home fragrance",
-   "message": "Home fragrance in Indonesia is a growing, fresh-scent market, and incense is turning young in China. Tell The Eden room by room, with a candle for gifting, then test an incense-style evening mist.",
+   "message": "Indonesian home fragrance grows 7.5% a year, and Asian young buyers now scent desks, cars and evenings with incense. The Eden can win with room stories and small desk-size mists.",
    "happening": [
     {
      "text": "Market forecast: USD 212.7M (2026) to USD 305M (2031), 7.5% a year; fresh/citrus and candles lead.",
@@ -1782,14 +1848,14 @@
      "url": "https://momsmoney.kontan.co.id/news/tren-scentscaping-2026-cara-simpel-bikin-rumah-terasa-lebih-nyaman-dan-rileks"
     },
     {
-     "text": "Local reed diffuser refills sell on Shopee from about Rp 27k, with tea and jasmine scents.",
-     "source": "HaiBunda",
-     "url": "https://haibunda.com/rekomendasi-produk/9-rekomendasi-reed-diffuser-lokal-yang-wanginya-enak-tahan-lama-395967"
+     "text": "Xiaohongshu searches for 'desk scents' rose 156% and 'healing scents' 371% around Double 11.",
+     "source": "ÉDELSKIN",
+     "url": "https://edelskin.com/journal/fragrance-for-yourself-xiaohongshu-mood-scents-2026"
     },
     {
-     "text": "Livestream sales of Chinese incense and aromatherapy rose 461% in early 2026; over 60% of buyers are young.",
-     "source": "People's Daily Online",
-     "url": "https://en.people.cn/n3/2026/1110/c90000-20517433.html"
+     "text": "Ages 25–34 place 68.4% of online incense orders in China; incense tops Douyin's fragrance sales.",
+     "source": "Global Times",
+     "url": "https://www.globaltimes.cn/page/202611/1374573.shtml"
     }
    ],
    "saff_has": [
@@ -1797,11 +1863,12 @@
    ],
    "gaps": [
     "No candle",
-    "No calming bedroom scent",
+    "No desk or car size",
     "No incense-style evening scent"
    ],
    "action_ids": [
     "a5",
+    "a22",
     "a19"
    ]
   },

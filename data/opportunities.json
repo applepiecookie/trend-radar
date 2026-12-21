@@ -1047,5 +1047,56 @@
    "Loui's Lullaby Hand Potion"
   ],
   "gap": "A care claim (e.g. barrier or brightening) on SAFF hand care"
+ },
+ {
+  "id": "o38",
+  "segment": "Home fragrance",
+  "rank": 5,
+  "name": "Eden Desk Reset Mist",
+  "timing": "Test next",
+  "format": "Small Ambience Mist (about 30 ml)",
+  "price": "Entry price, below full Eden mists",
+  "notes": [
+   "litsea and daffodil from Quinta da Regaleira",
+   "light, tea-fresh twist optional"
+  ],
+  "packaging": "Slim desk-size bottle that fits a pencil cup",
+  "target": "Office workers and students",
+  "why": "Xiaohongshu searches for desk scents rose 156% and healing scents 371%. Young buyers now scent small personal spaces, not whole homes.",
+  "trend_ids": [
+   "t090",
+   "t058",
+   "t003"
+  ],
+  "builds_on": [
+   "Quinta da Regaleira"
+  ],
+  "gap": "A desk-size home scent told for work and study"
+ },
+ {
+  "id": "o39",
+  "segment": "Body & personal care",
+  "rank": 10,
+  "name": "Body Potion Scent Primer",
+  "timing": "Act now",
+  "format": "Existing Body Potion, re-told as primer",
+  "price": "Current price; bundle with matching Extrait",
+  "notes": [
+   "same scent as the matching Extrait"
+  ],
+  "packaging": "Existing pack; add a 'step 1: primer' sticker in sets",
+  "target": "Buyers who say perfume fades",
+  "why": "Suppliers now sell alcohol-free primers to extend wear. Longevity is the top purchase driver for Indonesian perfume buyers.",
+  "trend_ids": [
+   "t091",
+   "t048",
+   "t044"
+  ],
+  "builds_on": [
+   "Serenade on French Riviera Body Potion",
+   "Echoes of Irai Leima Body Potion",
+   "Loui's Lullaby Body Potion"
+  ],
+  "gap": "A longevity primer claim and step in the routine"
  }
 ]

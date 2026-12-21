@@ -1800,7 +1800,7 @@
   "source_type": "News & industry",
   "source_name": "People's Daily Online",
   "url": "https://en.people.cn/n3/2026/1110/c90000-20517433.html",
-  "strength": "Medium",
+  "strength": "Strong",
   "status": "Ongoing",
   "stage": "Lead market",
   "local_fit": 2,
@@ -2507,7 +2507,7 @@
   "source_name": "Candle Shack",
   "url": "https://candle-shack.co.uk/blogs/all-blogs/fragrance-trends-2027",
   "strength": "Early",
-  "status": "New",
+  "status": "Ongoing",
   "stage": "Upstream",
   "local_fit": 2,
   "keywords": [
@@ -2624,21 +2624,22 @@
   "segment": "Fragrance",
   "category": "Scent & notes",
   "trend": "Salty, savoury twists on gourmands",
-  "summary": "Perfumers tip 'salty gourmand' notes and skin scents for 2027 as sweet gourmands tire. Food forecasts point the same way: black garlic is MorganMyers' 2027 flavour and tangy, zesty profiles are rising.",
+  "summary": "Perfumers tip 'salty gourmand' notes and skin scents for 2027 as sweet gourmands tire. Food forecasts point the same way: black garlic is MorganMyers' 2027 flavour and tangy, zesty profiles are rising. Torani made sweet miso its 2027 flavour; 'miso caramel' searches rose 107%.",
   "angle": "A less-sweet, savoury edge lets SAFF stay in gourmands without adding more sugar to the range.",
   "idea": "Brief a light sea-salt and toasted-rice twist on Sonnet 116's rice and milk accord as a small less-sweet test.",
   "source_type": "News & industry",
   "source_name": "W Magazine",
   "url": "https://www.wmagazine.com/beauty/fragrance-trends-2027-perfume",
-  "strength": "Early",
-  "status": "New",
+  "strength": "Medium",
+  "status": "Ongoing",
   "stage": "Upstream",
   "local_fit": 2,
   "keywords": [
    "sea salt",
    "gourmand",
    "rice",
-   "skin scent"
+   "skin scent",
+   "caramel"
   ],
   "saff": {
    "status": "Watch",
@@ -2803,6 +2804,71 @@
     "Irai Leima"
    ],
    "note": "SAFF has deos and fresh scents in small sizes, but nothing sold for sport; Popbela once listed Irai Leima as a sport pick."
+  }
+ },
+ {
+  "id": "t090",
+  "found": "2026-12-22",
+  "published": "2026-10",
+  "segment": "Home fragrance",
+  "category": "Consumer behavior",
+  "trend": "Desk and personal-space scents",
+  "summary": "On Xiaohongshu, searches for 'desk scents' rose 156% and 'healing scents' 371% around Double 11; entryway (+49%) and car scents (+24%) also grew.",
+  "angle": "Young buyers scent small personal spaces, not whole homes, which suits small, giftable formats at lower prices.",
+  "idea": "Test a small desk-size Quinta da Regaleira Ambience Mist sold as a 'desk reset' spray for office workers.",
+  "source_type": "TikTok & IG",
+  "source_name": "ÉDELSKIN (Xiaohongshu data)",
+  "url": "https://edelskin.com/journal/fragrance-for-yourself-xiaohongshu-mood-scents-2026",
+  "strength": "Early",
+  "status": "New",
+  "stage": "Lead market",
+  "local_fit": 2,
+  "keywords": [
+   "desk scent",
+   "car fragrance",
+   "home fragrance",
+   "tea"
+  ],
+  "saff": {
+   "status": "Partial",
+   "products": [
+    "Quinta da Regaleira",
+    "Isola Bella"
+   ],
+   "note": "The Eden mists can scent a desk, but none is sized or told for a desk or car."
+  }
+ },
+ {
+  "id": "t091",
+  "found": "2026-12-22",
+  "published": "2026-10",
+  "segment": "Body & personal care",
+  "category": "Product format",
+  "trend": "Alcohol-free primers that boost longevity",
+  "summary": "At Beautyworld Middle East (62,130 visitors), suppliers showed four alcohol-free perfume primers and alcohol-free scented balms to extend wear.",
+  "angle": "Longevity is the top purchase driver in Indonesia; a 'prep' step sold with the Extrait gives SAFF a proof point without a new scent.",
+  "idea": "Position the Body Potions as the scent primer under the matching Extrait, and brief an unscented alcohol-free primer as a later test.",
+  "source_type": "News & industry",
+  "source_name": "Premium Beauty News",
+  "url": "https://www.premiumbeautynews.com/en/beautyworld-middle-east-stands-out,28373",
+  "strength": "Early",
+  "status": "New",
+  "stage": "Upstream",
+  "local_fit": 3,
+  "keywords": [
+   "fragrance primer",
+   "alcohol-free",
+   "longevity",
+   "body lotion"
+  ],
+  "saff": {
+   "status": "Partial",
+   "products": [
+    "Serenade on French Riviera Body Potion",
+    "Echoes of Irai Leima Body Potion",
+    "Loui's Lullaby Body Potion"
+   ],
+   "note": "Body Potions can act as a base layer but are not sold as a longevity primer."
   }
  }
 ]
