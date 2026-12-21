@@ -2679,5 +2679,96 @@
    ],
    "note": "Annabel Lee (lychee tea, pear) and Ostara (passionfruit, pear) are the closest; no peach note in the range."
   }
+ },
+ {
+  "id": "t086",
+  "found": "2026-12-21",
+  "published": "2026-10",
+  "segment": "Market & consumer",
+  "category": "Market & competitors",
+  "trend": "Halal deadline for cosmetics moves to 2028",
+  "summary": "PP 40/2026 extends the halal phase-in, cosmetics included, to 17 October 2028, two years later than planned. The halal agency head was still pushing for stricter enforcement in December.",
+  "angle": "Certified brands can use halal as a selling point for two more years before it becomes the minimum for everyone.",
+  "idea": "Review ingredient documents and halal wording across the body-care range first, then agree one approved line for product pages before Ramadan 2027.",
+  "source_type": "News & industry",
+  "source_name": "Investortrust",
+  "url": "https://investortrust.id/business/125174/bpjph-klaim-siap-babe-haikal-protes-wajib-halal-mundur-ke-2028",
+  "strength": "Strong",
+  "status": "New",
+  "stage": "Mainstream",
+  "local_fit": 3,
+  "keywords": [
+   "halal",
+   "body care"
+  ],
+  "saff": {
+   "status": "Context",
+   "products": [
+    "Loui's Lullaby Body Potion",
+    "Ode to Ostara Hand Potion"
+   ],
+   "note": "A rule change for the whole market; certification status is not part of the public product list."
+  }
+ },
+ {
+  "id": "t087",
+  "found": "2026-12-21",
+  "published": "2026-12",
+  "segment": "Market & consumer",
+  "category": "Market & competitors",
+  "trend": "Faster BPOM review for perfume and kits",
+  "summary": "BPOM Regulation 20/2026, in force since 3 November, sets a 3-working-day review for perfume and cosmetic kits, against 14 days for most products.",
+  "angle": "Gift sets and limited scents can follow a moment more closely, for SAFF and for rivals.",
+  "idea": "Plan a Ramadan kit of an 8 ml Extrait plus Loui's Lullaby Body Potion, and check the new kit rules with Regulatory before fixing the launch date.",
+  "source_type": "News & industry",
+  "source_name": "Product Registration Indonesia",
+  "url": "https://productregistrationindonesia.com/id/regulatory-updates/perbpom-20-2026-indonesias-new-cosmetic-notification-procedure/",
+  "strength": "Medium",
+  "status": "New",
+  "stage": "Mainstream",
+  "local_fit": 3,
+  "keywords": [
+   "gift set",
+   "extrait"
+  ],
+  "saff": {
+   "status": "Partial",
+   "products": [
+    "Loui",
+    "Loui's Lullaby Body Potion"
+   ],
+   "note": "SAFF has the small sizes and body care to build kits from; the new review time makes them quicker to plan."
+  }
+ },
+ {
+  "id": "t088",
+  "found": "2026-12-21",
+  "published": "2026-12",
+  "segment": "Market & consumer",
+  "category": "Consumer behavior",
+  "trend": "Shoppers spend more but save less",
+  "summary": "Bank Indonesia's November survey: confidence eased to 119.7, spending rose to 74.1% of income and saving fell to 15.9%. Populix's own index dropped 6.17 points to 48.73.",
+  "angle": "People are still buying, but with a thinner cushion, so small sizes and clear value matter more than big-ticket launches.",
+  "idea": "Lead January listings with 8 ml Extraits and show a price per wear, using Loui and Ostara as the entry scents.",
+  "source_type": "Research & surveys",
+  "source_name": "Katadata / Bank Indonesia",
+  "url": "https://katadata.co.id/finansial/makro/6b17863c956ca/survei-bi-optimisme-konsumen-melandai-tipis-ke-119-7",
+  "strength": "Medium",
+  "status": "New",
+  "stage": "Mainstream",
+  "local_fit": 2,
+  "keywords": [
+   "8 ml",
+   "value"
+  ],
+  "saff": {
+   "status": "Partial",
+   "products": [
+    "Loui",
+    "Ostara",
+    "8 ml & 2 ml sizes"
+   ],
+   "note": "SAFF already sells 8 ml and 2 ml sizes, but could frame them more clearly as value."
+  }
  }
 ]

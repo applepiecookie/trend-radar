@@ -452,7 +452,7 @@
   {
    "id": "a4",
    "action": "8 ml discovery sets: holiday, then Ramadan",
-   "detail": "Build a 3–4 scent 8 ml set for Harbolnas and Christmas now, with an optional clip-on charm sleeve; re-skin it for Ramadan & Lebaran 2027 with a Body or Hand Potion.",
+   "detail": "Build a 3–4 scent 8 ml set for Harbolnas and Christmas now, with an optional clip-on charm sleeve; re-skin it for Ramadan & Lebaran 2027 with a Body or Hand Potion. BPOM now reviews perfume and kits in 3 working days; check the kit rules early.",
    "type": "Bundle + Pack",
    "horizon": "Now",
    "effort": "M",
@@ -466,7 +466,8 @@
     "t036",
     "t042",
     "t011",
-    "t076"
+    "t076",
+    "t087"
    ],
    "metric": "Sets launched by mid-Jan 2027; share of new customers buying a set"
   },
@@ -690,6 +691,12 @@
    "action_id": "a1"
   },
   {
+   "date": "2027-01-30",
+   "label": "EXO's Kai and Sehun fancon at BCIS Ancol",
+   "relevance": "Third K-pop weekend in January; keep concert kits in stock all month.",
+   "action_id": "a1"
+  },
+  {
    "date": "2027-02-05",
    "label": "Maroon 5 at Indonesia Arena, GBK",
    "relevance": "Moved from JIS to Indonesia Arena; first big show of 2027, longevity proof again.",
@@ -785,6 +792,10 @@
   {
    "title": "Solids may be early for SEA",
    "text": "A Philippine perfumer dropped a solid line after surveys showed buyers still prefer sprays; test solids in small runs first."
+  },
+  {
+   "title": "Halal delay is not a pass",
+   "text": "Cosmetics now have until October 2028, but enforcement pressure continues; keep ingredient documents and halal wording in order."
   }
  ],
  "watch": [
@@ -823,7 +834,8 @@
   "Floral drinks (rose, jasmine, elderflower) spreading in 2027 beverage launches, a cue for melati and tea mists.",
   "Berry, pomegranate and saffron notes in local year-end and Ramadan launches.",
   "White peach moving from tea drinks into local perfume and body mist launches.",
-  "Vietnamese tea-and-milk brands (Longtien, BLVNC pocket perfumes) spreading across Southeast Asia."
+  "Vietnamese tea-and-milk brands (Longtien, BLVNC pocket perfumes) spreading across Southeast Asia.",
+  "Whether the 2028 halal deadline for cosmetics holds, and which rivals start using halal as a selling point."
  ],
  "coverage": "Open web only: news, retail listings, review sites and published data. X, TikTok, Instagram and Shopee are not read directly, so social buzz is under-represented. Product facts come from SAFF's own product list (names and notes only).",
  "sources": [
@@ -1564,6 +1576,24 @@
    "source": "Rising Trends (updated 18 Dec 2026)",
    "url": "https://www.risingtrends.co/trends/fragrance-trends-2027",
    "confidence": "Search data"
+  },
+  {
+   "item": "Halal deadline for cosmetics moved to 2028",
+   "source": "Investortrust (10 Dec 2026)",
+   "url": "https://investortrust.id/business/125174/bpjph-klaim-siap-babe-haikal-protes-wajib-halal-mundur-ke-2028",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "BPOM Regulation 20/2026: 3-day review for perfume and kits",
+   "source": "Product Registration Indonesia (4 Dec 2026)",
+   "url": "https://productregistrationindonesia.com/id/regulatory-updates/perbpom-20-2026-indonesias-new-cosmetic-notification-procedure/",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "January 2027 K-pop dates",
+   "source": "Hipwee (1 Dec 2026)",
+   "url": "https://www.hipwee.com/showbiz/konser-k-pop-di-indonesia-2027/",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
@@ -1808,7 +1838,7 @@
   },
   {
    "name": "Market & consumer",
-   "message": "SAFF slipped to #5 on Shopee in Q3 (2.44%), yet men's perfume is the fastest-growing online FMCG category. A men's edit and ready-made bundles on Shopee and TikTok Shop are the quickest ways back.",
+   "message": "SAFF slipped to #5 on Shopee in Q3 (2.44%), yet men's perfume is the fastest-growing online FMCG category (+306% in 2022–2025). A men's edit and ready-made bundles on Shopee and TikTok Shop are the quickest ways back.",
    "happening": [
     {
      "text": "Shopee Q3 2026: Mykonos 5.47%, Scarlett 4.85%, HMNS 3.71%, Octarine 3.02%, SAFF 2.44% (#5, from #4).",
@@ -1816,9 +1846,9 @@
      "url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6b0fc0e23494b/10-merek-parfum-terlaris-di-shopee-indonesia-kuartal-iii-2026"
     },
     {
-     "text": "Harbolnas 2026 gives local brands six of its seven days and a Rp40T target; men's perfume online sales grew 306% in 2022–2025.",
-     "source": "BCA Sekuritas / IQPlus",
-     "url": "https://bcasekuritas.co.id/latest-news/news/kemendag-harbolnas-2026-bidik-transaksi-rp40-triliun"
+     "text": "The halal deadline for cosmetics moved two years, from October 2026 to October 2028.",
+     "source": "Investortrust",
+     "url": "https://investortrust.id/business/125174/bpjph-klaim-siap-babe-haikal-protes-wajib-halal-mundur-ke-2028"
     },
     {
      "text": "Gift sets and hampers sold online rose 133% quarter on quarter in Q1 2026.",
