@@ -1,6 +1,6 @@
 {
- "date": "2026-12-22",
- "one_line": "Asia now sets the scent agenda: young buyers want tea, local desserts and calm, so SAFF's tea Cloud Mists and The Eden should lead January content.",
+ "date": "2026-12-23",
+ "one_line": "Osmanthus has reached a Rp69k local EDP, so brief SAFF's osmanthus milk tea mist now, before tea florals turn mass.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -38,7 +38,7 @@
   },
   {
    "title": "Tea is SAFF's Cloud Mist signature; osmanthus is the next tea",
-   "text": "Premium tea bars made osmanthus oolong a Jakarta cue, and a Vietnamese milk-tea scent won Gold in 2026. SAFF's mists already use iced lychee tea, kyobancha and fukamushicha.",
+   "text": "Premium tea bars made osmanthus oolong a Jakarta cue, and Octarine now sells osmanthus in a Rp69k EDP. SAFF's mists already use iced lychee tea, kyobancha and fukamushicha.",
    "so_what": "Market the mists as a tea collection now; brief an osmanthus-oolong mist as the next one rather than entering crowded matcha.",
    "products": [
     "Annabel Lee",
@@ -139,11 +139,12 @@
     },
     {
      "title": "Asian flavours are next",
-     "text": "2027 food and drink forecasts name pandan, coconut, hojicha, calamansi and burnt honey, and coconut perfume searches are up 478% in the US. SAFF has rice and milk in Sonnet 116, honey in Kirithra and yuzu in Morfosia, but no pandan or coconut yet.",
+     "text": "2027 forecasts name pandan, coconut, hojicha, calamansi and burnt honey; coconut perfume searches are up 478% in the US. Local press lists Coco as a coconut pick; Sonnet 116 has rice and milk, Kirithra honey, Morfosia yuzu, but no pandan yet.",
      "products": [
       "Sonnet 116",
       "Kirithra",
-      "Morfosia"
+      "Morfosia",
+      "Coco"
      ]
     },
     {
@@ -472,7 +473,7 @@
   {
    "id": "a4",
    "action": "8 ml discovery sets: holiday, then Ramadan",
-   "detail": "Build a 3–4 scent 8 ml set for Harbolnas and Christmas now, with an optional clip-on charm sleeve; re-skin it for Ramadan & Lebaran 2027 with a Body or Hand Potion. BPOM now reviews perfume and kits in 3 working days; check the kit rules early.",
+   "detail": "Build a 3–4 scent 8 ml set for Harbolnas and Christmas now, with an optional clip-on charm sleeve; re-skin it for Ramadan & Lebaran 2027 with a Body or Hand Potion. BPOM now reviews perfume and kits in 3 working days; check the kit rules early. Before sign-off, check each set at Shopee thumbnail size and that it opens with one hand.",
    "type": "Bundle + Pack",
    "horizon": "Now",
    "effort": "M",
@@ -487,42 +488,12 @@
     "t042",
     "t011",
     "t076",
-    "t087"
+    "t087",
+    "t023",
+    "t083",
+    "t051"
    ],
    "metric": "Sets launched by mid-Jan 2027; share of new customers buying a set"
-  },
-  {
-   "id": "a11",
-   "action": "Test packs at thumbnail size",
-   "detail": "Before signing off any new pack or set, check it at Shopee/Tokopedia thumbnail size next to Mykonos, Scarlett and HMNS listings, and check it opens and sprays easily with one hand.",
-   "type": "Research",
-   "horizon": "Now",
-   "effort": "S",
-   "team": "Packdev",
-   "products": [],
-   "trend_ids": [
-    "t023",
-    "t083"
-   ],
-   "metric": "Every new pack reviewed at thumbnail size"
-  },
-  {
-   "id": "a15",
-   "action": "Refillable 8 ml charm case",
-   "detail": "Brief a refillable 8 ml travel case that clips onto a bag like a charm; refill pumps for purse-size necks exist off the shelf, and beauty bag charms are a growing accessory. Lighter, refillable packs and 10 ml travel sprays are among Paris Packaging Week's 2027 finalists. Aptar's Nomad Refill already fills a 10 ml travel spray from the full bottle in under five seconds.",
-   "type": "NPD",
-   "horizon": "Later",
-   "effort": "L",
-   "team": "Packdev",
-   "products": [
-    "8 ml & 2 ml sizes"
-   ],
-   "trend_ids": [
-    "t051",
-    "t025",
-    "t076"
-   ],
-   "metric": "Case brief; refill repurchase rate after launch"
   },
   {
    "id": "a13",
@@ -569,7 +540,7 @@
   {
    "id": "a7",
    "action": "Osmanthus milk tea mist",
-   "detail": "Brief an osmanthus-oolong milk tea Cloud Mist as the next 'drink you can wear', building on Sonnet 116's tea + milk base; keep it sheer and panel-test for 'too heavy'. Add a white peach oolong variant to the same panel.",
+   "detail": "Brief an osmanthus-oolong milk tea Cloud Mist on Sonnet 116's tea + milk base. Octarine already puts osmanthus in a Rp69k EDP, so move before it turns mass; keep it sheer, panel-test for 'too heavy', and add a white peach oolong variant.",
    "type": "NPD",
    "horizon": "Next",
    "effort": "M",
@@ -645,26 +616,6 @@
    "metric": "Brief approved; panel liking score"
   },
   {
-   "id": "a20",
-   "action": "Melati edit for year-end gifting",
-   "detail": "Keep the jasmine sambac Extraits grouped on one banner and in a short video for Christmas and New Year gifting; jasmine is also a named 2027 drink flavour.",
-   "type": "Merchandising + Content",
-   "horizon": "Now",
-   "effort": "S",
-   "team": "Marketing · Copywriting",
-   "products": [
-    "Rae Nira",
-    "Alencine",
-    "S.O.F.R",
-    "Eulalie"
-   ],
-   "trend_ids": [
-    "t072",
-    "t028"
-   ],
-   "metric": "Listing views and add-to-cart for the four scents, 17–31 Dec vs 10–16 Dec"
-  },
-  {
    "id": "a21",
    "action": "Aqua Splash look for Kie Raha",
    "detail": "Pantone's 2027 colour is a watery blue-green. Shoot Kie Raha (yuzu, cajuput, aquamare) on aqua backgrounds for January content and test an aqua 8 ml sleeve.",
@@ -698,6 +649,23 @@
     "t058"
    ],
    "metric": "Pre-order or sample sign-ups; desk-size cost note"
+  },
+  {
+   "id": "a23",
+   "action": "Tell Coco as SAFF's coconut pick",
+   "detail": "A local 2027 trend roundup lists Coco as a coconut-accented Extrait, and coconut tops 2027 scent lists. Use that framing in January content and on Coco's listing, with a fresh, non-sweet angle.",
+   "type": "Content",
+   "horizon": "Now",
+   "effort": "S",
+   "team": "Marketing · Copywriting",
+   "products": [
+    "Coco"
+   ],
+   "trend_ids": [
+    "t078",
+    "t001"
+   ],
+   "metric": "Coco listing views and add-to-cart, Jan vs Dec"
   }
  ],
  "moments": [
@@ -840,7 +808,7 @@
   "Perfume oils and roll-ons (Chanel's 2027 finalist) moving into local brands.",
   "Octarine's rise into Shopee's top 5 (3.02% in Q3) and what drives it.",
   "New concert announcements for early 2027 and whether rivals start positioning products for concerts.",
-  "Osmanthus and tea launches by local brands.",
+  "More local osmanthus launches after Octarine Elixir One (Rp69k EDP).",
   "Coffee perfumes moving from Korea into Southeast Asia.",
   "Alcohol-free and water-based fragrance launches.",
   "Solid perfume or balm launches by local brands.",
@@ -1676,6 +1644,24 @@
    "source": "Katadata / NielsenIQ (8 Dec 2026)",
    "url": "https://katadata.co.id/digital/e-commerce/6b17bb071f689/ramadan-2027-di-tengah-tekanan-ekonomi-nielseniq-ungkap-minat-belanja-konsumen",
    "confidence": "Survey (n=1,510)"
+  },
+  {
+   "item": "Osmanthus and coconut in affordable local perfume picks",
+   "source": "Kucantik (16 Dec 2026)",
+   "url": "https://kucantik.com/2026-12-16/8-tren-parfum-2027-ada-scarlett-hingga-octarine-dengan-harga-mulai-rp60-ribuan",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "2027 scent picks; coconut search growth",
+   "source": "IDN Times (21 Dec 2026)",
+   "url": "https://www.idntimes.com/men/grooming/7-aroma-parfum-yang-diprediksi-bakal-populer-di-2027-c1c2-01-ntny8-fdjs9k",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "Aqua Splash beauty and perfume picks",
+   "source": "Who What Wear (17 Dec 2026)",
+   "url": "https://www.whowhatwear.com/beauty/makeup/pantone-color-of-the-year-2027-aqua-splash-beauty-products",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
@@ -1757,7 +1743,7 @@
  "segments": [
   {
    "name": "Fragrance",
-   "message": "Tea and latte scents have gone local, where Sonnet 116 is SAFF's edge; osmanthus, coconut and pandan are still open. The next gourmand twist is Asian desserts or a pinch of salt, not more sugar.",
+   "message": "Tea florals and coconut are leaving niche: a mass rival already sells osmanthus, and coconut leads 2027 lists. Sonnet 116 and Coco give SAFF a head start; pandan and palm sugar are still open.",
    "happening": [
     {
      "text": "Chagee's floral milk teas (osmanthus oolong, jasmine, gardenia) became a Jakarta habit after its 2025 opening at PIK Avenue.",
@@ -1765,35 +1751,35 @@
      "url": "https://www.popbela.com/lifestyle/food/menu-unggulan-chagee-00-9z5cw-49g0x5/amp"
     },
     {
-     "text": "At least five local brands now sell coffee-latte perfumes, incl. Scarlett Caramel Latte and Mykonos Chai Crema Latte.",
+     "text": "Octarine Elixir One, a Rp69k 50 ml EDP, puts osmanthus in its heart notes.",
+     "source": "Kucantik",
+     "url": "https://kucantik.com/2026-12-16/8-tren-parfum-2027-ada-scarlett-hingga-octarine-dengan-harga-mulai-rp60-ribuan"
+    },
+    {
+     "text": "Coconut, cherry, fig, pistachio and rice-sesame lead 2027 scent picks; US coconut searches rose 478%.",
      "source": "IDN Times",
-     "url": "https://www.idntimes.com/men/grooming/rekomendasi-parfum-lokal-aroma-coffee-latte-c1c2-01-491ts-f0z3nb"
+     "url": "https://www.idntimes.com/men/grooming/7-aroma-parfum-yang-diprediksi-bakal-populer-di-2027-c1c2-01-ntny8-fdjs9k"
     },
     {
      "text": "Eurofragance says Asian gourmands now draw on pandan cake, kue lapis and onde-onde.",
      "source": "Inside Retail Asia",
      "url": "https://insideretail.asia/2026/11/13/how-local-brands-and-consumer-tastes-are-disrupting-asias-fragrance-market/"
-    },
-    {
-     "text": "Torani made sweet miso its 2027 flavour; 'miso caramel' searches rose 107% in a year.",
-     "source": "Beverage Industry",
-     "url": "https://www.bevindustry.com/articles/98846-torani-names-sweet-miso-its-2027-flavor-of-the-year"
     }
    ],
    "saff_has": [
     "Tea already: Sonnet 116 (fukamushicha + rice powder + milk mousse), Annabel Lee (iced lychee tea), Remedia Amoris (kyobancha).",
-    "Coffee in CHNO; jasmine sambac or sampaguita in Rae Nira, Alencine, S.O.F.R and Eulalie.",
-    "Honey in Kirithra, yuzu in Morfosia and Kie Raha, pine and cypress in Alencine."
+    "Coco is listed by local press as a coconut-accented Extrait; CHNO has coffee.",
+    "Jasmine sambac or sampaguita in Rae Nira, Alencine, S.O.F.R and Eulalie; honey in Kirithra."
    ],
    "gaps": [
     "No osmanthus / oolong milk tea",
-    "No coconut, pandan or palm-sugar gourmand",
+    "No pandan or palm-sugar gourmand",
     "No salty sea or dark-tea scent"
    ],
    "action_ids": [
-    "a20",
     "a17",
     "a7",
+    "a23",
     "a8"
    ]
   },
@@ -1898,9 +1884,9 @@
      "url": "https://www.glossy.co/beauty/can-solid-perfume-be-the-next-body-mist/"
     },
     {
-     "text": "US searches for perfume samples rose 50% in a year and for mini perfumes 83% in three months; perfume oils +35%.",
-     "source": "Rising Trends",
-     "url": "https://www.risingtrends.co/trends/fragrance-trends-2027"
+     "text": "Beauty edits for Pantone's 2027 Aqua Splash already include aqua-themed perfumes such as Kayali's Ylang Coco.",
+     "source": "Who What Wear",
+     "url": "https://www.whowhatwear.com/beauty/makeup/pantone-color-of-the-year-2027-aqua-splash-beauty-products"
     }
    ],
    "saff_has": [
@@ -1916,7 +1902,6 @@
    "action_ids": [
     "a4",
     "a21",
-    "a15",
     "a18"
    ]
   },
@@ -1959,8 +1944,7 @@
    "action_ids": [
     "a1",
     "a13",
-    "a6",
-    "a11"
+    "a6"
    ]
   }
  ],

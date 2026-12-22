@@ -2442,7 +2442,7 @@
   "source_type": "Research & surveys",
   "source_name": "Scento (Phia search data), FoodNavigator",
   "url": "https://www.scento.com/blog/fragrance-trends-2027",
-  "strength": "Medium",
+  "strength": "Strong",
   "status": "Ongoing",
   "stage": "Lead market",
   "local_fit": 3,
@@ -2453,12 +2453,13 @@
    "milky"
   ],
   "saff": {
-   "status": "White space",
+   "status": "Partial",
    "products": [
     "Sonnet 116",
-    "Xocolatl"
+    "Xocolatl",
+    "Coco"
    ],
-   "note": "No SAFF scent has a coconut note; Sonnet 116's milk and rice base is the closest starting point."
+   "note": "Local press now lists Coco as a coconut-accented Extrait in its 2027 picks; no coconut mist or gourmand yet."
   }
  },
  {
