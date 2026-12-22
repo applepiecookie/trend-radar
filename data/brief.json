@@ -742,7 +742,7 @@
   {
    "date": "2027-02-08",
    "label": "Ramadan begins (estimate)",
-   "relevance": "Gift-set season; Valentine's Day falls inside Ramadan.",
+   "relevance": "Gift-set season; 81% of shoppers buy before it starts, so sets go live by mid-Jan. Valentine's Day falls inside Ramadan.",
    "action_id": "a4"
   },
   {
@@ -1670,6 +1670,12 @@
    "source": "Global Times (18 Nov 2026)",
    "url": "https://www.globaltimes.cn/page/202611/1374573.shtml",
    "confidence": "Editorial"
+  },
+  {
+   "item": "Ramadan 2027 shopping intent (pre-Ramadan buying, bundling)",
+   "source": "Katadata / NielsenIQ (8 Dec 2026)",
+   "url": "https://katadata.co.id/digital/e-commerce/6b17bb071f689/ramadan-2027-di-tengah-tekanan-ekonomi-nielseniq-ungkap-minat-belanja-konsumen",
+   "confidence": "Survey (n=1,510)"
   }
  ],
  "scent_worlds": [
@@ -1929,9 +1935,9 @@
      "url": "https://investortrust.id/business/125174/bpjph-klaim-siap-babe-haikal-protes-wajib-halal-mundur-ke-2028"
     },
     {
-     "text": "Gift sets and hampers sold online rose 133% quarter on quarter in Q1 2026.",
-     "source": "Kontan / Compas",
-     "url": "https://momsmoney.kontan.co.id/news/belanja-kebutuhan-pokok-makin-ramai-di-marketplace-ngalahin-produk-kecantikan"
+     "text": "81% of city shoppers start Ramadan buying before it begins; bundles drive 73% of last-minute switches (online gift sets were +133% QoQ in Q1).",
+     "source": "Katadata / NielsenIQ",
+     "url": "https://katadata.co.id/digital/e-commerce/6b17bb071f689/ramadan-2027-di-tengah-tekanan-ekonomi-nielseniq-ungkap-minat-belanja-konsumen"
     },
     {
      "text": "TikTok Shop took 47% of beauty e-commerce sales in Q1 2026 vs Shopee's 50%; 12.12 bundles hit top-two bestseller spots.",

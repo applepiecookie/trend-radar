@@ -5430,5 +5430,45 @@
   "date_approx": false,
   "source_name": "ÉDELSKIN",
   "url": "https://edelskin.com/journal/fragrance-for-yourself-xiaohongshu-mood-scents-2026"
+ },
+ {
+  "id": "t069-katadata-ramadan-prebuy-20261208",
+  "trend_id": "t069",
+  "date": "2026-12-08",
+  "date_approx": false,
+  "source_name": "Katadata / NielsenIQ",
+  "url": "https://katadata.co.id/digital/e-commerce/6b17bb071f689/ramadan-2027-di-tengah-tekanan-ekonomi-nielseniq-ungkap-minat-belanja-konsumen"
+ },
+ {
+  "id": "t088-katadata-ramadan-pressure-20261208",
+  "trend_id": "t088",
+  "date": "2026-12-08",
+  "date_approx": false,
+  "source_name": "Katadata / NielsenIQ",
+  "url": "https://katadata.co.id/digital/e-commerce/6b17bb071f689/ramadan-2027-di-tengah-tekanan-ekonomi-nielseniq-ungkap-minat-belanja-konsumen"
+ },
+ {
+  "id": "t020-jakpat-tiktokshop-up-20260218",
+  "trend_id": "t020",
+  "date": "2026-02-18",
+  "date_approx": false,
+  "source_name": "Jakpat Insight",
+  "url": "https://insight.jakpat.net/stagnant-income-rising-costs-double-checking-on-social-media/"
+ },
+ {
+  "id": "t013-jakpat-social-research-20260218",
+  "trend_id": "t013",
+  "date": "2026-02-18",
+  "date_approx": false,
+  "source_name": "Jakpat Insight",
+  "url": "https://insight.jakpat.net/stagnant-income-rising-costs-double-checking-on-social-media/"
+ },
+ {
+  "id": "t048-jakpat-lotion-scent-20260618",
+  "trend_id": "t048",
+  "date": "2026-06-18",
+  "date_approx": false,
+  "source_name": "Jakpat Insight",
+  "url": "https://insight.jakpat.net/beauty-trend-quality-over-price-influencers/"
  }
 ]
