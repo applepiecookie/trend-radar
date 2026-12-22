@@ -6832,5 +6832,142 @@
    "Scent character"
   ],
   "summary": "Onix Seductress has a single review (4.0) that calls it elegant, with a soft woody, sweet vanilla feel."
+ },
+ {
+  "id": "m454",
+  "date": "2026-12-21",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "SAFF & Co. Journal",
+  "url": "https://saffnco.com/blogs/news/cari-kado-tahun-baru-intip-rekomendasinya-dari-saff-co",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "New launch",
+   "Range & sizes",
+   "Price & value"
+  ],
+  "summary": "SAFF's New Year gift guide launches Hand Potion hand creams in three Extrait scents, but lists two different prices for the cream and the gift set."
+ },
+ {
+  "id": "m455",
+  "date": "2025-06-01",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Lemon8",
+  "url": "https://www.lemon8-app.com/experience/parfum-saff-mirip?region=id",
+  "type": "Forum & social",
+  "sentiment": "Neutral",
+  "themes": [
+   "Longevity",
+   "Price & value",
+   "Range & sizes"
+  ],
+  "summary": "User roundup says CHNO and Ostara last about 6 hours and several scents resemble niche perfumes, but 30 ml feels pricey and runs out fast."
+ },
+ {
+  "id": "m456",
+  "date": "2025-10-25",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Threads",
+  "url": "https://www.threads.com/@ara.mld/post/DQOH7dtkSQH/ada-yg-pake-parfum-saff-n-co-yg-varian-loui-ini-enak-bgt-wanginyaaaa-wangi-nya",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Longevity"
+  ],
+  "summary": "A Threads user praises Loui as soft, not sharp, and still pleasant on a jacket the next day."
+ },
+ {
+  "id": "m457",
+  "date": "2025-03-20",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Threads",
+  "url": "https://www.threads.com/@putrisilwi/post/DHYb36LvaBW/saff-n-co-ini-extrait-de-parfum-emang-lebih-awet-awet-banget-malah-terutama-yg-s?hl=en",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Scent character"
+  ],
+  "summary": "A Threads post says SAFF Extraits last very long, with S.O.T.B outlasting the softer, cotton-candy-like Minouet."
+ },
+ {
+  "id": "m458",
+  "date": "2025-03-12",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Beautyhaul",
+  "url": "https://www.beautyhaul.com/blog/review-parfum-traumerei-saff-n-co-x-indofragz-aroma-maskulin-yang-naik-level",
+  "type": "Retail content",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Longevity"
+  ],
+  "summary": "Retailer blog reviews Cloud Mist Traumerei (with Indofragz) as fresh and earthy, lasting 4–6 hours with a trace the next day."
+ },
+ {
+  "id": "m459",
+  "date": "2026-07-01",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Threads",
+  "url": "https://www.threads.com/@amieraaufa/post/Dau8W9AErRZ/i-need-honest-review-about-saff-co-perfume-anyone-biasa-try/",
+  "type": "Forum & social",
+  "sentiment": "Neutral",
+  "themes": [
+   "Brand reputation",
+   "Ratings & reviews"
+  ],
+  "summary": "A Malaysian-style Threads post asks for honest SAFF reviews before buying, showing new shoppers rely on peer opinions."
+ },
+ {
+  "id": "m460",
+  "date": "2026-12-22",
+  "date_approx": false,
+  "brand": "Mykonos",
+  "source_name": "Okinews (Disway)",
+  "url": "https://okinews.disway.id/lifestyle/read/21258/parfum-mykonos-brand-lokal-dengan-aroma-mewah-dan-pilihan-varian-yang-beragam",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Range & sizes",
+   "Scent character",
+   "Brand reputation"
+  ],
+  "summary": "Promotional feature presents Mykonos as a local brand with wide scent families, several concentrations and bottle sizes."
+ },
+ {
+  "id": "m461",
+  "date": "2026-12-01",
+  "date_approx": false,
+  "brand": "Onix",
+  "source_name": "Female Daily",
+  "url": "https://reviews.femaledaily.com/products/fragrance/edp/onix/rose-2?cat_id=0&page=1",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Scent character"
+  ],
+  "summary": "Onix Rose scores 4.8 from 5 users (100% recommend); reviewers report 6–9 hours, though one finds it more vanilla than rose."
+ },
+ {
+  "id": "m462",
+  "date": "2026-10-26",
+  "date_approx": true,
+  "brand": "Alchemist",
+  "source_name": "Parfumo",
+  "url": "https://www.parfumo.com/Perfumes/alchemist/06-onirique",
+  "type": "Review site",
+  "sentiment": "Neutral",
+  "themes": [
+   "Availability"
+  ],
+  "summary": "Parfumo lists Alchemist Onirique as apparently discontinued with no community ratings, while Female Daily still shows 42 reviews."
  }
 ]
