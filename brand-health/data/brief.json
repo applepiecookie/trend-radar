@@ -1,30 +1,34 @@
 {
- "date": "2026-12-22",
- "headline": "SAFF launched Hand Potion hand creams for New Year gifting, but its own page shows two prices. Female Daily scores were flat: Alchemist 4.43; SAFF last read 4.31 on 21 Dec.",
+ "date": "2026-12-23",
+ "headline": "SAFF prices look inconsistent: Alencine is quoted at Rp319k and about Rp400k, and Hand Potion shows two prices. Ratings were flat; Alchemist holds 4.43 vs SAFF 4.31.",
  "kpis_note": "Awareness and NPS need a consumer survey; they are not measured from public web data.",
  "insights": [
   {
-   "text": "SAFF's Hand Potion launch (3 Extrait scents) lists the cream at Rp129k and Rp79k, and the gift set at Rp299k and Rp199k, on the same page.",
+   "text": "SAFF's Hand Potion launch lists the cream at Rp129k and Rp79k, and the gift set at Rp299k and Rp199k, on the same page.",
    "evidence": "m454"
+  },
+  {
+   "text": "Media quote different prices for the new Alencine: Rp319k in Popbela (6 Nov) and about Rp400k in Wolipop (22 Oct).",
+   "evidence": "m464"
   },
   {
    "text": "SAFF scored 4.31 on Female Daily on 21 Dec (4.32 on 30 Nov). Cascavel showed 4.0 (was 4.3) and Iliad 4.3 (was 4.6). No fresh SAFF read today.",
    "evidence": "ratings"
   },
   {
-   "text": "Alchemist holds at 4.43 from 571 reviews, unchanged on all 16 products (4.41 on 15 Dec). Onix was 4.17 on 21 Dec; HMNS and Mykonos last read 4.15 and 4.27.",
+   "text": "Alchemist holds at 4.43 from 571 reviews on 23 Dec, all 16 products unchanged (4.42 on 16 Dec). Onix was 4.17 on 21 Dec; HMNS and Mykonos last read 4.15 and 4.27.",
    "evidence": "ratings"
   },
   {
-   "text": "Social posts keep praising SAFF longevity (S.O.T.B, Loui), while a user roundup calls 30 ml pricey for how fast it runs out.",
-   "evidence": "m455"
-  },
-  {
-   "text": "Discounts were the strongest driver of SAFF purchases (0.41) in a 2026 study of 190 students in Sleman, ahead of product quality (0.29).",
-   "evidence": "m442"
+   "text": "SAFF's low-price formats score well: Cloud Mist Am Kamin travel size shows 4.9 from 1,424 Zalora reviews, mostly praising scent and value.",
+   "evidence": "m467"
   }
  ],
  "recommendations": [
+  {
+   "text": "Publish one official price list for Alencine, Hand Potion and gift sets, and ask media partners to correct old prices.",
+   "horizon": "Now"
+  },
   {
    "text": "Fix the Hand Potion and Wander Gift Set prices on saffnco.com so the launch page shows one clear price and sale price.",
    "horizon": "Now"
@@ -34,23 +38,19 @@
    "horizon": "Now"
   },
   {
-   "text": "Confirm publicly whether CHNO and Omnia are still sold, and point fans to a similar scent if not.",
-   "horizon": "Now"
-  },
-  {
    "text": "Read recent Cascavel and Iliad reviews, and test projection and wear time; past low reviews call both weak.",
    "horizon": "Next"
   },
   {
-   "text": "Show cost per wear or a larger size next to 30 ml, and pair discounts with quality content so buyers do not judge on price alone.",
+   "text": "Use Cloud Mist travel sizes as an entry point: bundle them with 30 ml Extraits to answer 'pricey for the size' comments.",
    "horizon": "Later"
   }
  ],
  "watch": [
+  "Alencine price: Rp319k vs ~Rp400k across outlets",
   "Hand Potion early reviews: texture, scent strength, price",
   "SAFF Female Daily score 4.31 vs Alchemist 4.43 (gap 0.12)",
   "Cascavel (4.0) and Iliad (4.3): check whether the drop holds",
-  "CHNO and Omnia: discontinued label on Fragrantica",
   "Packaging: loose caps, uneven sprayers, peeling print, dented boxes"
  ]
 }

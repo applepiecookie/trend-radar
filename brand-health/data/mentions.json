@@ -6969,5 +6969,114 @@
    "Availability"
   ],
   "summary": "Parfumo lists Alchemist Onirique as apparently discontinued with no community ratings, while Female Daily still shows 42 reviews."
+ },
+ {
+  "id": "m463",
+  "date": "2026-10-22",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Wolipop (detik)",
+  "url": "https://wolipop.detik.com/sale-and-shop/d-8718866/7-parfum-baru-dari-brand-lokal-yang-tahan-lama-dan-wanginya-meninggalkan-jejak",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "New launch",
+   "Scent character",
+   "Price & value"
+  ],
+  "summary": "Roundup of new local launches lists SAFF Alencine as a floral-earthy feminine scent priced around Rp400k."
+ },
+ {
+  "id": "m464",
+  "date": "2026-11-06",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Popbela",
+  "url": "https://www.popbela.com/beauty/make-up/parfum-saff-co-00-m97rq-2m87q5",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Price & value",
+   "Range & sizes"
+  ],
+  "summary": "Lists seven SAFF women's scents at about Rp200k–319k and credits the brand with good longevity for the price; Alencine shown at Rp319k."
+ },
+ {
+  "id": "m465",
+  "date": "2025-03-23",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Korsum",
+  "url": "https://www.korsum.id/saff-co-kenalkan-heavenly-potions-sentuhan-unik-baru-dalam-menikmati-fragrance-favorit/",
+  "type": "News & media",
+  "sentiment": "Neutral",
+  "themes": [
+   "New launch",
+   "Range & sizes"
+  ],
+  "summary": "Press-release coverage of the Heavenly Potions shower and body line carrying four best-selling SAFF scents."
+ },
+ {
+  "id": "m466",
+  "date": "2026-12-02",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Female Daily",
+  "url": "https://reviews.femaledaily.com/products/moisturizer-1/lotion/saff-co/body-potion-lost-in-las-pozas?cat_id=0&page=1",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Texture & oiliness"
+  ],
+  "summary": "Body Potion Lost in Las Pozas scores 5.0 from 3 users; light texture praised, though one finds it too light for very dry skin."
+ },
+ {
+  "id": "m467",
+  "date": "2026-11-21",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Zalora",
+  "url": "https://www.zalora.co.id/p/saff-co-saff-co-cloud-mist-travel-size-am-kamin-5281178",
+  "type": "Retail content",
+  "sentiment": "Positive",
+  "themes": [
+   "Ratings & reviews",
+   "Price & value",
+   "Scent character"
+  ],
+  "summary": "Cloud Mist Am Kamin travel size shows 4.9 from 1,424 reviews, with tags mostly about scent and value at Rp85k sale."
+ },
+ {
+  "id": "m468",
+  "date": "2026-02-25",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "X",
+  "url": "https://x.com/nsvrn_/status/2026668188017332525",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "New launch",
+   "Scent character"
+  ],
+  "summary": "User shares the new Hand Dew hand sanitizer in My Annabel Lee, noting a lychee hint like the Cloud Mist."
+ },
+ {
+  "id": "m469",
+  "date": "2026-07-01",
+  "date_approx": false,
+  "brand": "Mykonos",
+  "source_name": "Female Daily",
+  "url": "https://reviews.femaledaily.com/products/fragrance/edp/mykonos/hawaiian-crush?cat_id=0&page=1",
+  "type": "Review site",
+  "sentiment": "Neutral",
+  "themes": [
+   "Scent character",
+   "Longevity",
+   "Packaging & bottle"
+  ],
+  "summary": "Hawaiian Crush scores 4.3 from 12 users (75% recommend); good projection and bottle, but split on sweetness."
  }
 ]
