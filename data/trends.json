@@ -2871,5 +2871,36 @@
    ],
    "note": "Body Potions can act as a base layer but are not sold as a longevity primer."
   }
+ },
+ {
+  "id": "t092",
+  "found": "2026-12-23",
+  "published": "2026-12",
+  "segment": "Market & consumer",
+  "category": "Market & competitors",
+  "trend": "Beauty drugstore chains grow offline again",
+  "summary": "Watsons Indonesia grew revenue 27.86% to Rp2.56 trillion in the first nine months of 2026 and reached 226 stores, mixing stores with app pick-up and fast delivery.",
+  "angle": "Offline beauty shelves are growing again, so online-first brands that skip stores leave trial and gifting moments to rivals.",
+  "idea": "Test a small drugstore-style shelf set of 8 ml Extraits, led by Loui and Ostara, with a tester and a QR code to the official store.",
+  "source_type": "News & industry",
+  "source_name": "Bisnis.com",
+  "url": "https://market.bisnis.com/read/20261212/192/2029179/strategi-watsons-daya-genjot-penjualan-akhir-tahun",
+  "strength": "Early",
+  "status": "New",
+  "stage": "Mainstream",
+  "local_fit": 2,
+  "keywords": [
+   "offline retail",
+   "8 ml",
+   "tester"
+  ],
+  "saff": {
+   "status": "Watch",
+   "products": [
+    "Loui",
+    "Ostara"
+   ],
+   "note": "SAFF has small sizes that suit a store shelf; public sources show no drugstore presence."
+  }
  }
 ]
