@@ -1098,5 +1098,59 @@
    "Loui's Lullaby Body Potion"
   ],
   "gap": "A longevity primer claim and step in the routine"
+ },
+ {
+  "id": "o40",
+  "segment": "Fragrance",
+  "rank": 14,
+  "name": "First Rain Cloud Mist",
+  "timing": "Watch",
+  "format": "Cloud Mist",
+  "price": "In line with current Cloud Mist",
+  "notes": [
+   "wet earth",
+   "fig leaves",
+   "golden sage",
+   "vetiver"
+  ],
+  "packaging": "Existing Cloud Mist bottle in a grey-green tone",
+  "target": "Fresh-scent buyers who want something less sweet",
+  "why": "A 2027 forecast names wet-earth greens and herbal fougères as a key direction. Fresh scents are already Indonesia's favourite family.",
+  "trend_ids": [
+   "t093",
+   "t001",
+   "t002"
+  ],
+  "builds_on": [
+   "Träumerei",
+   "Solaris"
+  ],
+  "gap": "A rain or wet-earth story, new for SAFF"
+ },
+ {
+  "id": "o41",
+  "segment": "Packaging & format",
+  "rank": 8,
+  "name": "Twin Layering 8 ml Pack",
+  "timing": "Test next",
+  "format": "Two 8 ml Extraits in one sleeve, later a twin-ended bottle",
+  "price": "Below two single 8 ml",
+  "notes": [
+   "two Extraits chosen to layer"
+  ],
+  "packaging": "Paper sleeve holding two 8 ml bottles, with a layering card",
+  "target": "Buyers building a fragrance wardrobe",
+  "why": "A twin-ended bottle was named among 2026's best packs. Layering and small sizes are already how buyers build a signature.",
+  "trend_ids": [
+   "t094",
+   "t036",
+   "t011"
+  ],
+  "builds_on": [
+   "8 ml & 2 ml sizes",
+   "Loui",
+   "Ostara"
+  ],
+  "gap": "A pack that sells layering as one product"
  }
 ]

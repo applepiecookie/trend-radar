@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24",
- "one_line": "BTS plays GBK from 26 Dec: get concert kits with 8 ml Extraits, Deo Potion and Hand Dew live on Shopee and TikTok Shop today.",
+ "date": "2026-12-25",
+ "one_line": "BTS opens at GBK tomorrow, so today's Christmas push should prove all-night wear: 8 ml Extraits plus Deo Potion in one bag-ready kit.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -194,6 +194,14 @@
       "Annabel Lee",
       "Ostara"
      ]
+    },
+    {
+     "title": "Rain and herbs are the next green",
+     "text": "2027 forecasts add wet-earth (geosmin), forest-after-rain and sage-rosemary fougères. Träumerei (fig leaves, golden sage, vetiver) and Solaris are SAFF's closest scents.",
+     "products": [
+      "Träumerei",
+      "Solaris"
+     ]
     }
    ]
   },
@@ -316,6 +324,15 @@
       "Loui",
       "Rae Nira",
       "8 ml & 2 ml sizes"
+     ]
+    },
+    {
+     "title": "Packs that sell layering",
+     "text": "A twin-ended bottle with two formulas was a 2026 design pick. SAFF can test the idea now with 8 ml Extrait pairs.",
+     "products": [
+      "8 ml & 2 ml sizes",
+      "Loui",
+      "Ostara"
      ]
     }
    ]
@@ -666,6 +683,28 @@
     "t001"
    ],
    "metric": "Coco listing views and add-to-cart, Jan vs Dec"
+  },
+  {
+   "id": "a24",
+   "action": "Sell 8 ml layering pairs",
+   "detail": "Pair two 8 ml Extraits that layer well (e.g. Loui + Ostara, Coco + Solaris) with a one-line layering card, as a low-cost test of the twin-scent idea before any new pack.",
+   "type": "Bundle",
+   "horizon": "Next",
+   "effort": "S",
+   "team": "E-commerce · Product Development · Marketing",
+   "products": [
+    "8 ml & 2 ml sizes",
+    "Loui",
+    "Ostara",
+    "Coco",
+    "Solaris"
+   ],
+   "trend_ids": [
+    "t094",
+    "t036",
+    "t011"
+   ],
+   "metric": "Pair sell-through and repeat buyers of either full-size Extrait"
   }
  ],
  "moments": [
@@ -844,7 +883,9 @@
   "Workout mists reaching Asia, and local brands moving from 'perfumes for sport' lists to products made for sweat.",
   "Desk, car and entryway scents from Asian brands, and whether Indonesian brands launch desk-size mists.",
   "Alcohol-free perfume primers and 'longevity prep' steps reaching local brands.",
-  "Salty-honey and 'salted skin' gourmands in niche launches, and whether local brands follow."
+  "Salty-honey and 'salted skin' gourmands in niche launches, and whether local brands follow.",
+  "Twin-ended or dual-chamber bottles that pair two scents for layering (Dieline 2026 pick).",
+  "Wet-earth (geosmin) and herbal fougère notes moving from European forecasts into Asian launches."
  ],
  "coverage": "Open web only: news, retail listings, review sites and published data. X, TikTok, Instagram and Shopee are not read directly, so social buzz is under-represented. Product facts come from SAFF's own product list (names and notes only).",
  "sources": [
@@ -1675,6 +1716,18 @@
    "source": "Swarakaltim (22 Dec 2026)",
    "url": "https://swarakaltim.com/2026/12/22/dari-samarinda-untuk-nusantara-gabscent-perkenalkan-10-varian-parfum-lokal-di-nusantara-fest-2026/",
    "confidence": "Editorial"
+  },
+  {
+   "item": "2027 perfume trends: savoury gourmands, wet earth, solids",
+   "source": "ELLE Belgium (20 Dec 2026)",
+   "url": "https://www.elle.be/nl/445293-dit-zijn-de-parfumtrends-die-2027-zullen-bepalen.html",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "Twin-ended Duality Fragrance among 2026's best packs",
+   "source": "Dieline (21 Dec 2026)",
+   "url": "https://thedieline.com/designers-on-their-favorite-packaging-of-2026-2",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
@@ -1756,7 +1809,7 @@
  "segments": [
   {
    "name": "Fragrance",
-   "message": "Tea florals and coconut are leaving niche: a mass rival already sells osmanthus, and coconut leads 2027 lists. Sonnet 116 and Coco give SAFF a head start; pandan and palm sugar are still open.",
+   "message": "Tea florals and coconut are leaving niche, and 2027 lists trade sugar for bitter-herbal and wet-earth notes. Sonnet 116 and Coco give SAFF a head start; pandan, palm sugar and a first-rain scent are still open.",
    "happening": [
     {
      "text": "Chagee's floral milk teas (osmanthus oolong, jasmine, gardenia) became a Jakarta habit after its 2025 opening at PIK Avenue.",
@@ -1774,9 +1827,9 @@
      "url": "https://www.idntimes.com/men/grooming/7-aroma-parfum-yang-diprediksi-bakal-populer-di-2027-c1c2-01-ntny8-fdjs9k"
     },
     {
-     "text": "December niche picks pair white honey, dates and fleur de sel; another sells a 'salted skin' accord.",
-     "source": "Perfume Published",
-     "url": "https://perfumepublished.substack.com/p/december-2026-has-some-must-try-new"
+     "text": "A 2027 forecast swaps sweet gourmands for bitter cacao and herbs, plus wet-earth greens.",
+     "source": "ELLE Belgium",
+     "url": "https://www.elle.be/nl/445293-dit-zijn-de-parfumtrends-die-2027-zullen-bepalen.html"
     }
    ],
    "saff_has": [
@@ -1787,7 +1840,7 @@
    "gaps": [
     "No osmanthus / oolong milk tea",
     "No pandan or palm-sugar gourmand",
-    "No salty sea or dark-tea scent"
+    "No salty, earthy or dark-tea scent"
    ],
    "action_ids": [
     "a17",
@@ -1879,7 +1932,7 @@
   },
   {
    "name": "Packaging & format",
-   "message": "Small sizes are now the growth engine and new formats are joining them: bag charms, solids, oils and water-based sprays. Recruit with SAFF's 8 ml sets now, then test an alcohol-free stick or roll-on.",
+   "message": "Small sizes are the growth engine and packs now sell layering itself: twin-ended bottles, bag charms, solids and oils. Recruit with SAFF's 8 ml sets and pairs now, then test a stick or roll-on.",
    "happening": [
     {
      "text": "Spate ranks mini perfume as 2026's top beauty trend (+78.4%); minis are 38% of US prestige fragrance sales.",
@@ -1897,9 +1950,9 @@
      "url": "https://www.glossy.co/beauty/can-solid-perfume-be-the-next-body-mist/"
     },
     {
-     "text": "Samarinda brand GABSCENT launched 10 scents in 3, 10 and 30 ml sizes at Nusantara Fest (20 Dec).",
-     "source": "Swarakaltim",
-     "url": "https://swarakaltim.com/2026/12/22/dari-samarinda-untuk-nusantara-gabscent-perkenalkan-10-varian-parfum-lokal-di-nusantara-fest-2026/"
+     "text": "Designers named a twin-ended bottle, two formulas with a sprayer at each end, among 2026's best packs.",
+     "source": "Dieline",
+     "url": "https://thedieline.com/designers-on-their-favorite-packaging-of-2026-2"
     }
    ],
    "saff_has": [
@@ -1914,6 +1967,7 @@
    ],
    "action_ids": [
     "a4",
+    "a24",
     "a21",
     "a18"
    ]

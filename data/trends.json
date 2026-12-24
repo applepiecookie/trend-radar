@@ -2631,7 +2631,7 @@
   "source_type": "News & industry",
   "source_name": "W Magazine",
   "url": "https://www.wmagazine.com/beauty/fragrance-trends-2027-perfume",
-  "strength": "Medium",
+  "strength": "Strong",
   "status": "Ongoing",
   "stage": "Upstream",
   "local_fit": 2,
@@ -2640,7 +2640,8 @@
    "gourmand",
    "rice",
    "skin scent",
-   "caramel"
+   "caramel",
+   "cacao"
   ],
   "saff": {
    "status": "Watch",
@@ -2901,6 +2902,71 @@
     "Ostara"
    ],
    "note": "SAFF has small sizes that suit a store shelf; public sources show no drugstore presence."
+  }
+ },
+ {
+  "id": "t093",
+  "found": "2026-12-25",
+  "published": "2026-12",
+  "segment": "Fragrance",
+  "category": "Scent & notes",
+  "trend": "Wet earth and herbal greens",
+  "summary": "A 2027 forecast names forest-after-rain greens, geosmin (the wet-earth note) and a herbal fougère revival with sage, rosemary and basil.",
+  "angle": "Rain-soaked earth is a daily Indonesian scent memory, so it can feel fresh and local rather than imported.",
+  "idea": "Brief a 'hujan pertama' (first rain) Cloud Mist built on Träumerei's fig leaves, golden sage and vetiver.",
+  "source_type": "News & industry",
+  "source_name": "ELLE Belgium",
+  "url": "https://www.elle.be/nl/445293-dit-zijn-de-parfumtrends-die-2027-zullen-bepalen.html",
+  "strength": "Early",
+  "status": "New",
+  "stage": "Upstream",
+  "local_fit": 3,
+  "keywords": [
+   "petrichor",
+   "geosmin",
+   "sage",
+   "green",
+   "herbal"
+  ],
+  "saff": {
+   "status": "Partial",
+   "products": [
+    "Träumerei",
+    "Solaris"
+   ],
+   "note": "Träumerei has fig leaves, golden sage and vetiver; no SAFF scent tells a rain or wet-earth story yet."
+  }
+ },
+ {
+  "id": "t094",
+  "found": "2026-12-25",
+  "published": "2026-12",
+  "segment": "Packaging & format",
+  "category": "Packaging & design",
+  "trend": "Two scents in one bottle",
+  "summary": "Designers picked Duality Fragrance among 2026's best packs: two formulas in one glass vessel with a sprayer at each end.",
+  "angle": "A twin-ended pack sells layering as one product, which fits SAFF's matching scent worlds.",
+  "idea": "Test a twin 8 ml pack that pairs two Extraits meant to be layered, such as Loui and Ostara, with a short layering card.",
+  "source_type": "News & industry",
+  "source_name": "Dieline",
+  "url": "https://thedieline.com/designers-on-their-favorite-packaging-of-2026-2",
+  "strength": "Early",
+  "status": "New",
+  "stage": "Upstream",
+  "local_fit": 2,
+  "keywords": [
+   "layering",
+   "bottle design",
+   "travel size"
+  ],
+  "saff": {
+   "status": "White space",
+   "products": [
+    "8 ml & 2 ml sizes",
+    "Loui",
+    "Ostara"
+   ],
+   "note": "SAFF sells 8 ml Extraits but no pack that pairs two scents for layering."
   }
  }
 ]
