@@ -12847,6 +12847,192 @@
      "reviews": 1
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "brand": "HMNS",
+   "source": "Female Daily",
+   "url": "https://reviews.femaledaily.com/brands/product/hmns-perfume",
+   "products_total": 34,
+   "products_counted": 16,
+   "reviews_counted": 1554,
+   "weighted_rating": 4.31,
+   "products_below_4": 1,
+   "products": [
+    {
+     "name": "Orgasm",
+     "rating": 4.3,
+     "reviews": 526
+    },
+    {
+     "name": "Essence of Sun",
+     "rating": 4.3,
+     "reviews": 271
+    },
+    {
+     "name": "Ambar Janma",
+     "rating": 4.2,
+     "reviews": 156
+    },
+    {
+     "name": "Alpha",
+     "rating": 4.4,
+     "reviews": 84
+    },
+    {
+     "name": "Unrosed",
+     "rating": 4.4,
+     "reviews": 78
+    },
+    {
+     "name": "Farhampton",
+     "rating": 4.1,
+     "reviews": 70
+    },
+    {
+     "name": "Drops of Sunshine",
+     "rating": 4.7,
+     "reviews": 69
+    },
+    {
+     "name": "HMNS x Tsana Fragrance Mist Elea",
+     "rating": 4.2,
+     "reviews": 57
+    },
+    {
+     "name": "My 1st O",
+     "rating": 4.5,
+     "reviews": 46
+    },
+    {
+     "name": "Darker Shades of Orgasm",
+     "rating": 4.4,
+     "reviews": 42
+    },
+    {
+     "name": "The Perfection",
+     "rating": 4.2,
+     "reviews": 33
+    },
+    {
+     "name": "Scent of a Woman",
+     "rating": 3.7,
+     "reviews": 28
+    },
+    {
+     "name": "Philea",
+     "rating": 4.2,
+     "reviews": 28
+    },
+    {
+     "name": "Y? Series XX",
+     "rating": 4.3,
+     "reviews": 27
+    },
+    {
+     "name": "Essence of The Night",
+     "rating": 4.3,
+     "reviews": 21
+    },
+    {
+     "name": "SORE Eterna",
+     "rating": 4.9,
+     "reviews": 18
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "brand": "Alchemist",
+   "source": "Female Daily",
+   "url": "https://reviews.femaledaily.com/brands/product/alchemist-fragrance",
+   "products_total": 18,
+   "products_counted": 16,
+   "reviews_counted": 571,
+   "weighted_rating": 4.43,
+   "products_below_4": 0,
+   "products": [
+    {
+     "name": "Pink Laundry Eau de Parfum",
+     "rating": 4.4,
+     "reviews": 136
+    },
+    {
+     "name": "Got My Mojo Back Eau de Parfum",
+     "rating": 4.5,
+     "reviews": 101
+    },
+    {
+     "name": "Powder Room Eau de Parfum",
+     "rating": 4.3,
+     "reviews": 91
+    },
+    {
+     "name": "Galleria Eau de Parfum",
+     "rating": 4.6,
+     "reviews": 61
+    },
+    {
+     "name": "Home Garden Eau de Parfum",
+     "rating": 4.3,
+     "reviews": 53
+    },
+    {
+     "name": "Out West Extrait De Parfum",
+     "rating": 4.2,
+     "reviews": 43
+    },
+    {
+     "name": "Onirique Extrait de Parfum",
+     "rating": 4.3,
+     "reviews": 42
+    },
+    {
+     "name": "Musc Laiteux EDP",
+     "rating": 5,
+     "reviews": 8
+    },
+    {
+     "name": "Jatuh Hati EDP",
+     "rating": 4.9,
+     "reviews": 7
+    },
+    {
+     "name": "07 Galleria Body Lotion",
+     "rating": 4.7,
+     "reviews": 6
+    },
+    {
+     "name": "Cachemire EDP",
+     "rating": 4.8,
+     "reviews": 6
+    },
+    {
+     "name": "Bois et Music EDP",
+     "rating": 4.8,
+     "reviews": 6
+    },
+    {
+     "name": "Musc Vanille EDP",
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "name": "04 Home Garden Body Lotion",
+     "rating": 4.8,
+     "reviews": 4
+    },
+    {
+     "name": "01 Powder Room Body Lotion",
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "name": "03 Got My Mojo Back Body Lotion",
+     "rating": 5,
+     "reviews": 1
+    }
+   ]
   }
  ]
 }

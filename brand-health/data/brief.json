@@ -1,8 +1,16 @@
 {
- "date": "2026-12-23",
- "headline": "SAFF prices look inconsistent: Alencine is quoted at Rp319k and about Rp400k, and Hand Potion shows two prices. Ratings were flat; Alchemist holds 4.43 vs SAFF 4.31.",
+ "date": "2026-12-24",
+ "headline": "HMNS caught up with SAFF on Female Daily: 4.31 today vs 4.15 on 28 Nov, now level with SAFF's 4.31. Alchemist leads at 4.43. SAFF price gaps on Alencine and Hand Potion remain.",
  "kpis_note": "Awareness and NPS need a consumer survey; they are not measured from public web data.",
  "insights": [
+  {
+   "text": "HMNS rose to 4.31 from 1,554 reviews (4.15 on 28 Nov). Orgasm now shows 4.3 (was 4.0), Drops of Sunshine 4.7 (was 4.3), new SORE Eterna 4.9.",
+   "evidence": "ratings"
+  },
+  {
+   "text": "SAFF's last read was 4.31 on 21 Dec, so HMNS now ties SAFF; Alchemist holds 4.43 from 571 reviews, all 16 products unchanged.",
+   "evidence": "ratings"
+  },
   {
    "text": "SAFF's Hand Potion launch lists the cream at Rp129k and Rp79k, and the gift set at Rp299k and Rp199k, on the same page.",
    "evidence": "m454"
@@ -12,16 +20,8 @@
    "evidence": "m464"
   },
   {
-   "text": "SAFF scored 4.31 on Female Daily on 21 Dec (4.32 on 30 Nov). Cascavel showed 4.0 (was 4.3) and Iliad 4.3 (was 4.6). No fresh SAFF read today.",
-   "evidence": "ratings"
-  },
-  {
-   "text": "Alchemist holds at 4.43 from 571 reviews on 23 Dec, all 16 products unchanged (4.42 on 16 Dec). Onix was 4.17 on 21 Dec; HMNS and Mykonos last read 4.15 and 4.27.",
-   "evidence": "ratings"
-  },
-  {
-   "text": "SAFF's low-price formats score well: Cloud Mist Am Kamin travel size shows 4.9 from 1,424 Zalora reviews, mostly praising scent and value.",
-   "evidence": "m467"
+   "text": "SAFF Extrait is resold abroad on eBay by a third party, adding to unofficial channels where buyers cannot check authenticity.",
+   "evidence": "m474"
   }
  ],
  "recommendations": [
@@ -34,23 +34,23 @@
    "horizon": "Now"
   },
   {
+   "text": "Ask happy buyers of top sellers (S.O.T.B, Loui, Ostara) to review on Female Daily; HMNS has closed the gap and SAFF's score needs fresh reviews.",
+   "horizon": "Next"
+  },
+  {
    "text": "Pin an 'official stores only' list and report listings that use the SAFF name for dupes or unofficial decants.",
    "horizon": "Now"
   },
   {
    "text": "Read recent Cascavel and Iliad reviews, and test projection and wear time; past low reviews call both weak.",
    "horizon": "Next"
-  },
-  {
-   "text": "Use Cloud Mist travel sizes as an entry point: bundle them with 30 ml Extraits to answer 'pricey for the size' comments.",
-   "horizon": "Later"
   }
  ],
  "watch": [
+  "HMNS 4.31 vs SAFF 4.31: check SAFF's next read",
   "Alencine price: Rp319k vs ~Rp400k across outlets",
   "Hand Potion early reviews: texture, scent strength, price",
-  "SAFF Female Daily score 4.31 vs Alchemist 4.43 (gap 0.12)",
   "Cascavel (4.0) and Iliad (4.3): check whether the drop holds",
-  "Packaging: loose caps, uneven sprayers, peeling print, dented boxes"
+  "Unofficial resale (eBay, decants) and packaging complaints"
  ]
 }

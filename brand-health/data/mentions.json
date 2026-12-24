@@ -7078,5 +7078,94 @@
    "Packaging & bottle"
   ],
   "summary": "Hawaiian Crush scores 4.3 from 12 users (75% recommend); good projection and bottle, but split on sweetness."
+ },
+ {
+  "id": "m470",
+  "date": "2025-06-23",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Popbela",
+  "url": "https://www.popbela.com/beauty/make-up/6-rekomendasi-parfume-saff-co-unisex-fresh-hingga-bold-00-mfw3q-qt3tpd",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Packaging & bottle",
+   "Longevity"
+  ],
+  "summary": "Listicle recommends six SAFF unisex Extraits (Chno, Coco, Saff, Troupe, Cascavel, Minouet), praising packaging and lasting scent."
+ },
+ {
+  "id": "m471",
+  "date": "2025-07-02",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "TikTok",
+  "url": "https://www.tiktok.com/@ads.who/video/7522397524238372101",
+  "type": "Forum & social",
+  "sentiment": "Neutral",
+  "themes": [
+   "Scent character"
+  ],
+  "summary": "Creator video walks through the aroma of a SAFF Extrait for viewers choosing a scent."
+ },
+ {
+  "id": "m472",
+  "date": "2024-10-17",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "TikTok",
+  "url": "https://www.tiktok.com/@janeabys/video/7426751196959886597",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character"
+  ],
+  "summary": "Creator reviews Irai Leima as a powdery local scent and recommends it."
+ },
+ {
+  "id": "m473",
+  "date": "2024-01-15",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "TikTok",
+  "url": "https://www.tiktok.com/@salyangkamu/video/7324362365682584838",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Brand reputation"
+  ],
+  "summary": "Creator names Minouet her favourite of all SAFF variants and promotes buying local."
+ },
+ {
+  "id": "m474",
+  "date": "2026-12-24",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "eBay",
+  "url": "https://www.ebay.com/itm/318448399390",
+  "type": "Retail content",
+  "sentiment": "Neutral",
+  "themes": [
+   "Availability",
+   "Authenticity & fakes"
+  ],
+  "summary": "Third-party eBay listing resells SAFF Extrait abroad; buyers cannot confirm it is official stock."
+ },
+ {
+  "id": "m475",
+  "date": "2023-05-04",
+  "date_approx": false,
+  "brand": "Mykonos",
+  "source_name": "Akurat",
+  "url": "https://www.akurat.co/trend/702937/parfum-lokal-sedang-diburu-simak-kisah-mykonos-hadirkan-produk-eksklusif",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Packaging & bottle",
+   "New launch"
+  ],
+  "summary": "Brand-supplied story credits Mykonos' 50 ml tin-can bottle and KOL collabs for its growth."
  }
 ]
