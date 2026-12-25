@@ -5870,5 +5870,29 @@
   "date_approx": false,
   "source_name": "TGM Research",
   "url": "https://tgmresearch.com/ramadan-consumer-spending-insights-2027.html"
+ },
+ {
+  "id": "t048-personalcareinsights-dovecapsule-20261222",
+  "trend_id": "t048",
+  "date": "2026-12-22",
+  "date_approx": false,
+  "source_name": "Personal Care Insights",
+  "url": "https://www.personalcareinsights.com/news/dove-scent-wardrobe-2027-trends.html"
+ },
+ {
+  "id": "t049-personalcareinsights-dovecapsule-20261222",
+  "trend_id": "t049",
+  "date": "2026-12-22",
+  "date_approx": false,
+  "source_name": "Personal Care Insights",
+  "url": "https://www.personalcareinsights.com/news/dove-scent-wardrobe-2027-trends.html"
+ },
+ {
+  "id": "t047-thequalityedit-bodymists-20260210",
+  "trend_id": "t047",
+  "date": "2026-02-10",
+  "date_approx": false,
+  "source_name": "The Quality Edit",
+  "url": "https://www.thequalityedit.com/articles/best-body-mists"
  }
 ]
