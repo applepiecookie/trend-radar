@@ -212,7 +212,7 @@
   "source_type": "News & industry",
   "source_name": "CosmeticsDesign",
   "url": "https://www.cosmeticsdesign.com/Article/2026/01/13/fragrance-trends-2026-wellness-gourmand-notes-and-personalisation",
-  "strength": "Medium",
+  "strength": "Strong",
   "status": "Ongoing",
   "stage": "Lead market",
   "local_fit": 2,
@@ -2917,8 +2917,8 @@
   "source_type": "News & industry",
   "source_name": "ELLE Belgium",
   "url": "https://www.elle.be/nl/445293-dit-zijn-de-parfumtrends-die-2027-zullen-bepalen.html",
-  "strength": "Early",
-  "status": "New",
+  "strength": "Medium",
+  "status": "Ongoing",
   "stage": "Upstream",
   "local_fit": 3,
   "keywords": [
@@ -2967,6 +2967,37 @@
     "Ostara"
    ],
    "note": "SAFF sells 8 ml Extraits but no pack that pairs two scents for layering."
+  }
+ },
+ {
+  "id": "t095",
+  "found": "2026-12-26",
+  "published": "2026-12",
+  "segment": "Fragrance",
+  "category": "Scent & notes",
+  "trend": "Turmeric joins saffron as warm spice",
+  "summary": "A 2027 forecast with Givaudan and dsm-firmenich perfumers names warm spices such as saffron and turmeric as the lead story, with freshness moving from 'clean cold' to 'clean warm'.",
+  "angle": "Turmeric (kunyit) is a daily Indonesian ingredient through jamu, so SAFF can tell it as a heritage note before global brands make it mainstream.",
+  "idea": "Brief a soft kunyit-and-saffron 8 ml limited Extrait building on SAFF's saffron, told through jamu kunyit asam, and test it in an 8 ml set.",
+  "source_type": "News & industry",
+  "source_name": "The Zoe Report",
+  "url": "https://www.thezoereport.com/beauty/2027-fragrance-trends",
+  "strength": "Early",
+  "status": "New",
+  "stage": "Upstream",
+  "local_fit": 3,
+  "keywords": [
+   "turmeric",
+   "saffron",
+   "spices"
+  ],
+  "saff": {
+   "status": "Partial",
+   "products": [
+    "SAFF",
+    "8 ml & 2 ml sizes"
+   ],
+   "note": "SAFF already leads with saffron, but no SAFF scent uses turmeric or tells a jamu story."
   }
  }
 ]

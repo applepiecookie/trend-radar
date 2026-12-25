@@ -1152,5 +1152,33 @@
    "Ostara"
   ],
   "gap": "A pack that sells layering as one product"
+ },
+ {
+  "id": "o42",
+  "segment": "Fragrance",
+  "rank": 15,
+  "name": "Kunyit Saffron 8 ml Extrait",
+  "timing": "Test next",
+  "format": "8 ml limited Extrait",
+  "price": "Same as other 8 ml Extraits",
+  "notes": [
+   "turmeric",
+   "saffron",
+   "ginger",
+   "soft musk"
+  ],
+  "packaging": "8 ml bottle in a warm yellow sleeve",
+  "target": "Buyers who like warm, spicy scents and local stories",
+  "why": "2027 forecasts with Givaudan and dsm-firmenich perfumers name saffron and turmeric as the lead warm spices. SAFF already owns saffron, and kunyit is a familiar jamu ingredient.",
+  "trend_ids": [
+   "t095",
+   "t007",
+   "t029"
+  ],
+  "builds_on": [
+   "SAFF",
+   "8 ml & 2 ml sizes"
+  ],
+  "gap": "First SAFF scent with turmeric and a jamu story"
  }
 ]

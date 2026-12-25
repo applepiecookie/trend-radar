@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "one_line": "BTS opens at GBK tomorrow, so today's Christmas push should prove all-night wear: 8 ml Extraits plus Deo Potion in one bag-ready kit.",
+ "date": "2026-12-26",
+ "one_line": "BTS plays GBK tonight: push the 8 ml night-wear Extraits with a timed wear test, the proof concert fans want before 29 Dec.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -123,7 +123,7 @@
     },
     {
      "title": "Saffron stays a hero note",
-     "text": "Saffron is a key 2026 note and this season's US gifting picks pair it with pomegranate and berries. It is the signature of the SAFF scent, also a Deo Potion; Ostara adds raspberry.",
+     "text": "Saffron is a key note, and 2027 forecasts now pair it with turmeric as the lead warm spice. It is the signature of the SAFF scent, also a Deo Potion; Ostara adds raspberry. Kunyit would be a local first.",
      "products": [
       "SAFF",
       "Into SAFF's Shadow Deo",
@@ -709,12 +709,6 @@
  ],
  "moments": [
   {
-   "date": "2026-12-25",
-   "label": "Christmas",
-   "relevance": "Gifting: scent-world sets.",
-   "action_id": "a2"
-  },
-  {
    "date": "2026-12-26",
    "end": "2026-12-29",
    "label": "BTS at Stadion Utama GBK (26, 27, 29 Dec)",
@@ -891,7 +885,8 @@
   "Alcohol-free perfume primers and 'longevity prep' steps reaching local brands.",
   "Salty-honey and 'salted skin' gourmands in niche launches, and whether local brands follow.",
   "Twin-ended or dual-chamber bottles that pair two scents for layering (Dieline 2026 pick).",
-  "Wet-earth (geosmin) and herbal fougère notes moving from European forecasts into Asian launches."
+  "Wet-earth (geosmin) and herbal fougère notes moving from European forecasts into Asian launches.",
+  "Turmeric (kunyit) and other warm spices in local launches after 2027 forecasts named them."
  ],
  "coverage": "Open web only: news, retail listings, review sites and published data. X, TikTok, Instagram and Shopee are not read directly, so social buzz is under-represented. Product facts come from SAFF's own product list (names and notes only).",
  "sources": [
@@ -1740,6 +1735,12 @@
    "source": "Office Holidays",
    "url": "https://www.officeholidays.com/holidays/indonesia/chinese-new-year",
    "confidence": "Reference"
+  },
+  {
+   "item": "2027 warm spices (saffron, turmeric), clean-warm freshness",
+   "source": "The Zoe Report (23 Dec 2026)",
+   "url": "https://www.thezoereport.com/beauty/2027-fragrance-trends",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
@@ -1821,7 +1822,7 @@
  "segments": [
   {
    "name": "Fragrance",
-   "message": "Tea florals and coconut are leaving niche, and 2027 lists trade sugar for bitter-herbal and wet-earth notes. Sonnet 116 and Coco give SAFF a head start; pandan, palm sugar and a first-rain scent are still open.",
+   "message": "2027 forecasts favour tea florals, coconut and warm spices like saffron and turmeric over sugar, with wet-earth greens rising. Sonnet 116, Coco and SAFF give a head start; osmanthus, pandan and kunyit are still open.",
    "happening": [
     {
      "text": "Chagee's floral milk teas (osmanthus oolong, jasmine, gardenia) became a Jakarta habit after its 2025 opening at PIK Avenue.",
@@ -1839,15 +1840,15 @@
      "url": "https://www.idntimes.com/men/grooming/7-aroma-parfum-yang-diprediksi-bakal-populer-di-2027-c1c2-01-ntny8-fdjs9k"
     },
     {
-     "text": "A 2027 forecast swaps sweet gourmands for bitter cacao and herbs, plus wet-earth greens.",
-     "source": "ELLE Belgium",
-     "url": "https://www.elle.be/nl/445293-dit-zijn-de-parfumtrends-die-2027-zullen-bepalen.html"
+     "text": "Givaudan and dsm-firmenich perfumers tip saffron, turmeric and 'clean warm' freshness for 2027.",
+     "source": "The Zoe Report",
+     "url": "https://www.thezoereport.com/beauty/2027-fragrance-trends"
     }
    ],
    "saff_has": [
     "Tea already: Sonnet 116 (fukamushicha + rice powder + milk mousse), Annabel Lee (iced lychee tea), Remedia Amoris (kyobancha).",
     "Coco is listed by local press as a coconut-accented Extrait; CHNO has coffee.",
-    "Jasmine sambac or sampaguita in Rae Nira, Alencine, S.O.F.R and Eulalie; honey in Kirithra."
+    "Saffron leads the SAFF Extrait; jasmine sambac or sampaguita in Rae Nira, Alencine, S.O.F.R and Eulalie."
    ],
    "gaps": [
     "No osmanthus / oolong milk tea",
