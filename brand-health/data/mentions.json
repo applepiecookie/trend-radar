@@ -7167,5 +7167,36 @@
    "New launch"
   ],
   "summary": "Brand-supplied story credits Mykonos' 50 ml tin-can bottle and KOL collabs for its growth."
+ },
+ {
+  "id": "m476",
+  "date": "2026-12-25",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "FINN.no",
+  "url": "https://www.finn.no/454417446",
+  "type": "Retail content",
+  "sentiment": "Neutral",
+  "themes": [
+   "Availability",
+   "Authenticity & fakes"
+  ],
+  "summary": "Second-hand listing on a Norwegian marketplace resells SAFF S.O.T.B, another unofficial overseas channel."
+ },
+ {
+  "id": "m477",
+  "date": "2025-07-17",
+  "date_approx": false,
+  "brand": "HMNS",
+  "source_name": "Popbela",
+  "url": "https://www.popbela.com/beauty/make-up/kolaborasi-parfum-hmns-n3v01-00-fzpls-z2mzdn",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "New launch",
+   "Price & value",
+   "Longevity"
+  ],
+  "summary": "Listicle of seven HMNS collab scents at about Rp185k–398k, led by SORE Eterna, which sold out fast."
  }
 ]

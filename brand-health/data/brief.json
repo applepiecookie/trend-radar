@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24",
- "headline": "HMNS caught up with SAFF on Female Daily: 4.31 today vs 4.15 on 28 Nov, now level with SAFF's 4.31. Alchemist leads at 4.43. SAFF price gaps on Alencine and Hand Potion remain.",
+ "date": "2026-12-25",
+ "headline": "SAFF holds 4.31 on Female Daily (1,758 reviews, all 16 products unchanged since 21 Dec), level with HMNS at 4.31. Alchemist leads at 4.43. Price gaps and unofficial resale remain the main risks.",
  "kpis_note": "Awareness and NPS need a consumer survey; they are not measured from public web data.",
  "insights": [
   {
@@ -8,7 +8,7 @@
    "evidence": "ratings"
   },
   {
-   "text": "SAFF's last read was 4.31 on 21 Dec, so HMNS now ties SAFF; Alchemist holds 4.43 from 571 reviews, all 16 products unchanged.",
+   "text": "SAFF re-read today at 4.31 from 1,758 reviews, same as 21 Dec; it now ties HMNS. Alchemist holds 4.43 from 571 reviews, unchanged.",
    "evidence": "ratings"
   },
   {
@@ -20,8 +20,8 @@
    "evidence": "m464"
   },
   {
-   "text": "SAFF Extrait is resold abroad on eBay by a third party, adding to unofficial channels where buyers cannot check authenticity.",
-   "evidence": "m474"
+   "text": "SAFF is resold abroad by third parties on eBay and now a Norwegian second-hand site, where buyers cannot check authenticity.",
+   "evidence": "m476"
   }
  ],
  "recommendations": [
@@ -47,10 +47,10 @@
   }
  ],
  "watch": [
-  "HMNS 4.31 vs SAFF 4.31: check SAFF's next read",
+  "SAFF 4.31 = HMNS 4.31: who moves first",
   "Alencine price: Rp319k vs ~Rp400k across outlets",
   "Hand Potion early reviews: texture, scent strength, price",
   "Cascavel (4.0) and Iliad (4.3): check whether the drop holds",
-  "Unofficial resale (eBay, decants) and packaging complaints"
+  "Unofficial resale abroad (eBay, FINN.no) and packaging complaints"
  ]
 }
