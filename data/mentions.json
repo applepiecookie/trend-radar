@@ -5854,5 +5854,21 @@
   "date_approx": false,
   "source_name": "Marie Claire UK",
   "url": "https://www.marieclaire.co.uk/beauty/fragrance/k-fragrance"
+ },
+ {
+  "id": "t015-kabarbursa-harbolnas-20261205",
+  "trend_id": "t015",
+  "date": "2026-12-05",
+  "date_approx": false,
+  "source_name": "KabarBursa",
+  "url": "https://www.kabarbursa.com/makro/harbolnas-2026-bidik-transaksi-rp40-triliun-promosi-merambah-jasa-dan-hiburan-digital"
+ },
+ {
+  "id": "t092-tgmresearch-20261118",
+  "trend_id": "t092",
+  "date": "2026-11-18",
+  "date_approx": false,
+  "source_name": "TGM Research",
+  "url": "https://tgmresearch.com/ramadan-consumer-spending-insights-2027.html"
  }
 ]
