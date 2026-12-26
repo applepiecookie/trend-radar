@@ -2982,14 +2982,15 @@
   "source_type": "News & industry",
   "source_name": "The Zoe Report",
   "url": "https://www.thezoereport.com/beauty/2027-fragrance-trends",
-  "strength": "Early",
+  "strength": "Medium",
   "status": "New",
   "stage": "Upstream",
   "local_fit": 3,
   "keywords": [
    "turmeric",
    "saffron",
-   "spices"
+   "spices",
+   "body wash"
   ],
   "saff": {
    "status": "Partial",
