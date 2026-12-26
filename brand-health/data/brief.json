@@ -1,19 +1,19 @@
 {
- "date": "2026-12-25",
- "headline": "SAFF holds 4.31 on Female Daily (1,758 reviews, all 16 products unchanged since 21 Dec), level with HMNS at 4.31. Alchemist leads at 4.43. Price gaps and unofficial resale remain the main risks.",
+ "date": "2026-12-26",
+ "headline": "Ratings are flat: SAFF and HMNS tie at 4.31, Alchemist 4.43. Holiday lists put SAFF next to HMNS and Mykonos, with Morfosia ranked #2 by Popbela at the lowest price shown.",
  "kpis_note": "Awareness and NPS need a consumer survey; they are not measured from public web data.",
  "insights": [
   {
-   "text": "HMNS rose to 4.31 from 1,554 reviews (4.15 on 28 Nov). Orgasm now shows 4.3 (was 4.0), Drops of Sunshine 4.7 (was 4.3), new SORE Eterna 4.9.",
-   "evidence": "ratings"
+   "text": "Popbela's 25 Dec list ranks SAFF Morfosia #2 at about Rp230k, cheaper than HMNS ORGSM (~Rp320k) and Mykonos Monaco Royale (~Rp450k).",
+   "evidence": "m478"
   },
   {
    "text": "SAFF re-read today at 4.31 from 1,758 reviews, same as 21 Dec; it now ties HMNS. Alchemist holds 4.43 from 571 reviews, unchanged.",
    "evidence": "ratings"
   },
   {
-   "text": "SAFF's Hand Potion launch lists the cream at Rp129k and Rp79k, and the gift set at Rp299k and Rp199k, on the same page.",
-   "evidence": "m454"
+   "text": "Three holiday lists from 23-24 Dec feature SAFF (Morfosia, S.O.T.B, Coco) alongside HMNS and Mykonos; none of them mentions a complaint.",
+   "evidence": "m479"
   },
   {
    "text": "Media quote different prices for the new Alencine: Rp319k in Popbela (6 Nov) and about Rp400k in Wolipop (22 Oct).",
@@ -47,9 +47,9 @@
   }
  ],
  "watch": [
-  "SAFF 4.31 = HMNS 4.31: who moves first",
+  "SAFF 4.31 = HMNS 4.31: no change for 5 days",
   "Alencine price: Rp319k vs ~Rp400k across outlets",
-  "Hand Potion early reviews: texture, scent strength, price",
+  "Mykonos at Ulta US (35 products, online only): watch export pressure",
   "Cascavel (4.0) and Iliad (4.3): check whether the drop holds",
   "Unofficial resale abroad (eBay, FINN.no) and packaging complaints"
  ]

@@ -7198,5 +7198,94 @@
    "Longevity"
   ],
   "summary": "Listicle of seven HMNS collab scents at about Rp185k–398k, led by SORE Eterna, which sold out fast."
+ },
+ {
+  "id": "m478",
+  "date": "2026-12-25",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Popbela",
+  "url": "https://www.popbela.com/beauty/make-up/parfum-lokal-wanita-terbaik-2026-n3v01-00-3hqh1-x6t67h",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Price & value",
+   "Brand reputation"
+  ],
+  "summary": "Popbela ranks SAFF Morfosia #2 of seven top local women's perfumes at about Rp230k, below HMNS ORGSM (~Rp320k) and Mykonos Monaco Royale (~Rp450k)."
+ },
+ {
+  "id": "m479",
+  "date": "2026-12-24",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Harian Banyuasin (Disway)",
+  "url": "https://harianbanyuasin.disway.id/kecantikan/read/657843/7-parfum-lokal-aroma-mewah-untuk-pesta-tahun-baru-wanginya-elegan",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Brand reputation"
+  ],
+  "summary": "New Year party listicle picks SAFF S.O.T.B as a modern, not overpowering scent, next to HMNS Orgasm and Mykonos Aphrodite."
+ },
+ {
+  "id": "m480",
+  "date": "2026-12-23",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Suara Yoursay",
+  "url": "https://yoursay.suara.com/lifestyle/2026/12/23/150000/5-rekomendasi-parfum-lokal-aroma-citrus-yang-segar-dan-tahan-lama",
+  "type": "Forum & social",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character"
+  ],
+  "summary": "Reader-submitted citrus list includes SAFF Coco as a refined evening scent; no longevity or price given for SAFF."
+ },
+ {
+  "id": "m481",
+  "date": "2025-04-04",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "TIMES Indonesia (Timika)",
+  "url": "https://timika.times.co.id/news/berita/HeNxwq8OY/5-Rekomendasi-Parfum-Lokal-Paling-Diburu",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Price & value"
+  ],
+  "summary": "Older list puts SAFF at 6-8 hours wear and Rp199k-219k, with Onix at Rp129k (30 ml) and Rp247k (50 ml)."
+ },
+ {
+  "id": "m482",
+  "date": "2026-12-24",
+  "date_approx": false,
+  "brand": "HMNS",
+  "source_name": "Medcom",
+  "url": "https://www.medcom.id/gaya/beauty/ObzRlV0b-5-pilihan-parfum-clean-hangat-buat-acara-natal-bersama-keluarga",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character"
+  ],
+  "summary": "Christmas picks feature HMNS Alpha Femme plus Mykonos Vanilla Clouds and Aphrodite; SAFF is not included."
+ },
+ {
+  "id": "m483",
+  "date": "2026-12-05",
+  "date_approx": false,
+  "brand": "Mykonos",
+  "source_name": "Fragrance Index",
+  "url": "https://fragranceindex.ai/journal/mykonos-perfume-at-ulta",
+  "type": "Retail content",
+  "sentiment": "Neutral",
+  "themes": [
+   "Availability",
+   "New launch"
+  ],
+  "summary": "Mykonos launched at US retailer Ulta in early December with 35 online-only products priced about $33-60."
  }
 ]
