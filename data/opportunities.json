@@ -1180,5 +1180,33 @@
    "8 ml & 2 ml sizes"
   ],
   "gap": "First SAFF scent with turmeric and a jamu story"
+ },
+ {
+  "id": "o43",
+  "segment": "Packaging & format",
+  "rank": 9,
+  "name": "Note-Icon 8 ml Sleeves",
+  "timing": "Test next",
+  "format": "Printed sleeve for 8 ml Extraits and Cloud Mist thumbnails",
+  "price": "Same as current 8 ml",
+  "notes": [
+   "iced lychee tea",
+   "rice powder",
+   "fukamushicha"
+  ],
+  "packaging": "Three small icons per scent on the sleeve and listing image",
+  "target": "First-time buyers browsing Shopee and TikTok Shop",
+  "why": "Native now prints note icons on every pack of its new six-scent range. SAFF's notes are unusual, so pictures can explain them at thumbnail size.",
+  "trend_ids": [
+   "t096",
+   "t023",
+   "t051"
+  ],
+  "builds_on": [
+   "8 ml & 2 ml sizes",
+   "Sonnet 116",
+   "Annabel Lee"
+  ],
+  "gap": "Visual note cues on small sizes"
  }
 ]

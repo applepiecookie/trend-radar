@@ -6038,5 +6038,53 @@
   "date_approx": false,
   "source_name": "Dreamlab (citing Vogue Business)",
   "url": "https://dreamlab.id/tren-body-care-2027/"
+ },
+ {
+  "id": "t096-beautypackaging-native-20261221",
+  "trend_id": "t096",
+  "date": "2026-12-21",
+  "date_approx": false,
+  "source_name": "Beauty Packaging",
+  "url": "https://www.beautypackaging.com/breaking-news/native-combines-trending-fragrances-in-a-new-fusions-collection/"
+ },
+ {
+  "id": "t049-beautypackaging-native-20261221",
+  "trend_id": "t049",
+  "date": "2026-12-21",
+  "date_approx": false,
+  "source_name": "Beauty Packaging",
+  "url": "https://www.beautypackaging.com/breaking-news/native-combines-trending-fragrances-in-a-new-fusions-collection/"
+ },
+ {
+  "id": "t084-blindbuyme-2027-20261218",
+  "trend_id": "t084",
+  "date": "2026-12-18",
+  "date_approx": false,
+  "source_name": "BlindBuyMe",
+  "url": "https://blindbuyme.com/blogs/news/fragrance-trends-2027"
+ },
+ {
+  "id": "t008-blindbuyme-2027-20261218",
+  "trend_id": "t008",
+  "date": "2026-12-18",
+  "date_approx": false,
+  "source_name": "BlindBuyMe",
+  "url": "https://blindbuyme.com/blogs/news/fragrance-trends-2027"
+ },
+ {
+  "id": "t074-gcn-week49-20261205",
+  "trend_id": "t074",
+  "date": "2026-12-05",
+  "date_approx": false,
+  "source_name": "Global Cosmetics News",
+  "url": "https://www.globalcosmeticsnews.com/global-cosmetics-news-weekly-review-week-49-december-2026/"
+ },
+ {
+  "id": "t076-cosmeticsbusiness-decpicks-20261211",
+  "trend_id": "t076",
+  "date": "2026-12-11",
+  "date_approx": false,
+  "source_name": "Cosmetics Business",
+  "url": "https://cosmeticsbusiness.com/cb-picks-6-new-beauty-launches-dec26"
  }
 ]

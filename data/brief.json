@@ -1,6 +1,6 @@
 {
- "date": "2026-12-26",
- "one_line": "BTS plays GBK tonight: push the 8 ml night-wear Extraits with a timed wear test, the proof concert fans want before 29 Dec.",
+ "date": "2026-12-27",
+ "one_line": "BTS plays GBK again tonight and on 29 Dec: keep the 8 ml concert kit and wear test running, then re-skin the same sets for Ramadan by mid-January.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -490,7 +490,7 @@
   {
    "id": "a4",
    "action": "8 ml discovery sets: holiday, then Ramadan",
-   "detail": "Build a 3–4 scent 8 ml set for Harbolnas and Christmas now, with an optional clip-on charm sleeve; re-skin it for Ramadan & Lebaran 2027 with a Body or Hand Potion. BPOM now reviews perfume and kits in 3 working days; check the kit rules early. Before sign-off, check each set at Shopee thumbnail size and that it opens with one hand.",
+   "detail": "Build a 3–4 scent 8 ml set for Harbolnas and Christmas now, with an optional clip-on charm sleeve; re-skin it for Ramadan & Lebaran 2027 with a Body or Hand Potion. BPOM now reviews perfume and kits in 3 working days; check the kit rules early. Before sign-off, add simple note icons and check each set at Shopee thumbnail size and that it opens with one hand.",
    "type": "Bundle + Pack",
    "horizon": "Now",
    "effort": "M",
@@ -508,7 +508,8 @@
     "t087",
     "t023",
     "t083",
-    "t051"
+    "t051",
+    "t096"
    ],
    "metric": "Sets launched by mid-Jan 2027; share of new customers buying a set"
   },
@@ -1741,6 +1742,12 @@
    "source": "The Zoe Report (23 Dec 2026)",
    "url": "https://www.thezoereport.com/beauty/2027-fragrance-trends",
    "confidence": "Editorial"
+  },
+  {
+   "item": "Native Fragrance Fusions: note icons on pack",
+   "source": "Beauty Packaging (21 Dec 2026)",
+   "url": "https://www.beautypackaging.com/breaking-news/native-combines-trending-fragrances-in-a-new-fusions-collection/",
+   "confidence": "Trade press"
   }
  ],
  "scent_worlds": [
@@ -1945,7 +1952,7 @@
   },
   {
    "name": "Packaging & format",
-   "message": "Small sizes are the growth engine and packs now sell layering itself: twin-ended bottles, bag charms, solids and oils. Recruit with SAFF's 8 ml sets and pairs now, then test a stick or roll-on.",
+   "message": "Small sizes are the growth engine and packs now explain and sell layering at a glance: note icons, bag charms, solids and oils. Recruit with SAFF's 8 ml sets and pairs now, then test a stick or roll-on.",
    "happening": [
     {
      "text": "Spate ranks mini perfume as 2026's top beauty trend (+78.4%); minis are 38% of US prestige fragrance sales.",
@@ -1963,9 +1970,9 @@
      "url": "https://www.glossy.co/beauty/can-solid-perfume-be-the-next-body-mist/"
     },
     {
-     "text": "Designers named a twin-ended bottle, two formulas with a sprayer at each end, among 2026's best packs.",
-     "source": "Dieline",
-     "url": "https://thedieline.com/designers-on-their-favorite-packaging-of-2026-2"
+     "text": "Native's new six-scent body-care range shows note icons on every pack, from body wash to deo.",
+     "source": "Beauty Packaging",
+     "url": "https://www.beautypackaging.com/breaking-news/native-combines-trending-fragrances-in-a-new-fusions-collection/"
     }
    ],
    "saff_has": [

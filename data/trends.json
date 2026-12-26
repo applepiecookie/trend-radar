@@ -3000,5 +3000,38 @@
    ],
    "note": "SAFF already leads with saffron, but no SAFF scent uses turmeric or tells a jamu story."
   }
+ },
+ {
+  "id": "t096",
+  "found": "2026-12-27",
+  "published": "2026-12",
+  "segment": "Packaging & format",
+  "category": "Packaging & design",
+  "trend": "Note icons on pack explain scent",
+  "summary": "Native's six-scent Fragrance Fusions range (e.g. peach-pistachio, honey-horchata) shows icons of each note on the pack, across body wash, deo, lotion, soap and hair care.",
+  "angle": "Shoppers judge scent from a small Shopee or TikTok Shop thumbnail, so simple note icons can explain an Extrait or Cloud Mist without words.",
+  "idea": "Test note icons (e.g. tea cup, lychee, rice) on 8 ml sleeves and Cloud Mist thumbnails for Sonnet 116 and Annabel Lee.",
+  "source_type": "News & industry",
+  "source_name": "Beauty Packaging",
+  "url": "https://www.beautypackaging.com/breaking-news/native-combines-trending-fragrances-in-a-new-fusions-collection/",
+  "strength": "Early",
+  "status": "New",
+  "stage": "Lead market",
+  "local_fit": 3,
+  "keywords": [
+   "thumbnail design",
+   "gourmand",
+   "pistachio",
+   "deodorant"
+  ],
+  "saff": {
+   "status": "White space",
+   "products": [
+    "8 ml & 2 ml sizes",
+    "Sonnet 116",
+    "Annabel Lee"
+   ],
+   "note": "SAFF packs name notes in text only; no visual note cues on small sizes or thumbnails."
+  }
  }
 ]
