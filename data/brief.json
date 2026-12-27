@@ -1,6 +1,6 @@
 {
- "date": "2026-12-27",
- "one_line": "BTS plays GBK again tonight and on 29 Dec: keep the 8 ml concert kit and wear test running, then re-skin the same sets for Ramadan by mid-January.",
+ "date": "2026-12-28",
+ "one_line": "Matcha is Korea's fastest-rising perfume note and 2027's flavour of the year; SAFF can claim it now by telling Sonnet 116 as its green-tea milk mist.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -38,8 +38,8 @@
   },
   {
    "title": "Tea is SAFF's Cloud Mist signature; osmanthus is the next tea",
-   "text": "Premium tea bars made osmanthus oolong a Jakarta cue, and Octarine now sells osmanthus in a Rp69k EDP. SAFF's mists already use iced lychee tea, kyobancha and fukamushicha.",
-   "so_what": "Market the mists as a tea collection now; brief an osmanthus-oolong mist as the next one rather than entering crowded matcha.",
+   "text": "Premium tea bars made osmanthus oolong a Jakarta cue, and Octarine sells osmanthus in a Rp69k EDP. In Korea, matcha and milk notes grew over 1,000% in a year. SAFF's mists already use iced lychee tea, kyobancha and fukamushicha.",
+   "so_what": "Market the mists as a tea collection now, with Sonnet 116 as the green-tea milk answer to matcha; brief an osmanthus-oolong mist as the next one rather than a me-too matcha.",
    "products": [
     "Annabel Lee",
     "Remedia Amoris",
@@ -47,7 +47,8 @@
    ],
    "trend_ids": [
     "t045",
-    "t005"
+    "t005",
+    "t097"
    ]
   },
   {
@@ -342,7 +343,7 @@
   {
    "id": "a1",
    "action": "Concert kit for December",
-   "detail": "Pair two 8 ml night-wear Extraits with a 'still there at 11 pm' wear test, timed for the BTS shows at GBK.",
+   "detail": "Pair two 8 ml night-wear Extraits with a 'still there at 11 pm' wear test for BTS (29 Dec) and January's stadium shows (BIGBANG, ENHYPEN, Westlife).",
    "type": "Content + Bundle",
    "horizon": "Now",
    "effort": "S",
@@ -357,7 +358,7 @@
     "t044",
     "t081"
    ],
-   "metric": "Kit sell-through by 31 Dec; UGC posts using the wear-test format"
+   "metric": "Kit sell-through by 31 Jan; UGC posts using the wear-test format"
   },
   {
    "id": "a8",
@@ -489,8 +490,8 @@
   },
   {
    "id": "a4",
-   "action": "8 ml discovery sets: holiday, then Ramadan",
-   "detail": "Build a 3–4 scent 8 ml set for Harbolnas and Christmas now, with an optional clip-on charm sleeve; re-skin it for Ramadan & Lebaran 2027 with a Body or Hand Potion. BPOM now reviews perfume and kits in 3 working days; check the kit rules early. Before sign-off, add simple note icons and check each set at Shopee thumbnail size and that it opens with one hand.",
+   "action": "8 ml discovery sets for Imlek and Ramadan",
+   "detail": "Re-skin the 3–4 scent 8 ml set for Imlek, Ramadan & Lebaran 2027 with a Body or Hand Potion, live by mid-January; optional clip-on charm sleeve. BPOM reviews perfume and kits in 3 working days; check kit rules early. Add note icons and check each set at Shopee thumbnail size and one-hand opening.",
    "type": "Bundle + Pack",
    "horizon": "Now",
    "effort": "M",
@@ -577,7 +578,7 @@
   {
    "id": "a17",
    "action": "'Drinks you can wear' content",
-   "detail": "Show Sonnet 116 as green milk tea with rice and Annabel Lee as iced lychee tea, next to the drinks people already buy. Milky scents now have their own trade roundups and a local hojicha latte perfume just launched, so move first.",
+   "detail": "Show Sonnet 116 as green milk tea with rice and Annabel Lee as iced lychee tea, next to the drinks people already buy. Matcha, milk and rice are Korea's fastest-rising notes, so lead January posts with Sonnet 116 as SAFF's green-tea milk.",
    "type": "Content",
    "horizon": "Now",
    "effort": "S",
@@ -591,14 +592,15 @@
     "t005",
     "t045",
     "t056",
-    "t030"
+    "t030",
+    "t097"
    ],
    "metric": "Saves and shares vs other Cloud Mist posts"
   },
   {
    "id": "a18",
    "action": "Solid stick or oil touch-up test",
-   "detail": "Scope an alcohol-free touch-up partner to the 8 ml spray in Loui and SAFF: a solid stick or a 10 ml roll-on oil (Chanel's perfume oil is a 2027 packaging finalist). Both answer the halal-friendly gap; check wear time in heat.",
+   "detail": "Scope an alcohol-free touch-up partner to the 8 ml spray in Loui and SAFF: a refillable solid stick (Floral Street sells one at £25, refills £16) or a 10 ml strap-on roll-on oil (Japan, ¥2,200). Both answer the halal-friendly gap; check wear time in heat. Cosmetics halal certification is due by October 2028, so build it into the brief.",
    "type": "NPD",
    "horizon": "Later",
    "effort": "M",
@@ -611,7 +613,9 @@
    "trend_ids": [
     "t055",
     "t035",
-    "t082"
+    "t082",
+    "t076",
+    "t086"
    ],
    "metric": "Feasibility and cost note; wear-time test at 30°C"
   },
@@ -671,7 +675,7 @@
   {
    "id": "a23",
    "action": "Tell Coco as SAFF's coconut pick",
-   "detail": "A local 2027 trend roundup lists Coco as a coconut-accented Extrait, and coconut tops 2027 scent lists. Use that framing in January content and on Coco's listing, with a fresh, non-sweet angle.",
+   "detail": "A local 2027 trend roundup lists Coco as a coconut-accented Extrait, and coconut tops 2027 scent lists. Use that framing in January content and on Coco's listing, with a fresh, non-sweet angle; state its Extrait strength and wear time.",
    "type": "Content",
    "horizon": "Now",
    "effort": "S",
@@ -681,7 +685,8 @@
    ],
    "trend_ids": [
     "t078",
-    "t001"
+    "t001",
+    "t098"
    ],
    "metric": "Coco listing views and add-to-cart, Jan vs Dec"
   },
@@ -844,6 +849,7 @@
   }
  ],
  "watch": [
+  "Scarlett's KALA arriving in Indonesia in January, incl. a melati scent (Becoming), and whether it lists concentration or wear claims.",
   "Dear Helen's Indonesian launch (six 'emotional fragrance' scents on Shopee and TikTok Shop).",
   "Perfume oils and roll-ons (Chanel's 2027 finalist) moving into local brands.",
   "Octarine's rise into Shopee's top 5 (3.02% in Q3) and what drives it.",
@@ -1754,6 +1760,18 @@
    "source": "PR Newswire (23 Dec 2026)",
    "url": "https://www.prnewswire.com/apac/news-releases/scarlett-prive-debuts-kala-in-singapore-bridging-indonesian-heritage-with-global-perfumery-through-renowned-master-perfumer-quentin-bisch-302974232.html",
    "confidence": "Press release"
+  },
+  {
+   "item": "Korean note growth: matcha, milk, rice (Spate data)",
+   "source": "Perfumer & Flavorist (14 Dec 2026)",
+   "url": "https://www.perfumerflavorist.com/fragrance/fine-fragrance/news/22980081/cracking-the-kfragrance-code-matcha-milky-gourmands-and-skinclose-formats-power-south-koreas-scent-surge",
+   "confidence": "Trade press"
+  },
+  {
+   "item": "Floral Street refillable Scentsticks",
+   "source": "TheIndustry.beauty (1 Sep 2026)",
+   "url": "https://theindustry.beauty/floral-street-taps-into-scentmaxxing-trend-with-new-refillable-scentsticks/",
+   "confidence": "Trade press"
   }
  ],
  "scent_worlds": [
@@ -1835,7 +1853,7 @@
  "segments": [
   {
    "name": "Fragrance",
-   "message": "2027 forecasts favour tea florals, coconut and warm spices like saffron and turmeric over sugar, with wet-earth greens rising. Sonnet 116, Coco and SAFF give a head start; osmanthus, pandan and kunyit are still open.",
+   "message": "2027 favours tea, milk and coconut over sugar, and in Korea matcha now grows faster than any other note. Sonnet 116, Coco and SAFF give a head start; osmanthus, pandan and kunyit are still open.",
    "happening": [
     {
      "text": "Chagee's floral milk teas (osmanthus oolong, jasmine, gardenia) became a Jakarta habit after its 2025 opening at PIK Avenue.",
@@ -1853,13 +1871,13 @@
      "url": "https://www.idntimes.com/men/grooming/7-aroma-parfum-yang-diprediksi-bakal-populer-di-2027-c1c2-01-ntny8-fdjs9k"
     },
     {
-     "text": "Givaudan and dsm-firmenich perfumers tip saffron, turmeric and 'clean warm' freshness for 2027.",
-     "source": "The Zoe Report",
-     "url": "https://www.thezoereport.com/beauty/2027-fragrance-trends"
+     "text": "Korean matcha perfume interest rose over 1,000% in a year; milk and rice notes too.",
+     "source": "Perfumer & Flavorist",
+     "url": "https://www.perfumerflavorist.com/fragrance/fine-fragrance/news/22980081/cracking-the-kfragrance-code-matcha-milky-gourmands-and-skinclose-formats-power-south-koreas-scent-surge"
     }
    ],
    "saff_has": [
-    "Tea already: Sonnet 116 (fukamushicha + rice powder + milk mousse), Annabel Lee (iced lychee tea), Remedia Amoris (kyobancha).",
+    "Tea already: Sonnet 116 (fukamushicha green tea + rice powder + milk mousse), Annabel Lee (iced lychee tea), Remedia Amoris (kyobancha).",
     "Coco is listed by local press as a coconut-accented Extrait; CHNO has coffee.",
     "Saffron leads the SAFF Extrait; jasmine sambac or sampaguita in Rae Nira, Alencine, S.O.F.R and Eulalie."
    ],
@@ -1971,14 +1989,14 @@
      "url": "https://www.specialchem.com/cosmetics/news/dsm-firmenich-unveils-fragrance-collection-inspired-by-pantone-color-of-the-year-2027"
     },
     {
-     "text": "Solid perfume searches rose 174.6% in 2025; Sol de Janeiro's alcohol-free balm sticks claim up to 10 hours.",
-     "source": "Glossy",
-     "url": "https://www.glossy.co/beauty/can-solid-perfume-be-the-next-body-mist/"
-    },
-    {
      "text": "Native's new six-scent body-care range shows note icons on every pack, from body wash to deo.",
      "source": "Beauty Packaging",
      "url": "https://www.beautypackaging.com/breaking-news/native-combines-trending-fragrances-in-a-new-fusions-collection/"
+    },
+    {
+     "text": "Floral Street's refillable solid scent sticks sell at £25, with £16 snap-in refills, for layering over sprays.",
+     "source": "TheIndustry.beauty",
+     "url": "https://theindustry.beauty/floral-street-taps-into-scentmaxxing-trend-with-new-refillable-scentsticks/"
     }
    ],
    "saff_has": [

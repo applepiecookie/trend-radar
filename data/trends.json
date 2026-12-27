@@ -2249,7 +2249,7 @@
   "source_type": "News & industry",
   "source_name": "IDN Times",
   "url": "https://www.idntimes.com/men/grooming/rekomendasi-parfum-lokal-aroma-jasmine-sambac-c1c2-01-491ts-ds75gk",
-  "strength": "Early",
+  "strength": "Medium",
   "status": "Ongoing",
   "stage": "Local early adopters",
   "local_fit": 3,
@@ -2565,13 +2565,13 @@
   "segment": "Packaging & format",
   "category": "Product format",
   "trend": "Perfume oils become a prestige format",
-  "summary": "Chanel's Extrait perfume oil (35 ml) and a purse-size Extrait are among 453-entry Paris Packaging Week 2027 finalists. Oils give an alcohol-free, close-to-skin way to wear an Extrait.",
+  "summary": "Chanel's Extrait perfume oil (35 ml) and a purse-size Extrait are among 453-entry Paris Packaging Week 2027 finalists. Oils give an alcohol-free, close-to-skin way to wear an Extrait. Japan now sells a 10 ml strap-on roll-on oil for ¥2,200.",
   "angle": "Oil is alcohol-free and familiar to Indonesian shoppers through attar, so it can answer halal-minded and sensitive-skin needs without a new scent.",
   "idea": "Test a 10 ml roll-on perfume oil of two existing Extraits, Loui and Rae Nira, as an alcohol-free touch-up next to the 8 ml spray.",
   "source_type": "News & industry",
   "source_name": "Premium Beauty News",
   "url": "https://www.premiumbeautynews.com/en/paris-packaging-week-unveils-the,28675",
-  "strength": "Early",
+  "strength": "Medium",
   "status": "Ongoing",
   "stage": "Lead market",
   "local_fit": 2,
@@ -2579,7 +2579,8 @@
    "perfume oil",
    "alcohol-free",
    "extrait",
-   "travel size"
+   "travel size",
+   "roll-on"
   ],
   "saff": {
    "status": "White space",
@@ -2666,7 +2667,7 @@
   "source_name": "FoodNavigator",
   "url": "https://www.foodnavigator.com/Article/2026/12/17/2027-beverage-trends-reshaping-how-consumers-drink/",
   "strength": "Medium",
-  "status": "New",
+  "status": "Ongoing",
   "stage": "Lead market",
   "local_fit": 2,
   "keywords": [
@@ -3033,6 +3034,70 @@
     "Annabel Lee"
    ],
    "note": "SAFF packs name notes in text only; no visual note cues on small sizes or thumbnails."
+  }
+ },
+ {
+  "id": "t097",
+  "found": "2026-12-28",
+  "published": "2026-12",
+  "segment": "Fragrance",
+  "category": "Scent & notes",
+  "trend": "Matcha leads Korea's note growth",
+  "summary": "In Korea, matcha was the fastest-growing perfume note in 2025–26 (over 1,000% up), with milk, soy milk and rice also up over 1,000% (Spate). dsm-firmenich names 'matcha splash' its 2027 flavour of the year.",
+  "angle": "Korea leads Indonesian taste in scent, and SAFF already owns a green tea + milk + rice mist, so it can ride the matcha-milk mood without a new launch.",
+  "idea": "Tell Sonnet 116 as SAFF's 'green tea milk' answer to the matcha craze in January content, paired with Solace of Sonnet Hand Dew, rather than launching a me-too matcha.",
+  "source_type": "Research & surveys",
+  "source_name": "Perfumer & Flavorist (Spate data)",
+  "url": "https://www.perfumerflavorist.com/fragrance/fine-fragrance/news/22980081/cracking-the-kfragrance-code-matcha-milky-gourmands-and-skinclose-formats-power-south-koreas-scent-surge",
+  "strength": "Strong",
+  "status": "New",
+  "stage": "Lead market",
+  "local_fit": 3,
+  "keywords": [
+   "matcha",
+   "green tea",
+   "milk",
+   "rice",
+   "soy milk"
+  ],
+  "saff": {
+   "status": "Partial",
+   "products": [
+    "Sonnet 116",
+    "Solace of Sonnet Hand Dew"
+   ],
+   "note": "Sonnet 116 has fukamushicha green tea, rice powder and milk mousse, but no SAFF scent is sold as matcha."
+  }
+ },
+ {
+  "id": "t098",
+  "found": "2026-12-28",
+  "published": "2026-12",
+  "segment": "Fragrance",
+  "category": "Product format",
+  "trend": "Oil percentage becomes the selling claim",
+  "summary": "Niche houses now put concentration in the name: Amouage Decision 42 is 42% perfume oil and Cépages' Eau Lithique 60%. Elle lists concentrated extracts among seven 2027 trends.",
+  "angle": "Every SAFF scent is already an Extrait, so stating concentration and wear hours turns a quiet fact into proof against cheap mass 'Extraits'.",
+  "idea": "Add the Extrait concentration and a tested wear time to every SAFF Extrait listing and 8 ml sleeve, starting with the night-wear picks S.O.T.B, CHNO and Las Pozas.",
+  "source_type": "News & industry",
+  "source_name": "Elle Belgique",
+  "url": "https://www.elle.be/fr/484359-tendances-parfum-qui-vont-marquer-2027.html",
+  "strength": "Early",
+  "status": "New",
+  "stage": "Upstream",
+  "local_fit": 3,
+  "keywords": [
+   "extrait",
+   "perfume oil",
+   "longevity"
+  ],
+  "saff": {
+   "status": "Covered",
+   "products": [
+    "All Extraits",
+    "8 ml & 2 ml sizes"
+   ],
+   "note": "All 24 Extraits are Extrait de Parfum, but listings do not state oil % or wear hours."
   }
  }
 ]

@@ -369,11 +369,12 @@
   ],
   "packaging": "Slim twist-up stick that fits a pocket or pouch",
   "target": "Concert-goers, commuters and halal-minded shoppers",
-  "why": "Solid perfume searches rose 174.6% in 2025 and Sol de Janeiro's balm sticks claim 10-hour wear. It is spill-proof and alcohol-free.",
+  "why": "Solid perfume searches rose 174.6% in 2025, and Floral Street now sells refillable solid sticks for layering. A stick is alcohol-free and spill-proof for concerts and travel.",
   "trend_ids": [
    "t055",
    "t035",
-   "t044"
+   "t044",
+   "t082"
   ],
   "builds_on": [
    "Loui",
@@ -677,7 +678,8 @@
   "trend_ids": [
    "t005",
    "t047",
-   "t045"
+   "t045",
+   "t097"
   ],
   "builds_on": [
    "Annabel Lee",
@@ -878,7 +880,8 @@
   "trend_ids": [
    "t005",
    "t056",
-   "t045"
+   "t045",
+   "t097"
   ],
   "builds_on": [
    "Sonnet 116",
