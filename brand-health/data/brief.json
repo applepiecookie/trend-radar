@@ -1,6 +1,6 @@
 {
- "date": "2026-12-26",
- "headline": "Ratings are flat: SAFF and HMNS tie at 4.31, Alchemist 4.43. Holiday lists put SAFF next to HMNS and Mykonos, with Morfosia ranked #2 by Popbela at the lowest price shown.",
+ "date": "2026-12-27",
+ "headline": "Ratings stay flat (SAFF and HMNS 4.31, Alchemist 4.43). A third Alencine price appears in media (Rp209k-249k), so price confusion is now the clearest SAFF issue.",
  "kpis_note": "Awareness and NPS need a consumer survey; they are not measured from public web data.",
  "insights": [
   {
@@ -8,16 +8,16 @@
    "evidence": "m478"
   },
   {
-   "text": "SAFF re-read today at 4.31 from 1,758 reviews, same as 21 Dec; it now ties HMNS. Alchemist holds 4.43 from 571 reviews, unchanged.",
+   "text": "Alchemist re-read today at 4.43 from 571 reviews, no product changed. SAFF stays at 4.31 (1,758 reviews, last read 25 Dec), tied with HMNS.",
    "evidence": "ratings"
   },
   {
-   "text": "Three holiday lists from 23-24 Dec feature SAFF (Morfosia, S.O.T.B, Coco) alongside HMNS and Mykonos; none of them mentions a complaint.",
-   "evidence": "m479"
+   "text": "Holiday and 23 Dec Medcom lists keep featuring SAFF (Morfosia, Ostara, S.O.T.B) next to HMNS and Mykonos; none mentions a complaint.",
+   "evidence": "m484"
   },
   {
-   "text": "Media quote different prices for the new Alencine: Rp319k in Popbela (6 Nov) and about Rp400k in Wolipop (22 Oct).",
-   "evidence": "m464"
+   "text": "Media now show three Alencine prices: Rp209k-249k (Popmama, 15 Oct), Rp319k (Popbela, 6 Nov) and about Rp400k (Wolipop, 22 Oct).",
+   "evidence": "m485"
   },
   {
    "text": "SAFF is resold abroad by third parties on eBay and now a Norwegian second-hand site, where buyers cannot check authenticity.",
@@ -47,9 +47,9 @@
   }
  ],
  "watch": [
-  "SAFF 4.31 = HMNS 4.31: no change for 5 days",
-  "Alencine price: Rp319k vs ~Rp400k across outlets",
-  "Mykonos at Ulta US (35 products, online only): watch export pressure",
+  "SAFF 4.31 = HMNS 4.31: no change for 6 days",
+  "Alencine price: three figures (Rp209k to ~Rp400k) across outlets",
+  "Body Potion out of stock at Beauty Haul",
   "Cascavel (4.0) and Iliad (4.3): check whether the drop holds",
   "Unofficial resale abroad (eBay, FINN.no) and packaging complaints"
  ]

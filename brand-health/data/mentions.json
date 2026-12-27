@@ -7287,5 +7287,93 @@
    "New launch"
   ],
   "summary": "Mykonos launched at US retailer Ulta in early December with 35 online-only products priced about $33-60."
+ },
+ {
+  "id": "m484",
+  "date": "2026-12-23",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Medcom",
+  "url": "https://www.medcom.id/gaya/beauty/eN448xON-parfum-lokal-aroma-aquatic-ini-bisa-dipakai-ke-pasar-sampai-ke-pantai",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character"
+  ],
+  "summary": "Aquatic local picks include SAFF Ostara as soft and fruity, next to HMNS Delta, Mykonos California Blue and Alchemist."
+ },
+ {
+  "id": "m485",
+  "date": "2026-10-15",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Popmama",
+  "url": "https://www.popmama.com/life/fashion-and-beauty/rekomendasi-parfum-lokal-untuk-malam-hari-00-f5jq8-8cnsqk",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Price & value",
+   "Scent character"
+  ],
+  "summary": "Evening picks list SAFF Alencine at Rp209k-249k, a third price point versus other outlets; HMNS shown at Rp380k."
+ },
+ {
+  "id": "m486",
+  "date": "2026-10-30",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Skinsort",
+  "url": "https://skinsort.com/products/saff-co/shower-potion/dupes",
+  "type": "Review site",
+  "sentiment": "Neutral",
+  "themes": [
+   "Price & value",
+   "Range & sizes"
+  ],
+  "summary": "Ingredient site lists 13 cheaper body-wash dupes for SAFF Shower Potion, matched on niacinamide."
+ },
+ {
+  "id": "m487",
+  "date": "2026-12-27",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Beauty Haul",
+  "url": "https://www.beautyhaul.com/product/detail/body-potion",
+  "type": "Retail content",
+  "sentiment": "Neutral",
+  "themes": [
+   "Availability"
+  ],
+  "summary": "SAFF Body Potion (four scents) shows out of stock at the Beauty Haul retailer, with only 5 reviews."
+ },
+ {
+  "id": "m488",
+  "date": "2026-12-27",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "eBay",
+  "url": "https://www.ebay.com/itm/317842651613",
+  "type": "Retail content",
+  "sentiment": "Neutral",
+  "themes": [
+   "Authenticity & fakes",
+   "Availability"
+  ],
+  "summary": "Another third-party eBay listing resells SAFF Extrait de Parfum abroad outside official stores."
+ },
+ {
+  "id": "m489",
+  "date": "2026-04-26",
+  "date_approx": false,
+  "brand": "HMNS",
+  "source_name": "Female Daily",
+  "url": "https://reviews.femaledaily.com/products/fragrance/edc-body-mist-spray/hmns-perfume/sore-ena",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Price & value"
+  ],
+  "summary": "HMNS SORE Zena body mist holds 4.9 from 7 reviews; buyers praise wear time and promo price."
  }
 ]
