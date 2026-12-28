@@ -1,10 +1,10 @@
 {
- "date": "2026-12-28",
- "one_line": "Matcha is Korea's fastest-rising perfume note and 2027's flavour of the year; SAFF can claim it now by telling Sonnet 116 as its green-tea milk mist.",
+ "date": "2026-12-29",
+ "one_line": "2027 forecasts keep swapping sugar for rice, tea, salt and herbs; SAFF should lead January content with its tea Cloud Mists before rivals catch up.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
-   "text": "BTS has three GBK dates (26, 27, 29 Dec) after D.O. at Istora (21–22 Nov). Long events make staying power the deciding factor, and competitors are publicly criticised for fading fast.",
+   "text": "BTS closes its three GBK nights on 29 Dec, and January brings BIGBANG, ENHYPEN, Westlife and EXO. Long events make staying power the deciding factor, and competitors are publicly criticised for fading fast.",
    "so_what": "Build a concert kit from what exists: 8 ml night-wear Extraits, Annabel Lee travel Cloud Mist, Deo Potion and Hand Dew; prove longevity with time-stamped wear tests.",
    "products": [
     "S.O.T.B",
@@ -342,8 +342,8 @@
  "actions": [
   {
    "id": "a1",
-   "action": "Concert kit for December",
-   "detail": "Pair two 8 ml night-wear Extraits with a 'still there at 11 pm' wear test for BTS (29 Dec) and January's stadium shows (BIGBANG, ENHYPEN, Westlife).",
+   "action": "Concert kit for January",
+   "detail": "Pair two 8 ml night-wear Extraits with a 'still there at 11 pm' wear test for BIGBANG (16–17 Jan), ENHYPEN and Westlife (23 Jan), EXO's fancon (30 Jan) and Maroon 5 (5 Feb).",
    "type": "Content + Bundle",
    "horizon": "Now",
    "effort": "S",
@@ -358,7 +358,7 @@
     "t044",
     "t081"
    ],
-   "metric": "Kit sell-through by 31 Jan; UGC posts using the wear-test format"
+   "metric": "Kit sell-through by 8 Feb; UGC posts using the wear-test format"
   },
   {
    "id": "a8",
@@ -849,6 +849,7 @@
   }
  ],
  "watch": [
+  "Saffron and oud hair mists (Ouai Morocco, Dec 2026) and whether local brands bring Arabian notes into cheap mists.",
   "Scarlett's KALA arriving in Indonesia in January, incl. a melati scent (Becoming), and whether it lists concentration or wear claims.",
   "Dear Helen's Indonesian launch (six 'emotional fragrance' scents on Shopee and TikTok Shop).",
   "Perfume oils and roll-ons (Chanel's 2027 finalist) moving into local brands.",
@@ -1772,6 +1773,18 @@
    "source": "TheIndustry.beauty (1 Sep 2026)",
    "url": "https://theindustry.beauty/floral-street-taps-into-scentmaxxing-trend-with-new-refillable-scentsticks/",
    "confidence": "Trade press"
+  },
+  {
+   "item": "2027 trends: rice, pandan, coconut milk, herbs, moss",
+   "source": "Woman & Home (26 Dec 2026)",
+   "url": "https://www.womanandhome.com/beauty/2027-fragrance-trends/",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "Ouai Morocco saffron hair & body mist",
+   "source": "Bustle (28 Dec 2026)",
+   "url": "https://www.bustle.com/beauty/december-2026-best-beauty-launches",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
@@ -1853,7 +1866,7 @@
  "segments": [
   {
    "name": "Fragrance",
-   "message": "2027 favours tea, milk and coconut over sugar, and in Korea matcha now grows faster than any other note. Sonnet 116, Coco and SAFF give a head start; osmanthus, pandan and kunyit are still open.",
+   "message": "Forecasts for 2027 keep choosing rice, tea, coconut milk and herbs over sugar, and Korea's matcha boom shows tea-milk scents sell. Sonnet 116, Coco and SAFF give a head start; osmanthus, pandan and kunyit are still open.",
    "happening": [
     {
      "text": "Chagee's floral milk teas (osmanthus oolong, jasmine, gardenia) became a Jakarta habit after its 2025 opening at PIK Avenue.",
@@ -1866,9 +1879,9 @@
      "url": "https://kucantik.com/2026-12-16/8-tren-parfum-2027-ada-scarlett-hingga-octarine-dengan-harga-mulai-rp60-ribuan"
     },
     {
-     "text": "Coconut, cherry, fig, pistachio and rice-sesame lead 2027 scent picks; US coconut searches rose 478%.",
-     "source": "IDN Times",
-     "url": "https://www.idntimes.com/men/grooming/7-aroma-parfum-yang-diprediksi-bakal-populer-di-2027-c1c2-01-ntny8-fdjs9k"
+     "text": "Woman & Home's nine 2027 trends put rice, pandan, coconut milk and herb-and-moss scents on the list.",
+     "source": "Woman & Home",
+     "url": "https://www.womanandhome.com/beauty/2027-fragrance-trends/"
     },
     {
      "text": "Korean matcha perfume interest rose over 1,000% in a year; milk and rice notes too.",
@@ -1903,9 +1916,9 @@
      "url": "https://www.popbela.com/beauty/hair/botanical-essentials-luncurkan-hair-body-moodshake-mist-00-9z5cw-lnynqd"
     },
     {
-     "text": "Suppliers at Beautyworld Middle East showed four alcohol-free perfume primers to extend wear.",
-     "source": "Premium Beauty News",
-     "url": "https://www.premiumbeautynews.com/en/beautyworld-middle-east-stands-out,28373"
+     "text": "Ouai's new $28 Morocco Hair & Body Mist leads with saffron, oud and amber.",
+     "source": "Bustle",
+     "url": "https://www.bustle.com/beauty/december-2026-best-beauty-launches"
     },
     {
      "text": "36% of consumers use deodorant beyond the underarm, led by 16–35s; a third want more premium scent.",

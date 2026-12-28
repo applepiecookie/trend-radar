@@ -1211,5 +1211,33 @@
    "Annabel Lee"
   ],
   "gap": "Visual note cues on small sizes"
+ },
+ {
+  "id": "o44",
+  "segment": "Body & personal care",
+  "rank": 11,
+  "name": "SAFF Saffron Hair & Body Mist",
+  "timing": "Test next",
+  "format": "Light hair & body mist, 100 ml plus travel size",
+  "price": "Below the 35 ml Extrait",
+  "notes": [
+   "saffron",
+   "bergamot",
+   "mandarin",
+   "jasmine"
+  ],
+  "packaging": "SAFF world colours, matching Into SAFF's Shadow Deo",
+  "target": "Young adults who like Arabian-style scents but want a light daily layer",
+  "why": "Ouai just launched a $28 saffron-oud hair & body mist, moving Arabian notes into cheap mists. Saffron is SAFF's own signature, so a mist extends a scent SAFF already owns.",
+  "trend_ids": [
+   "t099",
+   "t047",
+   "t016"
+  ],
+  "builds_on": [
+   "SAFF",
+   "Into SAFF's Shadow Deo"
+  ],
+  "gap": "First saffron mist and first hair mist in the SAFF world"
  }
 ]

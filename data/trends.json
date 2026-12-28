@@ -2699,7 +2699,7 @@
   "source_name": "Investortrust",
   "url": "https://investortrust.id/business/125174/bpjph-klaim-siap-babe-haikal-protes-wajib-halal-mundur-ke-2028",
   "strength": "Strong",
-  "status": "New",
+  "status": "Ongoing",
   "stage": "Mainstream",
   "local_fit": 3,
   "keywords": [
@@ -2729,7 +2729,7 @@
   "source_name": "Product Registration Indonesia",
   "url": "https://productregistrationindonesia.com/id/regulatory-updates/perbpom-20-2026-indonesias-new-cosmetic-notification-procedure/",
   "strength": "Medium",
-  "status": "New",
+  "status": "Ongoing",
   "stage": "Mainstream",
   "local_fit": 3,
   "keywords": [
@@ -2790,7 +2790,7 @@
   "source_name": "Forbes via Yahoo Finance, Beauty Packaging",
   "url": "https://finance.yahoo.com/media-advertising/articles/gym-fragrances-newest-frontier-brands-184631509.html",
   "strength": "Medium",
-  "status": "New",
+  "status": "Ongoing",
   "stage": "Lead market",
   "local_fit": 3,
   "keywords": [
@@ -2919,7 +2919,7 @@
   "source_type": "News & industry",
   "source_name": "ELLE Belgium",
   "url": "https://www.elle.be/nl/445293-dit-zijn-de-parfumtrends-die-2027-zullen-bepalen.html",
-  "strength": "Medium",
+  "strength": "Strong",
   "status": "Ongoing",
   "stage": "Upstream",
   "local_fit": 3,
@@ -2928,7 +2928,8 @@
    "geosmin",
    "sage",
    "green",
-   "herbal"
+   "herbal",
+   "moss"
   ],
   "saff": {
    "status": "Partial",
@@ -3098,6 +3099,38 @@
     "8 ml & 2 ml sizes"
    ],
    "note": "All 24 Extraits are Extrait de Parfum, but listings do not state oil % or wear hours."
+  }
+ },
+ {
+  "id": "t099",
+  "found": "2026-12-29",
+  "published": "2026-12",
+  "segment": "Body & personal care",
+  "category": "Product format",
+  "trend": "Saffron-oud notes move into hair mists",
+  "summary": "Ouai's new $28 Morocco Hair & Body Mist leads with saffron, orange blossom, oud and amber. Arabian-style notes are moving from perfume into cheaper mists.",
+  "angle": "Saffron is SAFF's signature note, but SAFF sells it only as an Extrait and a Deo Potion, not as a light mist for hair.",
+  "idea": "Test a light SAFF hair & body mist that carries the SAFF Extrait's saffron, sold with Into SAFF's Shadow Deo as one scent world.",
+  "source_type": "E-commerce",
+  "source_name": "Bustle",
+  "url": "https://www.bustle.com/beauty/december-2026-best-beauty-launches",
+  "strength": "Early",
+  "status": "New",
+  "stage": "Lead market",
+  "local_fit": 3,
+  "keywords": [
+   "saffron",
+   "oud",
+   "hair mist",
+   "body mist"
+  ],
+  "saff": {
+   "status": "White space",
+   "products": [
+    "SAFF",
+    "Into SAFF's Shadow Deo"
+   ],
+   "note": "Saffron leads the SAFF Extrait and its Deo Potion, but there is no saffron Cloud Mist or hair mist."
   }
  }
 ]

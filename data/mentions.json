@@ -6334,5 +6334,125 @@
   "date_approx": true,
   "source_name": "Who What Wear UK",
   "url": "https://www.whowhatwear.com/uk/best-new-beauty-products"
+ },
+ {
+  "id": "t084-fragrantica-niche-2027-20261223",
+  "trend_id": "t084",
+  "date": "2026-12-23",
+  "date_approx": false,
+  "source_name": "Fragrantica",
+  "url": "https://www.fragrantica.com/news/The-State-of-Niche-Fragrance-Heading-into-2027-26921.html"
+ },
+ {
+  "id": "t063-fragrantica-niche-2027-20261223",
+  "trend_id": "t063",
+  "date": "2026-12-23",
+  "date_approx": false,
+  "source_name": "Fragrantica",
+  "url": "https://www.fragrantica.com/news/The-State-of-Niche-Fragrance-Heading-into-2027-26921.html"
+ },
+ {
+  "id": "t030-womanandhome-2027-20261226",
+  "trend_id": "t030",
+  "date": "2026-12-26",
+  "date_approx": false,
+  "source_name": "Woman & Home",
+  "url": "https://www.womanandhome.com/beauty/2027-fragrance-trends/"
+ },
+ {
+  "id": "t056-womanandhome-2027-20261226",
+  "trend_id": "t056",
+  "date": "2026-12-26",
+  "date_approx": false,
+  "source_name": "Woman & Home",
+  "url": "https://www.womanandhome.com/beauty/2027-fragrance-trends/"
+ },
+ {
+  "id": "t078-womanandhome-2027-20261226",
+  "trend_id": "t078",
+  "date": "2026-12-26",
+  "date_approx": false,
+  "source_name": "Woman & Home",
+  "url": "https://www.womanandhome.com/beauty/2027-fragrance-trends/"
+ },
+ {
+  "id": "t093-womanandhome-2027-20261226",
+  "trend_id": "t093",
+  "date": "2026-12-26",
+  "date_approx": false,
+  "source_name": "Woman & Home",
+  "url": "https://www.womanandhome.com/beauty/2027-fragrance-trends/"
+ },
+ {
+  "id": "t084-indigo-2027-20261225",
+  "trend_id": "t084",
+  "date": "2026-12-25",
+  "date_approx": false,
+  "source_name": "Indigo Dergisi",
+  "url": "https://indigodergisi.com/2026/12/parfum-trendleri-2027/"
+ },
+ {
+  "id": "t068-indigo-2027-20261225",
+  "trend_id": "t068",
+  "date": "2026-12-25",
+  "date_approx": false,
+  "source_name": "Indigo Dergisi",
+  "url": "https://indigodergisi.com/2026/12/parfum-trendleri-2027/"
+ },
+ {
+  "id": "t093-indigo-2027-20261225",
+  "trend_id": "t093",
+  "date": "2026-12-25",
+  "date_approx": false,
+  "source_name": "Indigo Dergisi",
+  "url": "https://indigodergisi.com/2026/12/parfum-trendleri-2027/"
+ },
+ {
+  "id": "t036-indigo-2027-20261225",
+  "trend_id": "t036",
+  "date": "2026-12-25",
+  "date_approx": false,
+  "source_name": "Indigo Dergisi",
+  "url": "https://indigodergisi.com/2026/12/parfum-trendleri-2027/"
+ },
+ {
+  "id": "t099-bustle-ouai-morocco-20261228",
+  "trend_id": "t099",
+  "date": "2026-12-28",
+  "date_approx": false,
+  "source_name": "Bustle",
+  "url": "https://www.bustle.com/beauty/december-2026-best-beauty-launches"
+ },
+ {
+  "id": "t047-bustle-ouai-morocco-20261228",
+  "trend_id": "t047",
+  "date": "2026-12-28",
+  "date_approx": false,
+  "source_name": "Bustle",
+  "url": "https://www.bustle.com/beauty/december-2026-best-beauty-launches"
+ },
+ {
+  "id": "t048-bustle-dove-wardrobes-20261228",
+  "trend_id": "t048",
+  "date": "2026-12-28",
+  "date_approx": false,
+  "source_name": "Bustle",
+  "url": "https://www.bustle.com/beauty/december-2026-best-beauty-launches"
+ },
+ {
+  "id": "t027-palmist-circana-20261221",
+  "trend_id": "t027",
+  "date": "2026-12-21",
+  "date_approx": true,
+  "source_name": "Palmist Healthcare (Circana data)",
+  "url": "https://palmisthealthcare.com/guides/2026-fragrance-recap"
+ },
+ {
+  "id": "t036-funjapan-holiday-sets-20261202",
+  "trend_id": "t036",
+  "date": "2026-12-02",
+  "date_approx": false,
+  "source_name": "FUN! JAPAN",
+  "url": "https://www.fun-japan.jp/id/articles/14834"
  }
 ]
