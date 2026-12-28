@@ -6286,5 +6286,53 @@
   "date_approx": false,
   "source_name": "The Hype Magazine",
   "url": "https://www.thehypemagazine.com/2026/12/25/scarlett-prive-introduces-kala-a-quentin-bisch-fragrance-trio-rooted-in-indonesian-heritage/"
+ },
+ {
+  "id": "t035-elleindia-lightblue-gel-20261216",
+  "trend_id": "t035",
+  "date": "2026-12-16",
+  "date_approx": false,
+  "source_name": "ELLE India",
+  "url": "https://elle.in/beauty/beauty-launches-12845237"
+ },
+ {
+  "id": "t048-elleindia-bodyshop-pumpkin-20261216",
+  "trend_id": "t048",
+  "date": "2026-12-16",
+  "date_approx": false,
+  "source_name": "ELLE India",
+  "url": "https://elle.in/beauty/beauty-launches-12845237"
+ },
+ {
+  "id": "t047-elleindia-bodyshop-mist-20261216",
+  "trend_id": "t047",
+  "date": "2026-12-16",
+  "date_approx": false,
+  "source_name": "ELLE India",
+  "url": "https://elle.in/beauty/beauty-launches-12845237"
+ },
+ {
+  "id": "t012-prweb-brooklyn-candle-20261226",
+  "trend_id": "t012",
+  "date": "2026-12-26",
+  "date_approx": false,
+  "source_name": "PRWeb (Brooklyn Candle Studio)",
+  "url": "https://prweb.com/releases/holiday-scented-candles-reflect-familiar-seasonal-traditions-at-home-302974506.html"
+ },
+ {
+  "id": "t058-prweb-black-cardamom-incense-20261226",
+  "trend_id": "t058",
+  "date": "2026-12-26",
+  "date_approx": false,
+  "source_name": "PRWeb (Brooklyn Candle Studio)",
+  "url": "https://prweb.com/releases/holiday-scented-candles-reflect-familiar-seasonal-traditions-at-home-302974506.html"
+ },
+ {
+  "id": "t064-whowhatwear-saint-florent-20261216",
+  "trend_id": "t064",
+  "date": "2026-12-16",
+  "date_approx": true,
+  "source_name": "Who What Wear UK",
+  "url": "https://www.whowhatwear.com/uk/best-new-beauty-products"
  }
 ]
