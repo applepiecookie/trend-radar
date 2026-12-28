@@ -7375,5 +7375,65 @@
    "Price & value"
   ],
   "summary": "HMNS SORE Zena body mist holds 4.9 from 7 reviews; buyers praise wear time and promo price."
+ },
+ {
+  "id": "m490",
+  "date": "2026-09-28",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Rakyat Cirebon (Disway)",
+  "url": "https://rakyatcirebon.disway.id/gaya-hidup/read/670646/rekomendasi-parfum-lokal-murah-tahan-lama-yang-baunya-mewah",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Price & value",
+   "Longevity"
+  ],
+  "summary": "Budget local-perfume list puts SAFF Troupe/540 at about Rp130k-190k with 8-12 hour wear, a far lower price than official listings."
+ },
+ {
+  "id": "m491",
+  "date": "2026-08-03",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "my-best Indonesia",
+  "url": "https://id.my-best.com/138352",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Longevity"
+  ],
+  "summary": "Top-10 local perfume ranking places SAFF Ostara 7th as a fresh scent, behind HMNS ORGSM (3rd) and Onix Senoparty (5th)."
+ },
+ {
+  "id": "m492",
+  "date": "2026-12-27",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "IUWASH Tangguh",
+  "url": "https://iuwashtangguh.or.id/berita-entertaiment/27121311456/rekomendasi-parfum-lokal-indonesia-yang-tahan-seharian-hingga-akhir-tahun-2026/",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity"
+  ],
+  "summary": "Year-end article on long-lasting local perfumes surfaces in SAFF searches; page could not be read, so details are unconfirmed."
+ },
+ {
+  "id": "m493",
+  "date": "2026-07-09",
+  "date_approx": false,
+  "brand": "HMNS",
+  "source_name": "Female Daily",
+  "url": "https://reviews.femaledaily.com/products/fragrance/edp/hmns-perfume/ambar-janma",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Availability",
+   "Longevity",
+   "Packaging & bottle"
+  ],
+  "summary": "HMNS Ambar Janma holds 4.2 from 147 reviews; reviewers praise wear time and dual bottle but note it is discontinued and heavy."
  }
 ]

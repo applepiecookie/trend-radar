@@ -1,26 +1,26 @@
 {
- "date": "2026-12-27",
- "headline": "Ratings stay flat (SAFF and HMNS 4.31, Alchemist 4.43). A third Alencine price appears in media (Rp209k-249k), so price confusion is now the clearest SAFF issue.",
+ "date": "2026-12-28",
+ "headline": "SAFF holds 4.31 on Female Daily (1,758 reviews), unchanged for a week and level with HMNS. No new complaints; the main risk is still mixed SAFF prices across media, now as low as Rp130k.",
  "kpis_note": "Awareness and NPS need a consumer survey; they are not measured from public web data.",
  "insights": [
   {
-   "text": "Popbela's 25 Dec list ranks SAFF Morfosia #2 at about Rp230k, cheaper than HMNS ORGSM (~Rp320k) and Mykonos Monaco Royale (~Rp450k).",
-   "evidence": "m478"
-  },
-  {
-   "text": "Alchemist re-read today at 4.43 from 571 reviews, no product changed. SAFF stays at 4.31 (1,758 reviews, last read 25 Dec), tied with HMNS.",
+   "text": "SAFF re-read today at 4.31 from 1,758 reviews across 16 products; no product rating changed since 21 Dec. HMNS is also 4.31, Alchemist 4.43.",
    "evidence": "ratings"
   },
   {
-   "text": "Holiday and 23 Dec Medcom lists keep featuring SAFF (Morfosia, Ostara, S.O.T.B) next to HMNS and Mykonos; none mentions a complaint.",
-   "evidence": "m484"
+   "text": "A budget list in Rakyat Cirebon puts SAFF Troupe/540 at Rp130k-190k, while Zalora lists SAFF extraits at Rp299k-349k before discount.",
+   "evidence": "m490"
   },
   {
-   "text": "Media now show three Alencine prices: Rp209k-249k (Popmama, 15 Oct), Rp319k (Popbela, 6 Nov) and about Rp400k (Wolipop, 22 Oct).",
+   "text": "Media now show SAFF prices from about Rp130k to Rp400k; Alencine alone has three figures (Rp209k-249k, Rp319k, ~Rp400k).",
    "evidence": "m485"
   },
   {
-   "text": "SAFF is resold abroad by third parties on eBay and now a Norwegian second-hand site, where buyers cannot check authenticity.",
+   "text": "my-best ranks SAFF Ostara 7th of 10 local perfumes, below HMNS ORGSM (3rd) and Onix Senoparty (5th).",
+   "evidence": "m491"
+  },
+  {
+   "text": "SAFF is resold abroad by third parties on eBay and a Norwegian second-hand site, where buyers cannot check authenticity.",
    "evidence": "m476"
   }
  ],
@@ -47,10 +47,10 @@
   }
  ],
  "watch": [
-  "SAFF 4.31 = HMNS 4.31: no change for 6 days",
-  "Alencine price: three figures (Rp209k to ~Rp400k) across outlets",
+  "SAFF 4.31 = HMNS 4.31: no change for 7 days",
+  "SAFF price spread in media: Rp130k to ~Rp400k",
   "Body Potion out of stock at Beauty Haul",
-  "Cascavel (4.0) and Iliad (4.3): check whether the drop holds",
-  "Unofficial resale abroad (eBay, FINN.no) and packaging complaints"
+  "Cascavel (4.0) and S.O.T.B/Ostara/Saff (4.1) are the lowest-rated SAFF scents",
+  "Unofficial resale abroad (eBay, FINN.no)"
  ]
 }
