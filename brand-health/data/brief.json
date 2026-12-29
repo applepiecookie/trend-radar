@@ -1,23 +1,23 @@
 {
- "date": "2026-12-28",
- "headline": "SAFF holds 4.31 on Female Daily (1,758 reviews), unchanged for a week and level with HMNS. No new complaints; the main risk is still mixed SAFF prices across media, now as low as Rp130k.",
+ "date": "2026-12-29",
+ "headline": "SAFF holds 4.31 on Female Daily (1,758 reviews), flat for 8 days; Alchemist leads at 4.43. No new complaints, and my-best now ranks SAFF Loui 1st among fresh perfumes.",
  "kpis_note": "Awareness and NPS need a consumer survey; they are not measured from public web data.",
  "insights": [
   {
-   "text": "SAFF re-read today at 4.31 from 1,758 reviews across 16 products; no product rating changed since 21 Dec. HMNS is also 4.31, Alchemist 4.43.",
+   "text": "SAFF re-read today at 4.31 from 1,758 reviews across 16 products; no product rating changed since 21 Dec. Alchemist is steady at 4.43; HMNS was last read at 4.31.",
    "evidence": "ratings"
+  },
+  {
+   "text": "my-best ranks SAFF Loui 1st of 10 fresh perfumes, ahead of Alchemist Pink Laundry (4th), Mykonos Slow Living (5th) and HMNS Philea (7th).",
+   "evidence": "m495"
   },
   {
    "text": "A budget list in Rakyat Cirebon puts SAFF Troupe/540 at Rp130k-190k, while Zalora lists SAFF extraits at Rp299k-349k before discount.",
    "evidence": "m490"
   },
   {
-   "text": "Media now show SAFF prices from about Rp130k to Rp400k; Alencine alone has three figures (Rp209k-249k, Rp319k, ~Rp400k).",
-   "evidence": "m485"
-  },
-  {
-   "text": "my-best ranks SAFF Ostara 7th of 10 local perfumes, below HMNS ORGSM (3rd) and Onix Senoparty (5th).",
-   "evidence": "m491"
+   "text": "Tokopedia search shows SAFF from a Rp21k vial to a Rp423k Ostara bundle; new Eulalie is Rp249k at Watsons with no ratings yet.",
+   "evidence": "m496"
   },
   {
    "text": "SAFF is resold abroad by third parties on eBay and a Norwegian second-hand site, where buyers cannot check authenticity.",
@@ -34,7 +34,7 @@
    "horizon": "Now"
   },
   {
-   "text": "Ask happy buyers of top sellers (S.O.T.B, Loui, Ostara) to review on Female Daily; HMNS has closed the gap and SAFF's score needs fresh reviews.",
+   "text": "Ask happy buyers of top sellers (S.O.T.B, Loui, Ostara) and new Eulalie to review on Female Daily; SAFF's score has not moved in weeks and Eulalie has no ratings yet.",
    "horizon": "Next"
   },
   {
@@ -47,8 +47,8 @@
   }
  ],
  "watch": [
-  "SAFF 4.31 = HMNS 4.31: no change for 7 days",
-  "SAFF price spread in media: Rp130k to ~Rp400k",
+  "SAFF 4.31: no change for 8 days; Alchemist 4.43",
+  "SAFF price spread online: Rp130k to ~Rp423k (bundles)",
   "Body Potion out of stock at Beauty Haul",
   "Cascavel (4.0) and S.O.T.B/Ostara/Saff (4.1) are the lowest-rated SAFF scents",
   "Unofficial resale abroad (eBay, FINN.no)"

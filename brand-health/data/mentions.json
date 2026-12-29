@@ -7435,5 +7435,95 @@
    "Packaging & bottle"
   ],
   "summary": "HMNS Ambar Janma holds 4.2 from 147 reviews; reviewers praise wear time and dual bottle but note it is discontinued and heavy."
+ },
+ {
+  "id": "m494",
+  "date": "2026-12-29",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Watsons Indonesia",
+  "url": "https://www.watsons.co.id/en/saff-co-extrait-de-parfum-eulalie-35ml/p/BP_74768",
+  "type": "Retail content",
+  "sentiment": "Neutral",
+  "themes": [
+   "New launch",
+   "Price & value"
+  ],
+  "summary": "Watsons lists the new Eulalie 35ml extrait at Rp249k, with no customer ratings shown yet."
+ },
+ {
+  "id": "m495",
+  "date": "2026-11-13",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "my-best Indonesia",
+  "url": "https://id.my-best.com/139957",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Ratings & reviews",
+   "Scent character"
+  ],
+  "summary": "my-best ranks SAFF Loui 1st of 10 fresh perfumes, ahead of Alchemist Pink Laundry (4th), Mykonos Slow Living (5th) and HMNS Philea (7th)."
+ },
+ {
+  "id": "m496",
+  "date": "2026-12-29",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Tokopedia",
+  "url": "https://www.tokopedia.com/find/saff-co-official-parfum",
+  "type": "Retail content",
+  "sentiment": "Neutral",
+  "themes": [
+   "Range & sizes",
+   "Price & value"
+  ],
+  "summary": "Tokopedia search shows SAFF in many sizes, from a 2ml vial at about Rp21k to an Ostara 35+65ml bundle at about Rp423k."
+ },
+ {
+  "id": "m497",
+  "date": "2026-06-11",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Lemon8",
+  "url": "https://www.lemon8-app.com/@ngasihtaukamu/7650147929122619911",
+  "type": "Forum & social",
+  "sentiment": "Neutral",
+  "themes": [
+   "Packaging & bottle",
+   "Price & value"
+  ],
+  "summary": "A Lemon8 creator reviews SAFF's new purple packaging and vanilla variants and lists their price range."
+ },
+ {
+  "id": "m498",
+  "date": "2025-03-25",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Lemon8",
+  "url": "https://www.lemon8-app.com/@_niabdsdjolmi/7485640076199068168",
+  "type": "Forum & social",
+  "sentiment": "Neutral",
+  "themes": [
+   "Texture & oiliness",
+   "Range & sizes"
+  ],
+  "summary": "A Lemon8 post compares SAFF Body Potion and Shower Potion with ordinary lotion, focusing on texture and use."
+ },
+ {
+  "id": "m499",
+  "date": "2021-12-20",
+  "date_approx": false,
+  "brand": "Mykonos",
+  "source_name": "Fimela",
+  "url": "https://www.fimela.com/beauty/read/4809144/parfum-bernuansa-paris-yang-elegant-dan-sophisticated-cocok-untuk-natal-dan-tahun-baru",
+  "type": "News & media",
+  "sentiment": "Neutral",
+  "themes": [
+   "New launch",
+   "Price & value"
+  ],
+  "summary": "Fimela covered the Mykonos Paris Collection (When in Paris, Verve) at Rp279k, citing brand claims of long wear."
  }
 ]
