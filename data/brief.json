@@ -722,6 +722,12 @@
    "action_id": "a1"
   },
   {
+   "date": "2027-01-10",
+   "label": "N.Flying at Hall Basket Senayan",
+   "relevance": "First K-pop show of 2027; early test for concert kits before BIGBANG.",
+   "action_id": "a1"
+  },
+  {
    "date": "2027-01-16",
    "label": "BIGBANG at JIS (16–17 Jan)",
    "relevance": "First Indonesia show since 2015; another stadium longevity moment.",
@@ -730,8 +736,8 @@
   },
   {
    "date": "2027-01-23",
-   "label": "ENHYPEN at JIS and Westlife at GBK",
-   "relevance": "Two big shows on one night; second concert-kit wave.",
+   "label": "ENHYPEN at JIS, AKMU at Kasablanka Hall and Westlife at GBK",
+   "relevance": "Three shows on one night; second concert-kit wave.",
    "action_id": "a1"
   },
   {
@@ -1784,6 +1790,12 @@
    "item": "Ouai Morocco saffron hair & body mist",
    "source": "Bustle (28 Dec 2026)",
    "url": "https://www.bustle.com/beauty/december-2026-best-beauty-launches",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "K-pop concerts in Jakarta, Jan–May 2027",
+   "source": "Popmama (25 Dec 2026)",
+   "url": "https://www.popmama.com/life/health/jadwal-konser-kpop-januari-maret-2027-di-jakarta-00-1xg6q-vfvdq1",
    "confidence": "Editorial"
   }
  ],
