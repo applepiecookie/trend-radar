@@ -302,7 +302,7 @@
  {
   "id": "o11",
   "segment": "Packaging & format",
-  "rank": 3,
+  "rank": 4,
   "name": "Tea Bar Mist Trio",
   "timing": "Act now",
   "format": "3 × travel Cloud Mist in one box",
@@ -358,7 +358,7 @@
  {
   "id": "o13",
   "segment": "Packaging & format",
-  "rank": 4,
+  "rank": 5,
   "name": "Solid Extrait Stick",
   "timing": "Test next",
   "format": "Alcohol-free solid stick, about 5 g",
@@ -552,7 +552,7 @@
  {
   "id": "o20",
   "segment": "Packaging & format",
-  "rank": 5,
+  "rank": 6,
   "name": "Refillable 8 ml Extrait Case",
   "timing": "Test next",
   "format": "Metal travel case + 8 ml refill vials",
@@ -751,7 +751,7 @@
  {
   "id": "o27",
   "segment": "Packaging & format",
-  "rank": 6,
+  "rank": 7,
   "name": "Kie Raha Aqua 2027 Edition",
   "timing": "Test next",
   "format": "8 ml Extrait in a limited aqua sleeve, plus a 2 ml sample in gift sets",
@@ -876,7 +876,7 @@
   ],
   "packaging": "Current Cloud Mist bottle in a warm toasted-brown tone",
   "target": "Gen Z tea and coffee-bar regulars",
-  "why": "Local brand The Body Tale already sells a hojicha latte perfume, and hojicha leads 2027 drink forecasts. Sonnet 116's tea and milk base lets SAFF do a softer mist version fast.",
+  "why": "McCormick named hojicha its 2027 Flavor of the Year, and 2027 scent forecasts list it next to matcha. SAFF's tea mists make a roasted-tea latte a natural next shade.",
   "trend_ids": [
    "t005",
    "t056",
@@ -947,7 +947,7 @@
  {
   "id": "o34",
   "segment": "Packaging & format",
-  "rank": 7,
+  "rank": 8,
   "name": "Extrait Roll-on Perfume Oil",
   "timing": "Watch",
   "format": "10 ml roll-on perfume oil, alcohol-free",
@@ -1133,7 +1133,7 @@
  {
   "id": "o41",
   "segment": "Packaging & format",
-  "rank": 8,
+  "rank": 9,
   "name": "Twin Layering 8 ml Pack",
   "timing": "Test next",
   "format": "Two 8 ml Extraits in one sleeve, later a twin-ended bottle",
@@ -1187,7 +1187,7 @@
  {
   "id": "o43",
   "segment": "Packaging & format",
-  "rank": 9,
+  "rank": 10,
   "name": "Note-Icon 8 ml Sleeves",
   "timing": "Test next",
   "format": "Printed sleeve for 8 ml Extraits and Cloud Mist thumbnails",
@@ -1239,5 +1239,32 @@
    "Into SAFF's Shadow Deo"
   ],
   "gap": "First saffron mist and first hair mist in the SAFF world"
+ },
+ {
+  "id": "o45",
+  "segment": "Packaging & format",
+  "rank": 3,
+  "name": "8 ml Mystery Extrait Box",
+  "timing": "Act now",
+  "format": "Blind box with one surprise 8 ml Extrait from a themed trio",
+  "price": "Same as one 8 ml Extrait",
+  "notes": [
+   "Imlek trio: Kirithra (sidr honey), S.O.F.R (tangerine), Troupe (mandarin, rose)"
+  ],
+  "packaging": "Red-and-gold box, notes and scent story printed inside the lid",
+  "target": "Gen Z gifters and collectors shopping Imlek and Ramadan",
+  "why": "Local brand Perfume Republic moved eight scents into blind boxes in December. Glassmaker Bormioli reports more demand for small, collectible formats.",
+  "trend_ids": [
+   "t100",
+   "t036",
+   "t051"
+  ],
+  "builds_on": [
+   "8 ml & 2 ml sizes",
+   "Kirithra",
+   "S.O.F.R",
+   "Troupe"
+  ],
+  "gap": "First surprise or collectible pack for SAFF"
  }
 ]

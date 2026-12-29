@@ -2856,7 +2856,7 @@
   "source_name": "Premium Beauty News",
   "url": "https://www.premiumbeautynews.com/en/beautyworld-middle-east-stands-out,28373",
   "strength": "Early",
-  "status": "New",
+  "status": "Ongoing",
   "stage": "Upstream",
   "local_fit": 3,
   "keywords": [
@@ -2953,8 +2953,8 @@
   "source_type": "News & industry",
   "source_name": "Dieline",
   "url": "https://thedieline.com/designers-on-their-favorite-packaging-of-2026-2",
-  "strength": "Early",
-  "status": "New",
+  "strength": "Medium",
+  "status": "Ongoing",
   "stage": "Upstream",
   "local_fit": 2,
   "keywords": [
@@ -3051,7 +3051,7 @@
   "source_name": "Perfumer & Flavorist (Spate data)",
   "url": "https://www.perfumerflavorist.com/fragrance/fine-fragrance/news/22980081/cracking-the-kfragrance-code-matcha-milky-gourmands-and-skinclose-formats-power-south-koreas-scent-surge",
   "strength": "Strong",
-  "status": "New",
+  "status": "Ongoing",
   "stage": "Lead market",
   "local_fit": 3,
   "keywords": [
@@ -3059,7 +3059,8 @@
    "green tea",
    "milk",
    "rice",
-   "soy milk"
+   "soy milk",
+   "genmaicha"
   ],
   "saff": {
    "status": "Partial",
@@ -3131,6 +3132,37 @@
     "Into SAFF's Shadow Deo"
    ],
    "note": "Saffron leads the SAFF Extrait and its Deo Potion, but there is no saffron Cloud Mist or hair mist."
+  }
+ },
+ {
+  "id": "t100",
+  "found": "2026-12-30",
+  "published": "2026-12",
+  "segment": "Packaging & format",
+  "category": "Packaging & design",
+  "trend": "Blind-box and collectible perfume packs",
+  "summary": "Local brand Perfume Republic moved eight scents into colourful blind boxes in December, with notes printed on each box. Glassmaker Bormioli Luigi reports more demand for small formats, discovery collections and collectible packs.",
+  "angle": "Gen Z gifting and unboxing reward surprise and collecting, and SAFF already has 8 ml and 2 ml sizes that fit a low-cost mystery format.",
+  "idea": "Sell an 8 ml mystery box for Imlek: one surprise Extrait from a themed trio, with notes printed inside the lid.",
+  "source_type": "News & industry",
+  "source_name": "Popbela",
+  "url": "https://www.popbela.com/beauty/make-up/review-perfume-republic-wangi-memikat-dengan-konsep-blind-box-00-9z5cw-59lg43",
+  "strength": "Medium",
+  "status": "New",
+  "stage": "Local early adopters",
+  "local_fit": 3,
+  "keywords": [
+   "blind box",
+   "collectible",
+   "discovery set",
+   "travel size"
+  ],
+  "saff": {
+   "status": "Partial",
+   "products": [
+    "8 ml & 2 ml sizes"
+   ],
+   "note": "SAFF has 8 ml and 2 ml Extraits but no surprise or collectible pack."
   }
  }
 ]

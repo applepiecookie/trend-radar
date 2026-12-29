@@ -1,10 +1,10 @@
 {
- "date": "2026-12-29",
- "one_line": "2027 forecasts keep swapping sugar for rice, tea, salt and herbs; SAFF should lead January content with its tea Cloud Mists before rivals catch up.",
+ "date": "2026-12-30",
+ "one_line": "Hojicha is 2027's flavour of the year and local press now tips rice and tea scents; push SAFF's tea Cloud Mists as a collection before the Imlek gifting rush.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
-   "text": "BTS closes its three GBK nights on 29 Dec, and January brings BIGBANG, ENHYPEN, Westlife and EXO. Long events make staying power the deciding factor, and competitors are publicly criticised for fading fast.",
+   "text": "BTS's three GBK nights just ended, and January brings BIGBANG, ENHYPEN, Westlife and EXO. Long events make staying power the deciding factor, and competitors are publicly criticised for fading fast.",
    "so_what": "Build a concert kit from what exists: 8 ml night-wear Extraits, Annabel Lee travel Cloud Mist, Deo Potion and Hand Dew; prove longevity with time-stamped wear tests.",
    "products": [
     "S.O.T.B",
@@ -140,7 +140,7 @@
     },
     {
      "title": "Asian flavours are next",
-     "text": "2027 forecasts name pandan, coconut, hojicha, calamansi and burnt honey; coconut perfume searches are up 478% in the US. Local press lists Coco as a coconut pick; Sonnet 116 has rice and milk, Kirithra honey, Morfosia yuzu, but no pandan yet.",
+     "text": "2027 forecasts name pandan, coconut, hojicha, calamansi and burnt honey; McCormick made hojicha its 2027 flavour of the year. Local press lists Coco as a coconut pick; Sonnet 116 has rice and milk, Kirithra honey, Morfosia yuzu, but no pandan yet.",
      "products": [
       "Sonnet 116",
       "Kirithra",
@@ -335,6 +335,13 @@
       "Loui",
       "Ostara"
      ]
+    },
+    {
+     "title": "Blind boxes make minis collectible",
+     "text": "Local rivals now sell perfume in surprise boxes with notes printed on the pack. SAFF's 8 ml and 2 ml sizes could become a low-cost mystery set for Imlek.",
+     "products": [
+      "8 ml & 2 ml sizes"
+     ]
     }
    ]
   }
@@ -359,26 +366,6 @@
     "t081"
    ],
    "metric": "Kit sell-through by 8 Feb; UGC posts using the wear-test format"
-  },
-  {
-   "id": "a8",
-   "action": "Kopi susu gula aren gourmand",
-   "detail": "Coffee-latte perfumes are now crowded locally (Scarlett, Mykonos, KoKe), so build on CHNO's coffee with a clearly Indonesian twist: kopi susu with palm sugar, or coconut and pandan.",
-   "type": "NPD",
-   "horizon": "Later",
-   "effort": "L",
-   "team": "Prodev",
-   "products": [
-    "CHNO"
-   ],
-   "trend_ids": [
-    "t031",
-    "t004",
-    "t056",
-    "t059",
-    "t078"
-   ],
-   "metric": "Concept test vs CHNO"
   },
   {
    "id": "a16",
@@ -491,7 +478,7 @@
   {
    "id": "a4",
    "action": "8 ml discovery sets for Imlek and Ramadan",
-   "detail": "Re-skin the 3–4 scent 8 ml set for Imlek, Ramadan & Lebaran 2027 with a Body or Hand Potion, live by mid-January; optional clip-on charm sleeve. BPOM reviews perfume and kits in 3 working days; check kit rules early. Add note icons and check each set at Shopee thumbnail size and one-hand opening.",
+   "detail": "Re-skin the 3–4 scent 8 ml set for Imlek, Ramadan & Lebaran 2027 with a Body or Hand Potion, live by mid-January; optional clip-on charm sleeve. BPOM reviews perfume and kits in 3 working days; check kit rules early. Add note icons and check each set at Shopee thumbnail size and one-hand opening. Add a blind-box option (one surprise 8 ml from a themed trio), as local rivals now do.",
    "type": "Bundle + Pack",
    "horizon": "Now",
    "effort": "M",
@@ -510,7 +497,8 @@
     "t023",
     "t083",
     "t051",
-    "t096"
+    "t096",
+    "t100"
    ],
    "metric": "Sets launched by mid-Jan 2027; share of new customers buying a set"
   },
@@ -715,13 +703,6 @@
  ],
  "moments": [
   {
-   "date": "2026-12-26",
-   "end": "2026-12-29",
-   "label": "BTS at Stadion Utama GBK (26, 27, 29 Dec)",
-   "relevance": "Biggest concert moment of the year; longevity proof.",
-   "action_id": "a1"
-  },
-  {
    "date": "2027-01-10",
    "label": "N.Flying at Hall Basket Senayan",
    "relevance": "First K-pop show of 2027; early test for concert kits before BIGBANG.",
@@ -855,6 +836,8 @@
   }
  ],
  "watch": [
+  "Blind-box perfume packs from local brands (Perfume Republic, Dec 2026) and whether bigger names copy them for Imlek.",
+  "Hojicha as McCormick's 2027 flavour: whether tea bars and local perfume brands launch roasted-tea scents.",
   "Saffron and oud hair mists (Ouai Morocco, Dec 2026) and whether local brands bring Arabian notes into cheap mists.",
   "Scarlett's KALA arriving in Indonesia in January, incl. a melati scent (Becoming), and whether it lists concentration or wear claims.",
   "Dear Helen's Indonesian launch (six 'emotional fragrance' scents on Shopee and TikTok Shop).",
@@ -1797,6 +1780,30 @@
    "source": "Popmama (25 Dec 2026)",
    "url": "https://www.popmama.com/life/health/jadwal-konser-kpop-januari-maret-2027-di-jakarta-00-1xg6q-vfvdq1",
    "confidence": "Editorial"
+  },
+  {
+   "item": "Hojicha named 2027 Flavor of the Year",
+   "source": "Food Ingredients First (9 Dec 2026)",
+   "url": "https://www.foodingredientsfirst.com/news/mccormick-hojicha-2027-flavor-of-year.html",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "2027 scent forecast: rice, pandan, matcha, genmaicha",
+   "source": "MerahPutih (25 Dec 2026)",
+   "url": "https://www.merahputih.com/post/read/tren-parfum-2027-prediksi-aroma-wangi-populer",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "Perfume Republic blind-box packaging",
+   "source": "Popbela (29 Dec 2026)",
+   "url": "https://www.popbela.com/beauty/make-up/review-perfume-republic-wangi-memikat-dengan-konsep-blind-box-00-9z5cw-59lg43",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "Bormioli: demand for small, collectible formats; dual-chamber bottle",
+   "source": "Beauty Packaging (1 Dec 2026)",
+   "url": "https://www.beautypackaging.com/innovative-packaging-when-novelty-is-not-enough/",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
@@ -1878,7 +1885,7 @@
  "segments": [
   {
    "name": "Fragrance",
-   "message": "Forecasts for 2027 keep choosing rice, tea, coconut milk and herbs over sugar, and Korea's matcha boom shows tea-milk scents sell. Sonnet 116, Coco and SAFF give a head start; osmanthus, pandan and kunyit are still open.",
+   "message": "Tea is becoming the 2027 drink-and-scent cue: McCormick picked hojicha, and local press tips rice, matcha and genmaicha over sugar. Sonnet 116 and Annabel Lee lead; osmanthus milk tea and pandan are still open.",
    "happening": [
     {
      "text": "Chagee's floral milk teas (osmanthus oolong, jasmine, gardenia) became a Jakarta habit after its 2025 opening at PIK Avenue.",
@@ -1891,14 +1898,14 @@
      "url": "https://kucantik.com/2026-12-16/8-tren-parfum-2027-ada-scarlett-hingga-octarine-dengan-harga-mulai-rp60-ribuan"
     },
     {
-     "text": "Woman & Home's nine 2027 trends put rice, pandan, coconut milk and herb-and-moss scents on the list.",
-     "source": "Woman & Home",
-     "url": "https://www.womanandhome.com/beauty/2027-fragrance-trends/"
+     "text": "McCormick named hojicha, a roasted Japanese green tea, its 2027 Flavor of the Year.",
+     "source": "Food Ingredients First",
+     "url": "https://www.foodingredientsfirst.com/news/mccormick-hojicha-2027-flavor-of-year.html"
     },
     {
-     "text": "Korean matcha perfume interest rose over 1,000% in a year; milk and rice notes too.",
-     "source": "Perfumer & Flavorist",
-     "url": "https://www.perfumerflavorist.com/fragrance/fine-fragrance/news/22980081/cracking-the-kfragrance-code-matcha-milky-gourmands-and-skinclose-formats-power-south-koreas-scent-surge"
+     "text": "Indonesian press tips rice with pandan, matcha, genmaicha and savoury pistachio-sesame gourmands for 2027.",
+     "source": "MerahPutih",
+     "url": "https://www.merahputih.com/post/read/tren-parfum-2027-prediksi-aroma-wangi-populer"
     }
    ],
    "saff_has": [
@@ -1914,8 +1921,7 @@
    "action_ids": [
     "a17",
     "a7",
-    "a23",
-    "a8"
+    "a23"
    ]
   },
   {
@@ -2001,7 +2007,7 @@
   },
   {
    "name": "Packaging & format",
-   "message": "Small sizes are the growth engine and packs now explain and sell layering at a glance: note icons, bag charms, solids and oils. Recruit with SAFF's 8 ml sets and pairs now, then test a stick or roll-on.",
+   "message": "Small, collectible packs are the growth engine: local rival Perfume Republic now sells blind boxes with notes on the pack, and bag charms and minis keep rising. Recruit with SAFF's 8 ml sets and pairs now, then test a stick or roll-on.",
    "happening": [
     {
      "text": "Spate ranks mini perfume as 2026's top beauty trend (+78.4%); minis are 38% of US prestige fragrance sales.",
@@ -2014,14 +2020,14 @@
      "url": "https://www.specialchem.com/cosmetics/news/dsm-firmenich-unveils-fragrance-collection-inspired-by-pantone-color-of-the-year-2027"
     },
     {
-     "text": "Native's new six-scent body-care range shows note icons on every pack, from body wash to deo.",
-     "source": "Beauty Packaging",
-     "url": "https://www.beautypackaging.com/breaking-news/native-combines-trending-fragrances-in-a-new-fusions-collection/"
-    },
-    {
      "text": "Floral Street's refillable solid scent sticks sell at £25, with £16 snap-in refills, for layering over sprays.",
      "source": "TheIndustry.beauty",
      "url": "https://theindustry.beauty/floral-street-taps-into-scentmaxxing-trend-with-new-refillable-scentsticks/"
+    },
+    {
+     "text": "Glassmaker Bormioli Luigi sees rising demand for smaller formats, discovery sets and collectible packs, and made a dual-chamber glass bottle.",
+     "source": "Beauty Packaging",
+     "url": "https://www.beautypackaging.com/innovative-packaging-when-novelty-is-not-enough/"
     }
    ],
    "saff_has": [
@@ -2030,7 +2036,7 @@
     "Kie Raha, an aquatic Extrait, fits Pantone's 2027 Aqua Splash colour."
    ],
    "gaps": [
-    "No ready-made discovery set",
+    "No ready-made discovery or mystery set",
     "No clip-on or refillable travel case",
     "No solid, balm or oil format"
    ],
