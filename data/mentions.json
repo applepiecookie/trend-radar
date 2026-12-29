@@ -6478,5 +6478,21 @@
   "date_approx": false,
   "source_name": "Euromonitor",
   "url": "https://www.euromonitor.com/article/top-five-trends-shaping-beauty-and-personal-care-in-2026-and-2027"
+ },
+ {
+  "id": "t012-oceanstar-private-label-20261014",
+  "trend_id": "t012",
+  "date": "2026-10-14",
+  "date_approx": false,
+  "source_name": "Ocean Star",
+  "url": "https://www.oceanstar-inc.com/home-fragrance-private-label-trends/"
+ },
+ {
+  "id": "t049-cosmeticsbusiness-deo-fine-fragrance-20250428",
+  "trend_id": "t049",
+  "date": "2025-04-28",
+  "date_approx": false,
+  "source_name": "Cosmetics Business",
+  "url": "https://cosmeticsbusiness.com/meet-the-brands-repositioning-deodorant-as-a-fine"
  }
 ]
