@@ -6622,5 +6622,45 @@
     "date_approx": false,
     "source_name": "Fortune IDN / Populix",
     "url": "https://www.fortuneidn.com/news/populix-indeks-keyakinan-konsumen-2026-turun-6-17-poin-apa-penyebabnya-00-6cmtl-5vxntm/amp"
+  },
+  {
+    "id": "t048-yahoo-dove-capsule-wardrobe-20261221",
+    "trend_id": "t048",
+    "date": "2026-12-21",
+    "date_approx": false,
+    "source_name": "Yahoo Finance / Dove",
+    "url": "https://finance.yahoo.com/media-advertising/articles/dove-predicts-2027s-defining-trends-140000759.html"
+  },
+  {
+    "id": "t047-phia-bodymist-searches-20261219",
+    "trend_id": "t047",
+    "date": "2026-12-19",
+    "date_approx": false,
+    "source_name": "Phia",
+    "url": "https://phia.com/editorials/fragrance-trends-2027-coconut-cherry-and-the-new-ways-to-wear-scent-collection-202612-9709a1b4d94e48e2"
+  },
+  {
+    "id": "t061-vogue-bodycare-2027-20261222",
+    "trend_id": "t061",
+    "date": "2026-12-22",
+    "date_approx": false,
+    "source_name": "Vogue via Soz6",
+    "url": "https://soz6.com/news/7-body-care-trends-set-to-define-2027-according-to-vogue-s-beauty-board"
+  },
+  {
+    "id": "t012-prweb-brooklyncandle-holiday-20261226",
+    "trend_id": "t012",
+    "date": "2026-12-26",
+    "date_approx": false,
+    "source_name": "PRWeb / Brooklyn Candle Studio",
+    "url": "https://www.prweb.com/releases/holiday-scented-candles-reflect-familiar-seasonal-traditions-at-home-302974506.html"
+  },
+  {
+    "id": "t015-disway-parfumlokal-terlaris-20261021",
+    "trend_id": "t015",
+    "date": "2026-10-21",
+    "date_approx": false,
+    "source_name": "Harian Banyuasin (Disway)",
+    "url": "https://harianbanyuasin.disway.id/kecantikan/read/657009/7-parfum-lokal-terlaris-2026-pilihan-wangi-menarik-untuk-pria-dan-wanita/45"
   }
 ]
