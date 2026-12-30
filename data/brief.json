@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "one_line": "Hojicha is 2027's flavour of the year and local press now tips rice and tea scents; push SAFF's tea Cloud Mists as a collection before the Imlek gifting rush.",
+ "date": "2026-12-31",
+ "one_line": "Drink lists for 2027 swap matcha for roasted hojicha and sweet for salty; make Sonnet 116 SAFF's January 'tea latte' and brief a hojicha mist next.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -102,7 +102,7 @@
    "items": [
     {
      "title": "Gourmands are getting grown-up",
-     "text": "Creamy, toasted, nutty gourmands are rising while candy-sweet ones fade; 2027 forecasts add steamed rice and sesame. Sonnet 116 (rice and milk), CHNO, Minouet and Remedia Amoris fit the new direction; Xocolatl and S.O.T.B are the ones to watch in reviews. Gourmands still led Luckyscent's 2026 bestsellers, but experts tip green, salty and skin scents for 2027.",
+     "text": "Creamy, toasted, nutty gourmands are rising while candy-sweet ones fade; 2027 forecasts add steamed rice and sesame. Sonnet 116 (rice and milk), CHNO, Minouet and Remedia Amoris fit the new direction; Xocolatl and S.O.T.B are the ones to watch in reviews. Gourmands still led Luckyscent's 2026 bestsellers, but experts tip green, salty and skin scents for 2027. 2027 drink lists also turn salty (salted date latte, salty plum chai).",
      "products": [
       "Sonnet 116",
       "CHNO",
@@ -547,7 +547,7 @@
   {
    "id": "a7",
    "action": "Osmanthus milk tea mist",
-   "detail": "Brief an osmanthus-oolong milk tea Cloud Mist on Sonnet 116's tea + milk base. Octarine already puts osmanthus in a Rp69k EDP, so move before it turns mass; keep it sheer, panel-test for 'too heavy', and add a white peach oolong variant.",
+   "detail": "Brief an osmanthus-oolong milk tea Cloud Mist on Sonnet 116's tea + milk base. Octarine already puts osmanthus in a Rp69k EDP, so move before it turns mass; keep it sheer, panel-test for 'too heavy', and add a white peach oolong or roasted hojicha variant.",
    "type": "NPD",
    "horizon": "Next",
    "effort": "M",
@@ -566,7 +566,7 @@
   {
    "id": "a17",
    "action": "'Drinks you can wear' content",
-   "detail": "Show Sonnet 116 as green milk tea with rice and Annabel Lee as iced lychee tea, next to the drinks people already buy. Matcha, milk and rice are Korea's fastest-rising notes, so lead January posts with Sonnet 116 as SAFF's green-tea milk.",
+   "detail": "Show Sonnet 116 as green milk tea with rice and Annabel Lee as iced lychee tea, next to the drinks people already buy. 2027 drink lists now pick roasted hojicha over matcha, so lead January posts with Sonnet 116 as SAFF's 'tea latte' and tease a roasted-tea follow-up.",
    "type": "Content",
    "horizon": "Now",
    "effort": "S",
@@ -836,6 +836,8 @@
   }
  ],
  "watch": [
+  "Banana milk and banana matcha lattes (TikTok searches +78%) and whether Asian brands turn them into scents.",
+  "Salty drinks (salted date latte, salty plum chai) moving into gourmand perfumes.",
   "Blind-box perfume packs from local brands (Perfume Republic, Dec 2026) and whether bigger names copy them for Imlek.",
   "Hojicha as McCormick's 2027 flavour: whether tea bars and local perfume brands launch roasted-tea scents.",
   "Saffron and oud hair mists (Ouai Morocco, Dec 2026) and whether local brands bring Arabian notes into cheap mists.",
@@ -1810,6 +1812,30 @@
    "source": "Yahoo Finance / PR Newswire (21 Dec 2026)",
    "url": "https://finance.yahoo.com/media-advertising/articles/dove-predicts-2027s-defining-trends-140000759.html",
    "confidence": "Company release"
+  },
+  {
+   "item": "2027 drink trends: hojicha over matcha, salty lattes",
+   "source": "Desired (27 Dec 2026)",
+   "url": "https://www.desired.de/lifestyle/statt-kaffee-und-matcha-7-trendgetraenke-die-wir-2027-ausprobieren-muessen-oder-auch-nicht--01MAF9PABMZGQQQA13SNDDG7R2",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "2027 local perfume picks: rice, tea, dark fruit",
+   "source": "Medcom (24 Dec 2026)",
+   "url": "https://www.medcom.id/gaya/beauty/yNLZmGqk-ini-5-aroma-parfum-yang-bakal-slay-di-2027-plus-rekomendasi-lokal-intl",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "2027 coffee and tea trends: new-style tea, banana",
+   "source": "WebstaurantStore (Nov 2026)",
+   "url": "https://webstaurantstore.com/blog/2356/top-coffee-trends.html",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "Refillable travel perfume sprays",
+   "source": "Personal Care Insights (Jan 2026)",
+   "url": "https://www.personalcareinsights.com/news/act-beauty-refillable-perfume-bottles.html",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
@@ -1891,7 +1917,7 @@
  "segments": [
   {
    "name": "Fragrance",
-   "message": "Tea is becoming the 2027 drink-and-scent cue: McCormick picked hojicha, and local press tips rice, matcha and genmaicha over sugar. Sonnet 116 and Annabel Lee lead; osmanthus milk tea and pandan are still open.",
+   "message": "Tea is the scent cue to own in 2027: drink lists now swap matcha for roasted hojicha, and local press puts rice and tea scents next to Mykonos' pandan sticky rice. Sonnet 116 leads; osmanthus milk tea and hojicha are open.",
    "happening": [
     {
      "text": "Chagee's floral milk teas (osmanthus oolong, jasmine, gardenia) became a Jakarta habit after its 2025 opening at PIK Avenue.",
@@ -1899,19 +1925,19 @@
      "url": "https://www.popbela.com/lifestyle/food/menu-unggulan-chagee-00-9z5cw-49g0x5/amp"
     },
     {
-     "text": "Octarine Elixir One, a Rp69k 50 ml EDP, puts osmanthus in its heart notes.",
-     "source": "Kucantik",
-     "url": "https://kucantik.com/2026-12-16/8-tren-parfum-2027-ada-scarlett-hingga-octarine-dengan-harga-mulai-rp60-ribuan"
+     "text": "Germany's 2027 drink list puts hojicha ahead of matcha and swaps sweet for salty: salted date latte, salty plum chai.",
+     "source": "Desired",
+     "url": "https://www.desired.de/lifestyle/statt-kaffee-und-matcha-7-trendgetraenke-die-wir-2027-ausprobieren-muessen-oder-auch-nicht--01MAF9PABMZGQQQA13SNDDG7R2"
     },
     {
-     "text": "McCormick named hojicha, a roasted Japanese green tea, its 2027 Flavor of the Year.",
-     "source": "Food Ingredients First",
-     "url": "https://www.foodingredientsfirst.com/news/mccormick-hojicha-2027-flavor-of-year.html"
+     "text": "Local 2027 picks list rice (Mykonos Pandan Sticky Rice), tea (Le Labo Thé Matcha 26) and dark cherry scents.",
+     "source": "Medcom",
+     "url": "https://www.medcom.id/gaya/beauty/yNLZmGqk-ini-5-aroma-parfum-yang-bakal-slay-di-2027-plus-rekomendasi-lokal-intl"
     },
     {
-     "text": "Indonesian press tips rice with pandan, matcha, genmaicha and savoury pistachio-sesame gourmands for 2027.",
-     "source": "MerahPutih",
-     "url": "https://www.merahputih.com/post/read/tren-parfum-2027-prediksi-aroma-wangi-populer"
+     "text": "US cafés expect 'new-style' fresh tea with milk or fruit (Chagee, Heytea); banana matcha latte searches rose 78%.",
+     "source": "WebstaurantStore",
+     "url": "https://webstaurantstore.com/blog/2356/top-coffee-trends.html"
     }
    ],
    "saff_has": [
@@ -1921,8 +1947,8 @@
    ],
    "gaps": [
     "No osmanthus / oolong milk tea",
-    "No pandan or palm-sugar gourmand",
-    "No salty, earthy or dark-tea scent"
+    "No hojicha or roasted-tea scent",
+    "No salty or pandan gourmand"
    ],
    "action_ids": [
     "a17",
@@ -2013,7 +2039,7 @@
   },
   {
    "name": "Packaging & format",
-   "message": "Small, collectible packs are the growth engine: local rival Perfume Republic now sells blind boxes with notes on the pack, and bag charms and minis keep rising. Recruit with SAFF's 8 ml sets and pairs now, then test a stick or roll-on.",
+   "message": "Small, collectible and refillable packs are the growth engine: blind boxes, bag charms and refillable travel sprays keep rising. Recruit with SAFF's 8 ml sets and pairs now, then test a stick, roll-on or refill case.",
    "happening": [
     {
      "text": "Spate ranks mini perfume as 2026's top beauty trend (+78.4%); minis are 38% of US prestige fragrance sales.",
@@ -2031,9 +2057,9 @@
      "url": "https://theindustry.beauty/floral-street-taps-into-scentmaxxing-trend-with-new-refillable-scentsticks/"
     },
     {
-     "text": "Glassmaker Bormioli Luigi sees rising demand for smaller formats, discovery sets and collectible packs, and made a dual-chamber glass bottle.",
-     "source": "Beauty Packaging",
-     "url": "https://www.beautypackaging.com/innovative-packaging-when-novelty-is-not-enough/"
+     "text": "Act Beauty makes refillable glass-and-metal travel sprays for perfume and hair mists, for travel and loyalty gifts.",
+     "source": "Personal Care Insights",
+     "url": "https://www.personalcareinsights.com/news/act-beauty-refillable-perfume-bottles.html"
     }
    ],
    "saff_has": [

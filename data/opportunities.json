@@ -1266,5 +1266,32 @@
    "Troupe"
   ],
   "gap": "First surprise or collectible pack for SAFF"
+ },
+ {
+  "id": "o46",
+  "segment": "Fragrance",
+  "rank": 16,
+  "name": "Salted Rice Milk Cloud Mist",
+  "timing": "Watch",
+  "format": "Cloud Mist, travel size first",
+  "price": "Same as Cloud Mist",
+  "notes": [
+   "sea salt",
+   "steamed rice",
+   "milk",
+   "white musk"
+  ],
+  "packaging": "Existing Cloud Mist bottle with a pale salt-white label",
+  "target": "Shoppers tired of sweet gourmands",
+  "why": "2027 drink lists move from sweet to salty (salted date latte, salty plum chai), and local press tips rice and savoury gourmands. A salted twist on Sonnet 116 keeps SAFF in gourmands with less sugar.",
+  "trend_ids": [
+   "t084",
+   "t030",
+   "t041"
+  ],
+  "builds_on": [
+   "Sonnet 116"
+  ],
+  "gap": "No salty gourmand in the range"
  }
 ]
