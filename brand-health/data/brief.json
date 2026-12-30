@@ -1,23 +1,23 @@
 {
- "date": "2026-12-29",
- "headline": "SAFF holds 4.31 on Female Daily (1,758 reviews), flat for 8 days; Alchemist leads at 4.43. No new complaints, and my-best now ranks SAFF Loui 1st among fresh perfumes.",
+ "date": "2026-12-30",
+ "headline": "New Eulalie scores 5.0 from about 259 Lazada ratings, but buyers report wear time from 2 to 10 hours. SAFF was last read at 4.31 on Female Daily; Alchemist steady at 4.43.",
  "kpis_note": "Awareness and NPS need a consumer survey; they are not measured from public web data.",
  "insights": [
   {
-   "text": "SAFF re-read today at 4.31 from 1,758 reviews across 16 products; no product rating changed since 21 Dec. Alchemist is steady at 4.43; HMNS was last read at 4.31.",
+   "text": "SAFF was last read at 4.31 from 1,758 Female Daily reviews (29 Dec); no live read today. Alchemist is steady at 4.43 from 571 reviews; HMNS was last read at 4.31.",
    "evidence": "ratings"
+  },
+  {
+   "text": "New Eulalie has a 5.0 average from about 259 Lazada ratings and ~886 sold, but reported wear time ranges from 2 to 10 hours.",
+   "evidence": "m500"
   },
   {
    "text": "my-best ranks SAFF Loui 1st of 10 fresh perfumes, ahead of Alchemist Pink Laundry (4th), Mykonos Slow Living (5th) and HMNS Philea (7th).",
    "evidence": "m495"
   },
   {
-   "text": "A budget list in Rakyat Cirebon puts SAFF Troupe/540 at Rp130k-190k, while Zalora lists SAFF extraits at Rp299k-349k before discount.",
-   "evidence": "m490"
-  },
-  {
-   "text": "Tokopedia search shows SAFF from a Rp21k vial to a Rp423k Ostara bundle; new Eulalie is Rp249k at Watsons with no ratings yet.",
-   "evidence": "m496"
+   "text": "Iliad shows as out of stock on Female Daily's shop, adding to Body Potion being out of stock at Beauty Haul.",
+   "evidence": "m503"
   },
   {
    "text": "SAFF is resold abroad by third parties on eBay and a Norwegian second-hand site, where buyers cannot check authenticity.",
@@ -30,16 +30,16 @@
    "horizon": "Now"
   },
   {
-   "text": "Fix the Hand Potion and Wander Gift Set prices on saffnco.com so the launch page shows one clear price and sale price.",
+   "text": "Give a clear, honest wear-time range for Eulalie on product pages (skin, climate, indoor vs outdoor) so buyer expectations match.",
    "horizon": "Now"
   },
   {
-   "text": "Ask happy buyers of top sellers (S.O.T.B, Loui, Ostara) and new Eulalie to review on Female Daily; SAFF's score has not moved in weeks and Eulalie has no ratings yet.",
+   "text": "Restock Iliad and Body Potion at partner shops, or show a restock date on the listing.",
+   "horizon": "Now"
+  },
+  {
+   "text": "Ask happy Eulalie buyers from Lazada to also review on Female Daily, where it has few ratings; SAFF's FD score has not moved in weeks.",
    "horizon": "Next"
-  },
-  {
-   "text": "Pin an 'official stores only' list and report listings that use the SAFF name for dupes or unofficial decants.",
-   "horizon": "Now"
   },
   {
    "text": "Read recent Cascavel and Iliad reviews, and test projection and wear time; past low reviews call both weak.",
@@ -47,9 +47,9 @@
   }
  ],
  "watch": [
-  "SAFF 4.31: no change for 8 days; Alchemist 4.43",
-  "SAFF price spread online: Rp130k to ~Rp423k (bundles)",
-  "Body Potion out of stock at Beauty Haul",
+  "SAFF 4.31 (last read 29 Dec); Alchemist 4.43",
+  "Eulalie wear time: buyer reports range 2-10 hours",
+  "Stock gaps: Iliad (FD shop), Body Potion (Beauty Haul)",
   "Cascavel (4.0) and S.O.T.B/Ostara/Saff (4.1) are the lowest-rated SAFF scents",
   "Unofficial resale abroad (eBay, FINN.no)"
  ]

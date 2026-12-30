@@ -7525,5 +7525,95 @@
    "Price & value"
   ],
   "summary": "Fimela covered the Mykonos Paris Collection (When in Paris, Verve) at Rp279k, citing brand claims of long wear."
+ },
+ {
+  "id": "m500",
+  "date": "2026-12-30",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Lazada",
+  "url": "https://www.lazada.co.id/product-reviews/?item_id=8827706035",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Ratings & reviews",
+   "Longevity",
+   "Packaging & bottle"
+  ],
+  "summary": "Eulalie scores 5.0 from about 259 Lazada ratings; buyers praise the bottle, but reported wear time ranges from 2 to 10 hours."
+ },
+ {
+  "id": "m501",
+  "date": "2026-07-22",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Suara.com",
+  "url": "https://www.suara.com/lifestyle/2026/07/22/132500/parfum-apa-yang-aromanya-maskulin-ini-6-rekomendasi-terbaik-dari-brand-lokal",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Price & value"
+  ],
+  "summary": "A masculine-scent list picks SAFF Las Pozas (about Rp219k) and Saff extrait (Rp269k) next to HMNS Alpha and Alchemist Out West."
+ },
+ {
+  "id": "m502",
+  "date": "2025-03-17",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Shopee Inspirasi",
+  "url": "https://shopee.co.id/inspirasi-shopee/parfum-lokal-terbaik/",
+  "type": "Retail content",
+  "sentiment": "Positive",
+  "themes": [
+   "Price & value",
+   "Longevity"
+  ],
+  "summary": "Shopee's local-perfume guide lists SAFF Coco at Rp199k as fairly long-lasting, alongside HMNS, Alchemist and Onix picks."
+ },
+ {
+  "id": "m503",
+  "date": "2026-12-30",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Female Daily Studio",
+  "url": "https://studio.femaledaily.com/detail/iliad?type=simple",
+  "type": "Retail content",
+  "sentiment": "Neutral",
+  "themes": [
+   "Availability"
+  ],
+  "summary": "Female Daily's shop shows SAFF Iliad as out of stock with no reviews yet."
+ },
+ {
+  "id": "m504",
+  "date": "2026-03-02",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Tribunshopping",
+  "url": "https://shopping.tribunnews.com/2026/03/02/review-lengkap-saff-and-co-eulalie-extrait-de-parfum-wangi-hingga-8-jam",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "New launch",
+   "Longevity"
+  ],
+  "summary": "A shopping review of new Eulalie headlines wear time of up to 8 hours (headline only; page not readable)."
+ },
+ {
+  "id": "m505",
+  "date": "2026-10-20",
+  "date_approx": true,
+  "brand": "HMNS",
+  "source_name": "Parfumo",
+  "url": "https://www.parfumo.com/Perfumes/hmns",
+  "type": "Review site",
+  "sentiment": "Neutral",
+  "themes": [
+   "Range & sizes",
+   "Ratings & reviews"
+  ],
+  "summary": "Parfumo lists 37 HMNS perfumes, including several 2026 releases, but only a handful of user ratings (avg 8.2/10)."
  }
 ]
