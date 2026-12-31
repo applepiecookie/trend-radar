@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31",
- "one_line": "Drink lists for 2027 swap matcha for roasted hojicha and sweet for salty; make Sonnet 116 SAFF's January 'tea latte' and brief a hojicha mist next.",
+ "date": "2027-01-01",
+ "one_line": "Asian drink flavours (hojicha, banana milk, pandan, ube) now lead 2027 menus and launches; start the year by selling Sonnet 116 as SAFF's wearable tea latte.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -140,7 +140,7 @@
     },
     {
      "title": "Asian flavours are next",
-     "text": "2027 forecasts name pandan, coconut, hojicha, calamansi and burnt honey; McCormick made hojicha its 2027 flavour of the year. Local press lists Coco as a coconut pick; Sonnet 116 has rice and milk, Kirithra honey, Morfosia yuzu, but no pandan yet.",
+     "text": "2027 forecasts name pandan, coconut, hojicha, calamansi and burnt honey; McCormick made hojicha its 2027 flavour of the year, and Monin adds Korean banana milk and ube. Local press lists Coco as a coconut pick; Sonnet 116 has rice and milk, Kirithra honey, Morfosia yuzu, but no pandan yet.",
      "products": [
       "Sonnet 116",
       "Kirithra",
@@ -566,7 +566,7 @@
   {
    "id": "a17",
    "action": "'Drinks you can wear' content",
-   "detail": "Show Sonnet 116 as green milk tea with rice and Annabel Lee as iced lychee tea, next to the drinks people already buy. 2027 drink lists now pick roasted hojicha over matcha, so lead January posts with Sonnet 116 as SAFF's 'tea latte' and tease a roasted-tea follow-up.",
+   "detail": "Show Sonnet 116 as green milk tea with rice and Annabel Lee as iced lychee tea, next to the drinks people already buy. 2027 menus pick roasted hojicha over matcha and add banana milk and pandan, so lead January posts with Sonnet 116 as SAFF's 'tea latte' and tease a roasted-tea follow-up.",
    "type": "Content",
    "horizon": "Now",
    "effort": "S",
@@ -581,7 +581,8 @@
     "t045",
     "t056",
     "t030",
-    "t097"
+    "t097",
+    "t101"
    ],
    "metric": "Saves and shares vs other Cloud Mist posts"
   },
@@ -1836,6 +1837,18 @@
    "source": "Personal Care Insights (Jan 2026)",
    "url": "https://www.personalcareinsights.com/news/act-beauty-refillable-perfume-bottles.html",
    "confidence": "Editorial"
+  },
+  {
+   "item": "2027 menu flavours: banana milk, pandan, ube",
+   "source": "Food Business News / Monin (Dec 2026)",
+   "url": "https://www.foodbusinessnews.net/articles/31556-pickle-lemonade-filipino-ube-trend-in-monin-menu-forecast",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "Mini perfume sales growth",
+   "source": "Glossy / Circana (Dec 2026)",
+   "url": "https://www.glossy.co/beauty/how-mini-beauty-became-big-business/",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
@@ -1917,7 +1930,7 @@
  "segments": [
   {
    "name": "Fragrance",
-   "message": "Tea is the scent cue to own in 2027: drink lists now swap matcha for roasted hojicha, and local press puts rice and tea scents next to Mykonos' pandan sticky rice. Sonnet 116 leads; osmanthus milk tea and hojicha are open.",
+   "message": "Tea is the scent cue to own in 2027: drink lists now swap matcha for roasted hojicha, and Asian flavours like pandan and banana milk are next. Sonnet 116 leads; osmanthus milk tea and hojicha are open.",
    "happening": [
     {
      "text": "Chagee's floral milk teas (osmanthus oolong, jasmine, gardenia) became a Jakarta habit after its 2025 opening at PIK Avenue.",
@@ -1935,9 +1948,9 @@
      "url": "https://www.medcom.id/gaya/beauty/yNLZmGqk-ini-5-aroma-parfum-yang-bakal-slay-di-2027-plus-rekomendasi-lokal-intl"
     },
     {
-     "text": "US cafés expect 'new-style' fresh tea with milk or fruit (Chagee, Heytea); banana matcha latte searches rose 78%.",
-     "source": "WebstaurantStore",
-     "url": "https://webstaurantstore.com/blog/2356/top-coffee-trends.html"
+     "text": "Monin's 2027 menu forecast names Korean banana milk, pandan, ube and mango sticky rice, plus miso caramel lattes.",
+     "source": "Food Business News",
+     "url": "https://www.foodbusinessnews.net/articles/31556-pickle-lemonade-filipino-ube-trend-in-monin-menu-forecast"
     }
    ],
    "saff_has": [
@@ -2057,9 +2070,9 @@
      "url": "https://theindustry.beauty/floral-street-taps-into-scentmaxxing-trend-with-new-refillable-scentsticks/"
     },
     {
-     "text": "Act Beauty makes refillable glass-and-metal travel sprays for perfume and hair mists, for travel and loyalty gifts.",
-     "source": "Personal Care Insights",
-     "url": "https://www.personalcareinsights.com/news/act-beauty-refillable-perfume-bottles.html"
+     "text": "Circana: US prestige perfume bottles under 30 ml grew 11% to November; a New York store now sells only minis.",
+     "source": "Glossy",
+     "url": "https://www.glossy.co/beauty/how-mini-beauty-became-big-business/"
     }
    ],
    "saff_has": [

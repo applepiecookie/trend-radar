@@ -1293,5 +1293,32 @@
    "Sonnet 116"
   ],
   "gap": "No salty gourmand in the range"
+ },
+ {
+  "id": "o47",
+  "segment": "Fragrance",
+  "rank": 17,
+  "name": "Banana Milk Cloud Mist",
+  "timing": "Watch",
+  "format": "Cloud Mist, travel size first",
+  "price": "Same as Cloud Mist",
+  "notes": [
+   "banana milk",
+   "rice powder",
+   "milk mousse",
+   "soft musk"
+  ],
+  "packaging": "Existing Cloud Mist bottle with a pale yellow label",
+  "target": "Gen Z fans of Korean convenience-store drinks",
+  "why": "Banana is the fastest-growing US drink flavour, and Monin's 2027 forecast names Korean banana milk. A sheer banana twist on Sonnet 116's milk accord would be playful without candy sweetness.",
+  "trend_ids": [
+   "t101",
+   "t030",
+   "t056"
+  ],
+  "builds_on": [
+   "Sonnet 116"
+  ],
+  "gap": "No banana or fruit-milk scent in the range"
  }
 ]

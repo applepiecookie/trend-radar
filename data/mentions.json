@@ -6870,5 +6870,61 @@
     "date_approx": true,
     "source_name": "Petrichor Candles",
     "url": "https://petrichorcandles.ie/guides/candle-trends-2027"
+  },
+  {
+    "id": "t101-monin-banana-milk-20261228",
+    "trend_id": "t101",
+    "date": "2026-12-28",
+    "date_approx": false,
+    "source_name": "Food Business News",
+    "url": "https://www.foodbusinessnews.net/articles/31556-pickle-lemonade-filipino-ube-trend-in-monin-menu-forecast"
+  },
+  {
+    "id": "t056-monin-pandan-ube-20261228",
+    "trend_id": "t056",
+    "date": "2026-12-28",
+    "date_approx": false,
+    "source_name": "Food Business News",
+    "url": "https://www.foodbusinessnews.net/articles/31556-pickle-lemonade-filipino-ube-trend-in-monin-menu-forecast"
+  },
+  {
+    "id": "t084-monin-miso-caramel-20261228",
+    "trend_id": "t084",
+    "date": "2026-12-28",
+    "date_approx": false,
+    "source_name": "Food Business News",
+    "url": "https://www.foodbusinessnews.net/articles/31556-pickle-lemonade-filipino-ube-trend-in-monin-menu-forecast"
+  },
+  {
+    "id": "t056-lancome-ube-milk-20261210",
+    "trend_id": "t056",
+    "date": "2026-12-10",
+    "date_approx": false,
+    "source_name": "Now Smell This",
+    "url": "https://nstperfume.com/2026/12/10/lancome-idole-berry-latte-new-perfume/"
+  },
+  {
+    "id": "t005-lancome-berry-latte-20261210",
+    "trend_id": "t005",
+    "date": "2026-12-10",
+    "date_approx": false,
+    "source_name": "Now Smell This",
+    "url": "https://nstperfume.com/2026/12/10/lancome-idole-berry-latte-new-perfume/"
+  },
+  {
+    "id": "t005-mccormick-hojicha-20261218",
+    "trend_id": "t005",
+    "date": "2026-12-18",
+    "date_approx": false,
+    "source_name": "NACS",
+    "url": "https://www.convenience.org/stay-current/news/2026/december/18/indulgent-and-functional-drinks-will-compete-with-snacks-in-2027_trends"
+  },
+  {
+    "id": "t036-glossy-minis-20261229",
+    "trend_id": "t036",
+    "date": "2026-12-29",
+    "date_approx": false,
+    "source_name": "Glossy",
+    "url": "https://www.glossy.co/beauty/how-mini-beauty-became-big-business/"
   }
 ]
