@@ -1,10 +1,10 @@
 {
- "date": "2026-12-30",
- "headline": "New Eulalie scores 5.0 from about 259 Lazada ratings, but buyers report wear time from 2 to 10 hours. SAFF was last read at 4.31 on Female Daily; Alchemist steady at 4.43.",
+ "date": "2026-12-31",
+ "headline": "SAFF holds at 4.31 from 1,758 Female Daily reviews, flat for 10 days; Alchemist steady at 4.43. No new SAFF complaints found today; Eulalie wear time remains the main watch point.",
  "kpis_note": "Awareness and NPS need a consumer survey; they are not measured from public web data.",
  "insights": [
   {
-   "text": "SAFF was last read at 4.31 from 1,758 Female Daily reviews (29 Dec); no live read today. Alchemist is steady at 4.43 from 571 reviews; HMNS was last read at 4.31.",
+   "text": "SAFF reads 4.31 from 1,758 Female Daily reviews today, unchanged vs 29 Dec and 21 Dec; no product rating moved. Alchemist is steady at 4.43 from 571 reviews.",
    "evidence": "ratings"
   },
   {
@@ -16,8 +16,8 @@
    "evidence": "m495"
   },
   {
-   "text": "Iliad shows as out of stock on Female Daily's shop, adding to Body Potion being out of stock at Beauty Haul.",
-   "evidence": "m503"
+   "text": "Popbela ranks SAFF Coco (about Rp170k) first among fresh, long-lasting local perfumes, above Mykonos Enchanted (about Rp155k).",
+   "evidence": "m506"
   },
   {
    "text": "SAFF is resold abroad by third parties on eBay and a Norwegian second-hand site, where buyers cannot check authenticity.",
@@ -47,7 +47,7 @@
   }
  ],
  "watch": [
-  "SAFF 4.31 (last read 29 Dec); Alchemist 4.43",
+  "SAFF 4.31 (flat since 21 Dec); Alchemist 4.43",
   "Eulalie wear time: buyer reports range 2-10 hours",
   "Stock gaps: Iliad (FD shop), Body Potion (Beauty Haul)",
   "Cascavel (4.0) and S.O.T.B/Ostara/Saff (4.1) are the lowest-rated SAFF scents",

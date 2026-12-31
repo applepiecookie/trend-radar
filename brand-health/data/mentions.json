@@ -7615,5 +7615,66 @@
    "Ratings & reviews"
   ],
   "summary": "Parfumo lists 37 HMNS perfumes, including several 2026 releases, but only a handful of user ratings (avg 8.2/10)."
+ },
+ {
+  "id": "m506",
+  "date": "2026-08-26",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Popbela",
+  "url": "https://www.popbela.com/beauty/make-up/parfum-lokal-aroma-fresh-n3v01-00-fzpls-r3r0q8",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character",
+   "Longevity",
+   "Price & value"
+  ],
+  "summary": "Popbela puts SAFF Coco (about Rp170k) first in its fresh, long-lasting local perfume list, ahead of Mykonos Enchanted (about Rp155k)."
+ },
+ {
+  "id": "m507",
+  "date": "2026-10-30",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Skinsort",
+  "url": "https://skinsort.com/products/saff-co/body-potion/dupes",
+  "type": "Review site",
+  "sentiment": "Neutral",
+  "themes": [
+   "Price & value"
+  ],
+  "summary": "Skinsort lists 50 ingredient-based dupes for SAFF Body Potion, the closest at 68% similarity."
+ },
+ {
+  "id": "m508",
+  "date": "2026-12-31",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Zalora",
+  "url": "https://www.zalora.co.id/p/saff-co-saff-co-hand-dew-bundle-jelly-holder-my-annabel-lee-5281180",
+  "type": "Retail content",
+  "sentiment": "Neutral",
+  "themes": [
+   "Price & value",
+   "Range & sizes"
+  ],
+  "summary": "Zalora lists a SAFF Hand Dew bundle with jelly holder (My Annabel Lee) cut from Rp99k to Rp65k (listing title only)."
+ },
+ {
+  "id": "m509",
+  "date": "2021-06-16",
+  "date_approx": false,
+  "brand": "HMNS",
+  "source_name": "Hipwee",
+  "url": "https://www.hipwee.com/style/review-parfum-lokal-baru/",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "New launch",
+   "Longevity",
+   "Price & value"
+  ],
+  "summary": "Hipwee review says the HMNS x Nipplets Scent of a Woman (Rp349k) sold out in minutes and lasts over 4 hours."
  }
 ]
