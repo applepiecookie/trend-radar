@@ -6830,5 +6830,45 @@
     "date_approx": false,
     "source_name": "Suara",
     "url": "https://www.suara.com/news/2026/12/28/173752/usai-bts-bigbang-westlife-hingga-maroon-5-ramaikan-kalender-konser-2027"
+  },
+  {
+    "id": "t047-totallythebomb-fenty-mista-value-20261228",
+    "trend_id": "t047",
+    "date": "2026-12-28",
+    "date_approx": false,
+    "source_name": "Totally The Bomb",
+    "url": "https://totallythebomb.com/fenty-hair-the-mista-value-size/"
+  },
+  {
+    "id": "t047-perfumediary-skylar-relaunch-20261113",
+    "trend_id": "t047",
+    "date": "2026-11-13",
+    "date_approx": false,
+    "source_name": "Perfume Diary",
+    "url": "https://perfumediary.com/news/skylar-relaunches-its-hair-and-body-mists-with-three-scents/"
+  },
+  {
+    "id": "t048-beautytalk-sephora-bodybutter-20261225",
+    "trend_id": "t048",
+    "date": "2026-12-25",
+    "date_approx": false,
+    "source_name": "Beauty Talk",
+    "url": "https://beauty-talk.club/news/3121-new-sephora-after-christmas"
+  },
+  {
+    "id": "t058-whowhatwear-ritual-incense-2027-20261229",
+    "trend_id": "t058",
+    "date": "2026-12-29",
+    "date_approx": false,
+    "source_name": "Who What Wear",
+    "url": "https://www.whowhatwear.com/beauty/fragrance/fragrance-trends-2027"
+  },
+  {
+    "id": "t067-petrichor-candle-warmer-2027-20261115",
+    "trend_id": "t067",
+    "date": "2026-11-15",
+    "date_approx": true,
+    "source_name": "Petrichor Candles",
+    "url": "https://petrichorcandles.ie/guides/candle-trends-2027"
   }
 ]
