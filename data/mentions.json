@@ -6758,5 +6758,77 @@
     "date_approx": true,
     "source_name": "Brotherhood of Scent (Skool)",
     "url": "https://www.skool.com/bos/weekly-fragrance-news-december-6-12-2026"
+  },
+  {
+    "id": "t028-scarlett-kala-kyodo-20261223",
+    "trend_id": "t028",
+    "date": "2026-12-23",
+    "date_approx": false,
+    "source_name": "Kyodo News PR Wire / PR Newswire",
+    "url": "https://kyodonewsprwire.jp/release/202612232928"
+  },
+  {
+    "id": "t050-compas-mens-perfume-indotelko-20260215",
+    "trend_id": "t050",
+    "date": "2026-02-15",
+    "date_approx": true,
+    "source_name": "Indotelko / Compas",
+    "url": "https://www.indotelko.com/amp/read/1771456708/kecantikan-dongkrak-fmcg-e-commerce-1900-brand-tersingkir"
+  },
+  {
+    "id": "t020-compas-shopee-share-indotelko-20260215",
+    "trend_id": "t020",
+    "date": "2026-02-15",
+    "date_approx": true,
+    "source_name": "Indotelko / Compas",
+    "url": "https://www.indotelko.com/amp/read/1771456708/kecantikan-dongkrak-fmcg-e-commerce-1900-brand-tersingkir"
+  },
+  {
+    "id": "t088-worldpanel-urban-beauty-20261028",
+    "trend_id": "t088",
+    "date": "2026-10-28",
+    "date_approx": false,
+    "source_name": "Databoks / Worldpanel",
+    "url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6ae0f81eb45b2/pertumbuhan-industri-kecantikan-di-perkotaan-indonesia-2026"
+  },
+  {
+    "id": "t088-blibli-ramadan-rational-20260425",
+    "trend_id": "t088",
+    "date": "2026-04-25",
+    "date_approx": false,
+    "source_name": "Medcom / Blibli",
+    "url": "https://www.medcom.id/gaya/family/VNxAvZJb-dari-snack-ke-padel-ini-cara-baru-orang-indonesia-belanja"
+  },
+  {
+    "id": "t069-detik-lebaran-beauty-hampers-20260401",
+    "trend_id": "t069",
+    "date": "2026-04-01",
+    "date_approx": false,
+    "source_name": "Detik Finance",
+    "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8424740/warga-ri-doyan-belanja-di-mal-toko-online-saat-ramadan-lebaran-ini-buktinya"
+  },
+  {
+    "id": "t092-detik-mall-visits-ramadan-20260401",
+    "trend_id": "t092",
+    "date": "2026-04-01",
+    "date_approx": false,
+    "source_name": "Detik Finance",
+    "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8424740/warga-ri-doyan-belanja-di-mal-toko-online-saat-ramadan-lebaran-ini-buktinya"
+  },
+  {
+    "id": "t037-kearney-beauty-outlook-2027-20261104",
+    "trend_id": "t037",
+    "date": "2026-11-04",
+    "date_approx": false,
+    "source_name": "Kearney",
+    "url": "https://www.kearney.com/industry/consumer-retail/article/beauty-outlook-2027"
+  },
+  {
+    "id": "t016-suara-nancy-ajram-jakarta-20261228",
+    "trend_id": "t016",
+    "date": "2026-12-28",
+    "date_approx": false,
+    "source_name": "Suara",
+    "url": "https://www.suara.com/news/2026/12/28/173752/usai-bts-bigbang-westlife-hingga-maroon-5-ramaikan-kalender-konser-2027"
   }
 ]
