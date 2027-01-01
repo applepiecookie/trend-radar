@@ -6950,5 +6950,37 @@
     "date_approx": true,
     "source_name": "SWA",
     "url": "https://swa.co.id/read/480891/transaksi-fesyen-1212-melonjak-hingga-13-kali-lipat-di-tokopedia-dan-tiktok-shop"
+  },
+  {
+    "id": "t099-marieclaire-ouai-morocco-20261229",
+    "trend_id": "t099",
+    "date": "2026-12-29",
+    "date_approx": false,
+    "source_name": "Marie Claire",
+    "url": "https://www.marieclaire.com/beauty/best-new-beauty-products-december-2026/"
+  },
+  {
+    "id": "t046-wicke-room-by-room-20260906",
+    "trend_id": "t046",
+    "date": "2026-09-06",
+    "date_approx": false,
+    "source_name": "Wicke Artisan Candle",
+    "url": "https://wickeartisancandle.com/blogs/news/home-fragrance-trends-for-2027"
+  },
+  {
+    "id": "t064-essentialoil-one-base-20261029",
+    "trend_id": "t064",
+    "date": "2026-10-29",
+    "date_approx": true,
+    "source_name": "Essential Oil Company",
+    "url": "https://www.essentialoil.com/blogs/knowledge-hub/winter-scent-trends-2026-2027-for-candles-soap-body-care"
+  },
+  {
+    "id": "t067-leohomeplus-smart-diffusers-20260630",
+    "trend_id": "t067",
+    "date": "2026-06-30",
+    "date_approx": false,
+    "source_name": "Leo Home Plus",
+    "url": "https://www.leohomeplus.com/news/industry-news/top-home-fragrance-trends-retailers-should-stock-in-2027.html"
   }
 ]
