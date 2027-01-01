@@ -3195,5 +3195,68 @@
    ],
    "note": "No banana note in the range; Sonnet 116's milk accord is the nearest base."
   }
+ },
+ {
+  "id": "t102",
+  "found": "2027-01-02",
+  "published": "2027-01",
+  "segment": "Fragrance",
+  "category": "Scent & notes",
+  "trend": "Oud turns soft and creamy",
+  "summary": "Cartier opened 2027 with Oud Et Crème, pairing oud with creamy lactonic notes; Jo Malone's Myrrh & Oud Cologne Intense follows in Japan on 22 Jan.",
+  "angle": "Indonesian buyers already like Middle Eastern oud, but many find it heavy; a milky, softened oud is easier to wear in the heat.",
+  "idea": "Show SAFF (saffron, leather) and Maleali (nagarmotha, palo santo) as soft oud-style picks for Arabic-scent fans, and brief a creamy oud Extrait test.",
+  "source_type": "News & industry",
+  "source_name": "Now Smell This",
+  "url": "https://nstperfume.com/2027/01/01/cartier-oud-et-creme-new-fragrance/",
+  "strength": "Medium",
+  "status": "New",
+  "stage": "Lead market",
+  "local_fit": 3,
+  "keywords": [
+   "oud",
+   "milky",
+   "lactonic",
+   "saffron"
+  ],
+  "saff": {
+   "status": "Partial",
+   "products": [
+    "SAFF",
+    "Maleali"
+   ],
+   "note": "No oud in the range; SAFF's saffron-leather and Maleali's nagarmotha are the closest bases."
+  }
+ },
+ {
+  "id": "t103",
+  "found": "2027-01-02",
+  "published": "2026-12",
+  "segment": "Fragrance",
+  "category": "Scent & notes",
+  "trend": "Tobacco and neo-chypre come back",
+  "summary": "Marie Claire's 2027 outlook names tobacco a big note and expects a neo-chypre revival alongside savory gourmands.",
+  "angle": "Tobacco links to Indonesia's kretek and clove culture, and Ostara is already a fruity chypre.",
+  "idea": "Watch for a sheer, clove-tobacco twist; tell Ostara as SAFF's modern chypre in content.",
+  "source_type": "News & industry",
+  "source_name": "Marie Claire",
+  "url": "https://www.marieclaire.com/beauty/fragrance/fragrance-trends-2027/",
+  "strength": "Early",
+  "status": "New",
+  "stage": "Upstream",
+  "local_fit": 2,
+  "keywords": [
+   "tobacco",
+   "chypre",
+   "clove",
+   "spices"
+  ],
+  "saff": {
+   "status": "Watch",
+   "products": [
+    "Ostara"
+   ],
+   "note": "Ostara is a fruity chypre; no tobacco note in the range."
+  }
  }
 ]

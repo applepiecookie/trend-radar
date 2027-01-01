@@ -6982,5 +6982,61 @@
     "date_approx": false,
     "source_name": "Leo Home Plus",
     "url": "https://www.leohomeplus.com/news/industry-news/top-home-fragrance-trends-retailers-should-stock-in-2027.html"
+  },
+  {
+    "id": "t102-cartier-oud-et-creme-20270101",
+    "trend_id": "t102",
+    "date": "2027-01-01",
+    "date_approx": false,
+    "source_name": "Now Smell This",
+    "url": "https://nstperfume.com/2027/01/01/cartier-oud-et-creme-new-fragrance/"
+  },
+  {
+    "id": "t102-jo-malone-myrrh-oud-jan-20270101",
+    "trend_id": "t102",
+    "date": "2027-01-01",
+    "date_approx": true,
+    "source_name": "Beauty Talk release calendar",
+    "url": "https://beauty-talk.club/beauty-releases/january-2027"
+  },
+  {
+    "id": "t103-marieclaire-2027-tobacco-20261230",
+    "trend_id": "t103",
+    "date": "2026-12-30",
+    "date_approx": false,
+    "source_name": "Marie Claire",
+    "url": "https://www.marieclaire.com/beauty/fragrance/fragrance-trends-2027/"
+  },
+  {
+    "id": "t084-marieclaire-savory-gourmand-20261230",
+    "trend_id": "t084",
+    "date": "2026-12-30",
+    "date_approx": false,
+    "source_name": "Marie Claire",
+    "url": "https://www.marieclaire.com/beauty/fragrance/fragrance-trends-2027/"
+  },
+  {
+    "id": "t093-herworld-aesop-unforeseen-aer-20261226",
+    "trend_id": "t093",
+    "date": "2026-12-26",
+    "date_approx": false,
+    "source_name": "Her World",
+    "url": "https://www.herworld.com/style/new-beauty-january-2027-6-makeup-fragrance-and-haircare-launches-know"
+  },
+  {
+    "id": "t051-aptar-bvlgari-refill-travel-20260923",
+    "trend_id": "t051",
+    "date": "2026-09-23",
+    "date_approx": false,
+    "source_name": "Aptar",
+    "url": "https://www.aptar.com/en-us/news-events/aptar-beauty-launches-bvlgari-s-first-refillable-travel-spray-with-nomad-refill"
+  },
+  {
+    "id": "t024-fashionweekonline-mono-qr-20261211",
+    "trend_id": "t024",
+    "date": "2026-12-11",
+    "date_approx": false,
+    "source_name": "Fashion Week Online",
+    "url": "https://fashionweekonline.com/cosmetic-packaging-trends-that-will-shape-the-beauty-industry-in-2027"
   }
 ]

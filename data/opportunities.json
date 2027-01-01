@@ -1320,5 +1320,33 @@
    "Sonnet 116"
   ],
   "gap": "No banana or fruit-milk scent in the range"
+ },
+ {
+  "id": "o48",
+  "segment": "Fragrance",
+  "rank": 18,
+  "name": "Oud Crème Extrait",
+  "timing": "Test next",
+  "format": "Extrait, 35 ml + 8 ml",
+  "price": "Same as current Extraits",
+  "notes": [
+   "oud accord",
+   "saffron",
+   "milk accord",
+   "sandalwood"
+  ],
+  "packaging": "Existing Extrait bottle with a warm cream label",
+  "target": "Fans of Middle Eastern scents who find oud too heavy",
+  "why": "Cartier opened 2027 with a creamy, softened oud, and Jo Malone adds Myrrh & Oud in January. Middle Eastern brands are already growing fast in Indonesia.",
+  "trend_ids": [
+   "t102",
+   "t016",
+   "t007"
+  ],
+  "builds_on": [
+   "SAFF",
+   "Maleali"
+  ],
+  "gap": "SAFF has no oud scent yet"
  }
 ]

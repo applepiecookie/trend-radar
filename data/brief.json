@@ -1,6 +1,6 @@
 {
- "date": "2027-01-01",
- "one_line": "Asian drink flavours (hojicha, banana milk, pandan, ube) now lead 2027 menus and launches; start the year by selling Sonnet 116 as SAFF's wearable tea latte.",
+ "date": "2027-01-02",
+ "one_line": "Ramadan gift sets must be live by mid-January because most shoppers buy early; lead with 8 ml sets and keep concert kits stocked for BIGBANG and ENHYPEN.",
  "takeaways": [
   {
    "title": "Concert season is a longevity moment",
@@ -202,6 +202,14 @@
      "products": [
       "Träumerei",
       "Solaris"
+     ]
+    },
+    {
+     "title": "Oud is turning soft",
+     "text": "Cartier's Oud Et Crème pairs oud with creamy notes, and Jo Malone adds Myrrh & Oud in January. SAFF has no oud, but SAFF (saffron, leather) and Maleali (nagarmotha) can play the softer role.",
+     "products": [
+      "SAFF",
+      "Maleali"
      ]
     }
    ]
@@ -700,6 +708,26 @@
     "t011"
    ],
    "metric": "Pair sell-through and repeat buyers of either full-size Extrait"
+  },
+  {
+   "id": "a25",
+   "action": "Soft-oud edit for Arabic-scent fans",
+   "detail": "Pitch SAFF and Maleali as softer, oud-style picks next to Cartier's new creamy oud; time posts for Nancy Ajram's Jakarta show on 30 Jan.",
+   "type": "Content",
+   "horizon": "Now",
+   "effort": "S",
+   "team": "Marketing",
+   "products": [
+    "SAFF",
+    "Maleali",
+    "Into SAFF's Shadow Deo"
+   ],
+   "trend_ids": [
+    "t102",
+    "t016",
+    "t007"
+   ],
+   "metric": "Saves and clicks on the soft-oud post; SAFF and Maleali sales in late Jan"
   }
  ],
  "moments": [
@@ -725,7 +753,7 @@
   {
    "date": "2027-01-30",
    "label": "EXO's Kai and Sehun fancon at BCIS Ancol; Nancy Ajram at Istora Senayan",
-   "relevance": "K-pop and Arabic-pop fans the same night; keep concert kits in stock and lean on oud-saffron scents.",
+   "relevance": "K-pop and Arabic-pop fans the same night; keep concert kits in stock and push the soft-oud edit.",
    "action_id": "a1"
   },
   {
@@ -837,6 +865,8 @@
   }
  ],
  "watch": [
+  "Creamy, softened oud (Cartier Oud Et Crème, Jo Malone Myrrh & Oud in Japan on 22 Jan) and whether local brands follow.",
+  "Tobacco and neo-chypre in 2027 launches, and any clove-tobacco take from Indonesian brands.",
   "Banana milk and banana matcha lattes (TikTok searches +78%) and whether Asian brands turn them into scents.",
   "Salty drinks (salted date latte, salty plum chai) moving into gourmand perfumes.",
   "Blind-box perfume packs from local brands (Perfume Republic, Dec 2026) and whether bigger names copy them for Imlek.",
@@ -1849,6 +1879,24 @@
    "source": "Glossy / Circana (Dec 2026)",
    "url": "https://www.glossy.co/beauty/how-mini-beauty-became-big-business/",
    "confidence": "Editorial"
+  },
+  {
+   "item": "Cartier Oud Et Crème launch",
+   "source": "Now Smell This (1 Jan 2027)",
+   "url": "https://nstperfume.com/2027/01/01/cartier-oud-et-creme-new-fragrance/",
+   "confidence": "Editorial"
+  },
+  {
+   "item": "Bvlgari refillable 10 ml travel spray",
+   "source": "Aptar (Sep 2026)",
+   "url": "https://www.aptar.com/en-us/news-events/aptar-beauty-launches-bvlgari-s-first-refillable-travel-spray-with-nomad-refill",
+   "confidence": "Company release"
+  },
+  {
+   "item": "2027 notes: tobacco, neo-chypre, savory gourmands",
+   "source": "Marie Claire (30 Dec 2026)",
+   "url": "https://www.marieclaire.com/beauty/fragrance/fragrance-trends-2027/",
+   "confidence": "Editorial"
   }
  ],
  "scent_worlds": [
@@ -1930,7 +1978,7 @@
  "segments": [
   {
    "name": "Fragrance",
-   "message": "Tea is the scent cue to own in 2027: drink lists now swap matcha for roasted hojicha, and Asian flavours like pandan and banana milk are next. Sonnet 116 leads; osmanthus milk tea and hojicha are open.",
+   "message": "Tea is the scent cue to own in 2027, with hojicha, pandan and banana milk rising on drink menus. Oud is also going soft and creamy, a lane SAFF and Maleali can answer today.",
    "happening": [
     {
      "text": "Chagee's floral milk teas (osmanthus oolong, jasmine, gardenia) became a Jakarta habit after its 2025 opening at PIK Avenue.",
@@ -1943,14 +1991,14 @@
      "url": "https://www.desired.de/lifestyle/statt-kaffee-und-matcha-7-trendgetraenke-die-wir-2027-ausprobieren-muessen-oder-auch-nicht--01MAF9PABMZGQQQA13SNDDG7R2"
     },
     {
-     "text": "Local 2027 picks list rice (Mykonos Pandan Sticky Rice), tea (Le Labo Thé Matcha 26) and dark cherry scents.",
-     "source": "Medcom",
-     "url": "https://www.medcom.id/gaya/beauty/yNLZmGqk-ini-5-aroma-parfum-yang-bakal-slay-di-2027-plus-rekomendasi-lokal-intl"
-    },
-    {
      "text": "Monin's 2027 menu forecast names Korean banana milk, pandan, ube and mango sticky rice, plus miso caramel lattes.",
      "source": "Food Business News",
      "url": "https://www.foodbusinessnews.net/articles/31556-pickle-lemonade-filipino-ube-trend-in-monin-menu-forecast"
+    },
+    {
+     "text": "Cartier's first launch of 2027, Oud Et Crème, softens natural oud with creamy lactonic notes.",
+     "source": "Now Smell This",
+     "url": "https://nstperfume.com/2027/01/01/cartier-oud-et-creme-new-fragrance/"
     }
    ],
    "saff_has": [
@@ -1961,12 +2009,13 @@
    "gaps": [
     "No osmanthus / oolong milk tea",
     "No hojicha or roasted-tea scent",
-    "No salty or pandan gourmand"
+    "No creamy or soft oud"
    ],
    "action_ids": [
     "a17",
     "a7",
-    "a23"
+    "a23",
+    "a25"
    ]
   },
   {
@@ -2070,9 +2119,9 @@
      "url": "https://theindustry.beauty/floral-street-taps-into-scentmaxxing-trend-with-new-refillable-scentsticks/"
     },
     {
-     "text": "Circana: US prestige perfume bottles under 30 ml grew 11% to November; a New York store now sells only minis.",
-     "source": "Glossy",
-     "url": "https://www.glossy.co/beauty/how-mini-beauty-became-big-business/"
+     "text": "Bvlgari's new 10 ml glass travel spray refills from the full bottle in under five seconds.",
+     "source": "Aptar",
+     "url": "https://www.aptar.com/en-us/news-events/aptar-beauty-launches-bvlgari-s-first-refillable-travel-spray-with-nomad-refill"
     }
    ],
    "saff_has": [
