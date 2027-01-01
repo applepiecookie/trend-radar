@@ -6926,5 +6926,29 @@
     "date_approx": false,
     "source_name": "Glossy",
     "url": "https://www.glossy.co/beauty/how-mini-beauty-became-big-business/"
+  },
+  {
+    "id": "t088-databoks-populix-basics-20261229",
+    "trend_id": "t088",
+    "date": "2026-12-29",
+    "date_approx": false,
+    "source_name": "Databoks / Populix",
+    "url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6b333f5c101c4/konsumen-indonesia-prioritaskan-belanja-kebutuhan-dasar-pada-2027"
+  },
+  {
+    "id": "t069-swa-grabads-ramadan-20261230",
+    "trend_id": "t069",
+    "date": "2026-12-30",
+    "date_approx": true,
+    "source_name": "SWA",
+    "url": "https://swa.co.id/read/480504/riset-grabadsnielseniq-81-responden-berencana-tambah-belanja-ramadan-2027"
+  },
+  {
+    "id": "t013-swa-1212-video-live-20261230",
+    "trend_id": "t013",
+    "date": "2026-12-30",
+    "date_approx": true,
+    "source_name": "SWA",
+    "url": "https://swa.co.id/read/480891/transaksi-fesyen-1212-melonjak-hingga-13-kali-lipat-di-tokopedia-dan-tiktok-shop"
   }
 ]
