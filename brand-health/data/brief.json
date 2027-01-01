@@ -1,10 +1,10 @@
 {
- "date": "2026-12-31",
- "headline": "SAFF holds at 4.31 from 1,758 Female Daily reviews, flat for 10 days; Alchemist steady at 4.43. No new SAFF complaints found today; Eulalie wear time remains the main watch point.",
+ "date": "2027-01-01",
+ "headline": "No SAFF rating today (Female Daily page not readable); last read 4.31 from 1,758 reviews on 31 Dec. Alchemist steady at 4.43. No new SAFF complaints found; Eulalie wear time stays the watch point.",
  "kpis_note": "Awareness and NPS need a consumer survey; they are not measured from public web data.",
  "insights": [
   {
-   "text": "SAFF reads 4.31 from 1,758 Female Daily reviews today, unchanged vs 29 Dec and 21 Dec; no product rating moved. Alchemist is steady at 4.43 from 571 reviews.",
+   "text": "Alchemist reads 4.43 from 571 Female Daily reviews, unchanged vs 31 Dec and 25 Dec. SAFF was last read at 4.31 (1,758 reviews) on 31 Dec, flat since 21 Dec.",
    "evidence": "ratings"
   },
   {
@@ -20,8 +20,8 @@
    "evidence": "m506"
   },
   {
-   "text": "SAFF is resold abroad by third parties on eBay and a Norwegian second-hand site, where buyers cannot check authenticity.",
-   "evidence": "m476"
+   "text": "Lazada's own guide tells buyers SAFF extrait lasts 7-10 hours, a higher claim than some Eulalie buyers report (2-10 hours).",
+   "evidence": "m510"
   }
  ],
  "recommendations": [
@@ -47,10 +47,10 @@
   }
  ],
  "watch": [
-  "SAFF 4.31 (flat since 21 Dec); Alchemist 4.43",
+  "SAFF 4.31 (last read 31 Dec); Alchemist 4.43",
   "Eulalie wear time: buyer reports range 2-10 hours",
   "Stock gaps: Iliad (FD shop), Body Potion (Beauty Haul)",
   "Cascavel (4.0) and S.O.T.B/Ostara/Saff (4.1) are the lowest-rated SAFF scents",
-  "Unofficial resale abroad (eBay, FINN.no)"
+  "Retailer wear-time claims (Lazada: 7-10 h) vs buyer reports"
  ]
 }

@@ -7676,5 +7676,66 @@
    "Price & value"
   ],
   "summary": "Hipwee review says the HMNS x Nipplets Scent of a Woman (Rp349k) sold out in minutes and lasts over 4 hours."
+ },
+ {
+  "id": "m510",
+  "date": "2026-05-19",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Lazada Blog",
+  "url": "https://www.lazada.co.id/blog/saff-and-co-long-lasting-fragrance/",
+  "type": "Retail content",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Price & value",
+   "Range & sizes"
+  ],
+  "summary": "Lazada guide estimates SAFF wear at 7-10 h for extrait, 3-5 h for mist, and lists Troupe on sale at about Rp131k."
+ },
+ {
+  "id": "m511",
+  "date": "2026-04-15",
+  "date_approx": true,
+  "brand": "SAFF & Co.",
+  "source_name": "Ruwangi",
+  "url": "https://ruwangi.com/parfum/saff",
+  "type": "Retail content",
+  "sentiment": "Positive",
+  "themes": [
+   "Ratings & reviews",
+   "Price & value",
+   "Scent character"
+  ],
+  "summary": "Catalog page lists SAFF 35ml at about Rp240k with a 4.9 aggregated rating; brand shows 21 variants."
+ },
+ {
+  "id": "m512",
+  "date": "2026-12-24",
+  "date_approx": false,
+  "brand": "Mykonos",
+  "source_name": "Medcom.id",
+  "url": "https://www.medcom.id/gaya/beauty/yNLZmGqk-ini-5-aroma-parfum-yang-bakal-slay-di-2027-plus-rekomendasi-lokal-intl",
+  "type": "News & media",
+  "sentiment": "Neutral",
+  "themes": [
+   "Scent character"
+  ],
+  "summary": "Medcom's 2027 scent-trend piece picks Mykonos Pandan Sticky Rice and Dolce Cherry as the local options; SAFF is not named."
+ },
+ {
+  "id": "m513",
+  "date": "2026-07-27",
+  "date_approx": false,
+  "brand": "HMNS",
+  "source_name": "my-best Indonesia",
+  "url": "https://id.my-best.com/139394",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Longevity",
+   "Price & value"
+  ],
+  "summary": "my-best men's perfume ranking puts HMNS The Perfection 4th (about Rp389k, 7-8 h wear); Mykonos Invade also listed."
  }
 ]
