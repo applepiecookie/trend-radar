@@ -7054,5 +7054,29 @@
     "date_approx": false,
     "source_name": "Metro TV News / Populix",
     "url": "https://www.metrotvnews.com/read/kM6Cgpxg-gen-z-dan-milenial-pilih-tahan-belanja-ini-alasannya"
+  },
+  {
+    "id": "t048-globalcosmeticsnews-bbw-essentials-20261002",
+    "trend_id": "t048",
+    "date": "2026-10-02",
+    "date_approx": false,
+    "source_name": "Global Cosmetics News",
+    "url": "https://www.globalcosmeticsnews.com/bath-body-works-expands-into-sensitive-skin-with-new-essentials-franchise/"
+  },
+  {
+    "id": "t047-elfbeauty-elf-pop-20261004",
+    "trend_id": "t047",
+    "date": "2026-10-04",
+    "date_approx": true,
+    "source_name": "e.l.f. Beauty",
+    "url": "https://www.elfbeauty.com/articles/e-l-f-expands-into-fragrance-and-body-care-categories-with-launch-of-e-l-f-pop-debuting-limited-edition-holiday-spicy-bundt-nice-collection-inspired-by-tromso-norway"
+  },
+  {
+    "id": "t064-happi-bbw-2027-playbook-20261130",
+    "trend_id": "t064",
+    "date": "2026-11-30",
+    "date_approx": false,
+    "source_name": "Happi",
+    "url": "https://www.happi.com/exclusives/bath-body-works-2027-playbook-feel-good-stores-and-limited-editions/"
   }
 ]
