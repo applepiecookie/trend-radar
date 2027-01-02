@@ -7737,5 +7737,82 @@
    "Price & value"
   ],
   "summary": "my-best men's perfume ranking puts HMNS The Perfection 4th (about Rp389k, 7-8 h wear); Mykonos Invade also listed."
+ },
+ {
+  "id": "m514",
+  "date": "2026-12-30",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "IDN Times",
+  "url": "https://idntimes.com/life/inspiration/inspirasi-kado-akhir-tahun-dari-tren-favorit-2026-c1c2-01-k7db6-w3m1ly",
+  "type": "News & media",
+  "sentiment": "Positive",
+  "themes": [
+   "Scent character"
+  ],
+  "summary": "Year-end gift guide names SAFF Irai Leima (powdery floral musk) and Loui (fresh floral) as fragrance gift picks."
+ },
+ {
+  "id": "m515",
+  "date": "2026-10-27",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Medcom.id",
+  "url": "https://www.medcom.id/gaya/beauty/nbw5vYJK-5-parfum-lokal-aroma-segar-bikin-wangi-makin-fresh",
+  "type": "News & media",
+  "sentiment": "Neutral",
+  "themes": [
+   "Scent character",
+   "Longevity"
+  ],
+  "summary": "Fresh local scent list includes SAFF Irai Leima, HMNS Alpha and Mykonos California Blue; warns fresh scents may not last long."
+ },
+ {
+  "id": "m516",
+  "date": "2024-08-25",
+  "date_approx": false,
+  "brand": "SAFF & Co.",
+  "source_name": "Yoursay (Suara.com)",
+  "url": "https://yoursay.suara.com/lifestyle/2024/08/25/203500/review-parfum-saff-co-xocolatl-wangi-unik-seperti-biskuit-dalam-kaleng",
+  "type": "Review site",
+  "sentiment": "Neutral",
+  "themes": [
+   "Longevity",
+   "Scent character",
+   "Packaging & bottle"
+  ],
+  "summary": "Reader review of Xocolatl (Rp299k) found about 4 hours outdoors vs a 6-hour brand claim, and a stiff sprayer."
+ },
+ {
+  "id": "m517",
+  "date": "2026-01-17",
+  "date_approx": false,
+  "brand": "Mykonos",
+  "source_name": "Female Daily",
+  "url": "https://reviews.femaledaily.com/products/fragrance/edp/mykonos/sparkling-rose-extrait-de-parfum",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Ratings & reviews",
+   "Scent character",
+   "Longevity"
+  ],
+  "summary": "Sparkling Rose extrait rates 4.5 from 24 reviews (95% recommend); reviewers report 3-6 hours wear."
+ },
+ {
+  "id": "m518",
+  "date": "2026-12-14",
+  "date_approx": false,
+  "brand": "Mykonos",
+  "source_name": "Female Daily",
+  "url": "https://reviews.femaledaily.com/products/fragrance/edp/mykonos/tea-poetry-extrait-de-parfum",
+  "type": "Review site",
+  "sentiment": "Positive",
+  "themes": [
+   "Ratings & reviews",
+   "Longevity",
+   "Scent character"
+  ],
+  "summary": "Tea Poetry extrait rates 4.3 from 17 reviews; latest review reports 6-8 hours on skin, best for evenings."
  }
 ]

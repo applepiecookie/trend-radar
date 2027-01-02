@@ -1,10 +1,10 @@
 {
- "date": "2027-01-01",
- "headline": "No SAFF rating today (Female Daily page not readable); last read 4.31 from 1,758 reviews on 31 Dec. Alchemist steady at 4.43. No new SAFF complaints found; Eulalie wear time stays the watch point.",
+ "date": "2027-01-02",
+ "headline": "SAFF holds at 4.31 from 1,758 Female Daily reviews, flat since 21 Dec; Alchemist steady at 4.43. No new SAFF complaints; wear time versus brand claims stays the main watch point.",
  "kpis_note": "Awareness and NPS need a consumer survey; they are not measured from public web data.",
  "insights": [
   {
-   "text": "Alchemist reads 4.43 from 571 Female Daily reviews, unchanged vs 31 Dec and 25 Dec. SAFF was last read at 4.31 (1,758 reviews) on 31 Dec, flat since 21 Dec.",
+   "text": "SAFF reads 4.31 from 1,758 Female Daily reviews today, unchanged vs 31 Dec and vs 25 Dec; Alchemist holds 4.43 from 571. No product rating moved.",
    "evidence": "ratings"
   },
   {
@@ -12,16 +12,16 @@
    "evidence": "m500"
   },
   {
+   "text": "A reader review of Xocolatl measured about 4 hours outdoors against a 6-hour brand claim, and called the sprayer stiff.",
+   "evidence": "m516"
+  },
+  {
+   "text": "IDN Times' year-end gift guide names SAFF Irai Leima and Loui as fragrance gift picks; no competitor is named.",
+   "evidence": "m514"
+  },
+  {
    "text": "my-best ranks SAFF Loui 1st of 10 fresh perfumes, ahead of Alchemist Pink Laundry (4th), Mykonos Slow Living (5th) and HMNS Philea (7th).",
    "evidence": "m495"
-  },
-  {
-   "text": "Popbela ranks SAFF Coco (about Rp170k) first among fresh, long-lasting local perfumes, above Mykonos Enchanted (about Rp155k).",
-   "evidence": "m506"
-  },
-  {
-   "text": "Lazada's own guide tells buyers SAFF extrait lasts 7-10 hours, a higher claim than some Eulalie buyers report (2-10 hours).",
-   "evidence": "m510"
   }
  ],
  "recommendations": [
@@ -30,7 +30,7 @@
    "horizon": "Now"
   },
   {
-   "text": "Give a clear, honest wear-time range for Eulalie on product pages (skin, climate, indoor vs outdoor) so buyer expectations match.",
+   "text": "State honest wear-time ranges on product pages (skin, climate, indoor vs outdoor) for Eulalie and Xocolatl, so claims match buyer experience.",
    "horizon": "Now"
   },
   {
@@ -47,10 +47,10 @@
   }
  ],
  "watch": [
-  "SAFF 4.31 (last read 31 Dec); Alchemist 4.43",
+  "SAFF 4.31 (flat since 21 Dec); Alchemist 4.43",
   "Eulalie wear time: buyer reports range 2-10 hours",
   "Stock gaps: Iliad (FD shop), Body Potion (Beauty Haul)",
   "Cascavel (4.0) and S.O.T.B/Ostara/Saff (4.1) are the lowest-rated SAFF scents",
-  "Retailer wear-time claims (Lazada: 7-10 h) vs buyer reports"
+  "Wear-time claims (Lazada 7-10 h, Xocolatl 6 h) vs buyer reports (about 4 h)"
  ]
 }
